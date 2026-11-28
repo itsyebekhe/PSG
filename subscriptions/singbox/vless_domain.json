@@ -63,14 +63,16 @@
         "🇽🇽 XX | VLESS | @lockey_vpn #4 [fast]",
         "🇽🇽 XX | VLESS | @lockey_vpn #5 [fast]",
         "🇽🇽 XX | VLESS | @lockey_vpn #6 [fast]",
+        "🇩🇪 DE | VLESS | @bored_vpn #1 [fast]",
+        "🇺🇸 US | VLESS | @bored_vpn #1 [fast]",
         "🇮🇷 IR | VLESS | @mpproxy #1 [fast]",
         "🇽🇽 XX | VLESS | @kilid_stor #1 [fast]",
         "🇽🇽 XX | VLESS | @f_nirevil #1 [fast]",
         "🇽🇽 XX | VLESS | @f_nirevil #2 [fast]",
         "🇽🇽 XX | VLESS | @novinology #5 [fast]",
         "🇮🇷 IR | VLESS | @miov2ray #1 [fast]",
+        "🇫🇷 FR | VLESS | @mt_proxy #1 [fast]",
         "🇽🇽 XX | VLESS | @free4allvpn #1 [fast]",
-        "🇭🇰 HK | VLESS | @mt_proxy #1 [medium]",
         "🇽🇽 XX | VLESS | @shadowsocksshop #1 [fast]",
         "🇧🇬 BG | VLESS | @hope_net #1 [fast]",
         "🇺🇸 US | VLESS | @Proxymelimon #1 [fast]",
@@ -124,7 +126,7 @@
         "🇽🇽 XX | VLESS | @goldenshiinevpn #2 [fast]",
         "🇮🇷 IR | VLESS | @lemonshopvpn #1 [fast]",
         "🇽🇽 XX | VLESS | @lemonshopvpn #1 [fast]",
-        "🇮🇷 IR | VLESS | @realvpnmaster #1 [fast]",
+        "🇮🇷 IR | VLESS | @realvpnmaster #1 [medium]",
         "direct"
       ],
       "default": "auto"
@@ -146,14 +148,16 @@
         "🇽🇽 XX | VLESS | @lockey_vpn #4 [fast]",
         "🇽🇽 XX | VLESS | @lockey_vpn #5 [fast]",
         "🇽🇽 XX | VLESS | @lockey_vpn #6 [fast]",
+        "🇩🇪 DE | VLESS | @bored_vpn #1 [fast]",
+        "🇺🇸 US | VLESS | @bored_vpn #1 [fast]",
         "🇮🇷 IR | VLESS | @mpproxy #1 [fast]",
         "🇽🇽 XX | VLESS | @kilid_stor #1 [fast]",
         "🇽🇽 XX | VLESS | @f_nirevil #1 [fast]",
         "🇽🇽 XX | VLESS | @f_nirevil #2 [fast]",
         "🇽🇽 XX | VLESS | @novinology #5 [fast]",
         "🇮🇷 IR | VLESS | @miov2ray #1 [fast]",
+        "🇫🇷 FR | VLESS | @mt_proxy #1 [fast]",
         "🇽🇽 XX | VLESS | @free4allvpn #1 [fast]",
-        "🇭🇰 HK | VLESS | @mt_proxy #1 [medium]",
         "🇽🇽 XX | VLESS | @shadowsocksshop #1 [fast]",
         "🇧🇬 BG | VLESS | @hope_net #1 [fast]",
         "🇺🇸 US | VLESS | @Proxymelimon #1 [fast]",
@@ -207,7 +211,7 @@
         "🇽🇽 XX | VLESS | @goldenshiinevpn #2 [fast]",
         "🇮🇷 IR | VLESS | @lemonshopvpn #1 [fast]",
         "🇽🇽 XX | VLESS | @lemonshopvpn #1 [fast]",
-        "🇮🇷 IR | VLESS | @realvpnmaster #1 [fast]"
+        "🇮🇷 IR | VLESS | @realvpnmaster #1 [medium]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -381,6 +385,42 @@
     },
     {
       "type": "vless",
+      "tag": "🇩🇪 DE | VLESS | @bored_vpn #1 [fast]",
+      "server": "rial-ge4.torshikhoone.ir",
+      "server_port": 443,
+      "uuid": "7c89d64c-5e6d-4c25-ba54-97ae754ebb33",
+      "flow": "xtls-rprx-vision",
+      "network": "tcp",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "tgju.org",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "eCt1lJtFXHID16IAEA4nw3xFcMejrnauZqIE_Jf5qEw",
+          "short_id": "b1c9c3d3cc3b662b"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇺🇸 US | VLESS | @bored_vpn #1 [fast]",
+      "server": "ipfast.kingmna.com",
+      "server_port": 443,
+      "uuid": "a1d69878-0827-46e4-8b6f-fe6b6bfb82d4",
+      "network": "xhttp",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "cdn.akamai.steamstatic.com"
+      }
+    },
+    {
+      "type": "vless",
       "tag": "🇮🇷 IR | VLESS | @mpproxy #1 [fast]",
       "server": "abr.superip.ir",
       "server_port": 2052,
@@ -497,6 +537,19 @@
     },
     {
       "type": "vless",
+      "tag": "🇫🇷 FR | VLESS | @mt_proxy #1 [fast]",
+      "server": "kuruish.org",
+      "server_port": 443,
+      "uuid": "03fcc618-b93d-6796-6aed-8a38c975d581",
+      "network": "tcp",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "kuruish.org"
+      }
+    },
+    {
+      "type": "vless",
       "tag": "🇽🇽 XX | VLESS | @free4allvpn #1 [fast]",
       "server": "norman.ns.cloudflare.com",
       "server_port": 443,
@@ -510,19 +563,6 @@
       "transport": {
         "type": "ws",
         "path": "/yhowcws"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇭🇰 HK | VLESS | @mt_proxy #1 [medium]",
-      "server": "kuruish.org",
-      "server_port": 443,
-      "uuid": "03fcc618-b93d-6796-6aed-8a38c975d581",
-      "network": "tcp",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "kuruish.org"
       }
     },
     {
@@ -1527,7 +1567,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇮🇷 IR | VLESS | @realvpnmaster #1 [fast]",
+      "tag": "🇮🇷 IR | VLESS | @realvpnmaster #1 [medium]",
       "server": "zula.ir",
       "server_port": 80,
       "uuid": "19f935c2-4c92-4b8a-b024-3e378f396255",
