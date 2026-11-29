@@ -50,7 +50,6 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇷🇺 RU | VLESS | @outlinereleasedkey #1 [fast]",
         "🇷🇺 RU | HY2 | @outlinereleasedkey #1 [fast]",
         "🇷🇺 RU | VLESS | @netfreedom0 #1 [fast]",
         "direct"
@@ -61,7 +60,6 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇷🇺 RU | VLESS | @outlinereleasedkey #1 [fast]",
         "🇷🇺 RU | HY2 | @outlinereleasedkey #1 [fast]",
         "🇷🇺 RU | VLESS | @netfreedom0 #1 [fast]"
       ],
@@ -69,30 +67,6 @@
       "interval": "3m",
       "tolerance": 50,
       "idle_timeout": "30m"
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 RU | VLESS | @outlinereleasedkey #1 [fast]",
-      "server": "201.51.12.98",
-      "server_port": 443,
-      "uuid": "38308ff1-5aa9-494f-a25a-0f2870d56b3e",
-      "network": "grpc",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "vps3.nemnogogo.com",
-        "alpn": [
-          "h2"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "mobile.api.Event"
-      }
     },
     {
       "type": "hysteria2",
