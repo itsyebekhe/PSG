@@ -50,6 +50,8 @@
       "tag": "select",
       "outbounds": [
         "auto",
+        "🇨🇭 CH | VMESS | @outlinereleasedkey #1 [fast]",
+        "🇨🇭 CH | VLESS | @free1_vpn #1 [fast]",
         "🇨🇭 CH | VLESS | @filtershekan_channel #1 [fast]",
         "direct"
       ],
@@ -59,12 +61,54 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
+        "🇨🇭 CH | VMESS | @outlinereleasedkey #1 [fast]",
+        "🇨🇭 CH | VLESS | @free1_vpn #1 [fast]",
         "🇨🇭 CH | VLESS | @filtershekan_channel #1 [fast]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
       "tolerance": 50,
       "idle_timeout": "30m"
+    },
+    {
+      "type": "vmess",
+      "tag": "🇨🇭 CH | VMESS | @outlinereleasedkey #1 [fast]",
+      "server": "186.190.215.4",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "global_padding": false,
+      "authenticated_length": true,
+      "network": "tcp",
+      "packet_encoding": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇨🇭 CH | VLESS | @free1_vpn #1 [fast]",
+      "server": "45.131.184.173",
+      "server_port": 8443,
+      "uuid": "5f2ed397-c31b-47c0-bc99-6301526de308",
+      "flow": "xtls-rprx-vision",
+      "network": "tcp",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "de8.devtalks.pro",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "FdZlh9FC4ay9OGnKG6K_iNqhz1I3tWDfNZhxrDYuQl8",
+          "short_id": "7da3ba09a037e956"
+        }
+      }
     },
     {
       "type": "vless",

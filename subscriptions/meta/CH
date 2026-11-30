@@ -3,16 +3,22 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
+  - {"name": "🇨🇭 CH | VMESS | @outlinereleasedkey #1 [fast]", "server": "186.190.215.4", "port": 1270, "type": "vmess", "skip-cert-verify": true, "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735", "alterId": 0, "cipher": "auto", "network": "tcp", "tls": true}
+  - {"name": "🇨🇭 CH | VLESS | @free1_vpn #1 [fast]", "server": "45.131.184.173", "port": 8443, "type": "vless", "skip-cert-verify": true, "uuid": "5f2ed397-c31b-47c0-bc99-6301526de308", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "firefox", "flow": "xtls-rprx-vision", "servername": "de8.devtalks.pro", "reality-opts": {"public-key": "FdZlh9FC4ay9OGnKG6K_iNqhz1I3tWDfNZhxrDYuQl8", "short-id": "7da3ba09a037e956"}}
   - {"name": "🇨🇭 CH | VLESS | @filtershekan_channel #1 [fast]", "server": "prvtch.titun.su", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "90157e25-cee1-4217-921e-91f300bc1a24", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "firefox", "flow": "xtls-rprx-vision", "servername": "perevodchiki.su", "reality-opts": {"public-key": "1vSZjvhZO01oAEH3b7eebR1qF5dLU1Dq2E7xu8pwGSs", "short-id": "428ef87fd47a3a32"}}
 proxy-groups:
   - name: "PROXY"
     type: select
     proxies:
+      - '🇨🇭 CH | VMESS | @outlinereleasedkey #1 [fast]'
+      - '🇨🇭 CH | VLESS | @free1_vpn #1 [fast]'
       - '🇨🇭 CH | VLESS | @filtershekan_channel #1 [fast]'
       - DIRECT
   - name: "Auto"
     type: url-test
     proxies:
+      - '🇨🇭 CH | VMESS | @outlinereleasedkey #1 [fast]'
+      - '🇨🇭 CH | VLESS | @free1_vpn #1 [fast]'
       - '🇨🇭 CH | VLESS | @filtershekan_channel #1 [fast]'
 rules:
   - GEOIP,IR,DIRECT
