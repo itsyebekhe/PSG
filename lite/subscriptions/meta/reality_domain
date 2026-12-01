@@ -9,8 +9,6 @@ proxies:
   - {"name": "🇱🇹 LT | VLESS | @outlinereleasedkey #1 [fast]", "server": "lt.memepn.com", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "f69e272f-e0e5-4e9d-b180-5be63930cde9", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "firefox", "flow": "xtls-rprx-vision", "servername": "lt.memepn.com", "reality-opts": {"public-key": "drl7nndYdfzZY1aQ0eUAWmNV0nsHig2uDnu9siy9biQ", "short-id": "868419504747f6de"}}
   - {"name": "🇧🇬 BG | VLESS | @hope_net #1 [fast]", "server": "p11real3.greewebservices.ir", "port": 1040, "type": "vless", "skip-cert-verify": true, "uuid": "1ca12389-0d86-4197-a79a-49d24539ce05", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "play.googleapis.com", "reality-opts": {"public-key": "xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8", "short-id": "9b60d3"}}
   - {"name": "🇨🇭 CH | VLESS | @filtershekan_channel #1 [fast]", "server": "prvtch.titun.su", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "90157e25-cee1-4217-921e-91f300bc1a24", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "firefox", "flow": "xtls-rprx-vision", "servername": "perevodchiki.su", "reality-opts": {"public-key": "1vSZjvhZO01oAEH3b7eebR1qF5dLU1Dq2E7xu8pwGSs", "short-id": "428ef87fd47a3a32"}}
-  - {"name": "🇩🇪 DE | VLESS | @NamiraConfigs #1 [fast]", "server": "panel.jorvexo.ir", "port": 1152, "type": "vless", "skip-cert-verify": true, "uuid": "b6028ced-7060-44ca-8715-07459c40e560", "network": "xhttp", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "in.tradingview.com", "reality-opts": {"public-key": "Fmhl6wGywDftzMcxYFyzGrlHvP-XCwujzo_ULibHfHE", "short-id": "ead6bdba606219a2"}}
-  - {"name": "🇩🇪 DE | VLESS | @NamiraConfigs #2 [fast]", "server": "main.multiver3.ir", "port": 2053, "type": "vless", "skip-cert-verify": true, "uuid": "62232457-0031-47e5-835d-24063c728a85", "network": "xhttp", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "1.aws-lbr.amazonaws.com", "reality-opts": {"public-key": "8YZDVpEt6vTCxOHV5VrgeqeBgYQoYHuiXRwdxPLC-Xo", "short-id": "2a"}}
 proxy-groups:
   - name: "PROXY"
     type: select
@@ -21,8 +19,6 @@ proxy-groups:
       - '🇱🇹 LT | VLESS | @outlinereleasedkey #1 [fast]'
       - '🇧🇬 BG | VLESS | @hope_net #1 [fast]'
       - '🇨🇭 CH | VLESS | @filtershekan_channel #1 [fast]'
-      - '🇩🇪 DE | VLESS | @NamiraConfigs #1 [fast]'
-      - '🇩🇪 DE | VLESS | @NamiraConfigs #2 [fast]'
       - DIRECT
   - name: "Auto"
     type: url-test
@@ -33,8 +29,6 @@ proxy-groups:
       - '🇱🇹 LT | VLESS | @outlinereleasedkey #1 [fast]'
       - '🇧🇬 BG | VLESS | @hope_net #1 [fast]'
       - '🇨🇭 CH | VLESS | @filtershekan_channel #1 [fast]'
-      - '🇩🇪 DE | VLESS | @NamiraConfigs #1 [fast]'
-      - '🇩🇪 DE | VLESS | @NamiraConfigs #2 [fast]'
 rules:
   - GEOIP,IR,DIRECT
   - MATCH,PROXY
