@@ -50,13 +50,10 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇨🇦 CA | VLESS | @novinology #1 [fast]",
+        "🇨🇦 CA | SS | @outlinereleasedkey #1 [fast]",
         "🇨🇦 CA | VLESS | @jokerv2ray #1 [fast]",
         "🇨🇦 CA | VLESS | @jokerv2ray #2 [fast]",
-        "🇨🇦 CA | VLESS | @jokerv2ray #3 [fast]",
-        "🇨🇦 CA | VLESS | @mastervpnshop1 #1 [fast]",
         "🇨🇦 CA | VLESS | @serverv2ray00 #1 [fast]",
-        "🇨🇦 CA | VLESS | @goldenshiinevpn #1 [fast]",
         "direct"
       ],
       "default": "auto"
@@ -65,13 +62,10 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇨🇦 CA | VLESS | @novinology #1 [fast]",
+        "🇨🇦 CA | SS | @outlinereleasedkey #1 [fast]",
         "🇨🇦 CA | VLESS | @jokerv2ray #1 [fast]",
         "🇨🇦 CA | VLESS | @jokerv2ray #2 [fast]",
-        "🇨🇦 CA | VLESS | @jokerv2ray #3 [fast]",
-        "🇨🇦 CA | VLESS | @mastervpnshop1 #1 [fast]",
-        "🇨🇦 CA | VLESS | @serverv2ray00 #1 [fast]",
-        "🇨🇦 CA | VLESS | @goldenshiinevpn #1 [fast]"
+        "🇨🇦 CA | VLESS | @serverv2ray00 #1 [fast]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -79,19 +73,15 @@
       "idle_timeout": "30m"
     },
     {
-      "type": "vless",
-      "tag": "🇨🇦 CA | VLESS | @novinology #1 [fast]",
-      "server": "104.31.16.65",
-      "server_port": 2095,
-      "uuid": "38ace213-5184-477b-ac3e-d800d0cf3cd9",
-      "network": "ws",
-      "packet_encoding": "xudp",
-      "transport": {
-        "type": "ws",
-        "path": "/?ed=2048",
-        "headers": {
-          "Host": "de1.vlessx.xyz"
-        }
+      "type": "shadowsocks",
+      "tag": "🇨🇦 CA | SS | @outlinereleasedkey #1 [fast]",
+      "server": "134.195.198.163",
+      "server_port": 443,
+      "method": "chacha20-ietf-poly1305",
+      "password": "PmCqK98WqhSC",
+      "network": "tcp",
+      "tls": {
+        "enabled": true
       }
     },
     {
@@ -152,51 +142,6 @@
     },
     {
       "type": "vless",
-      "tag": "🇨🇦 CA | VLESS | @jokerv2ray #3 [fast]",
-      "server": "104.31.16.133",
-      "server_port": 2096,
-      "uuid": "dd777f39-2996-4269-b88f-0b64436d0274",
-      "network": "ws",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "joinchannel.sameasyou.sbs",
-        "alpn": [
-          "h2",
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "capitalnet.sameasyou.sbs"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇨🇦 CA | VLESS | @mastervpnshop1 #1 [fast]",
-      "server": "104.31.16.65",
-      "server_port": 2096,
-      "uuid": "281a5a7c-6530-4cd6-b0f2-a2666e6c3b36",
-      "network": "grpc",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "tel.v-2rayngvpn.sbs"
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "grpc"
-      }
-    },
-    {
-      "type": "vless",
       "tag": "🇨🇦 CA | VLESS | @serverv2ray00 #1 [fast]",
       "server": "23.227.60.7",
       "server_port": 443,
@@ -212,26 +157,6 @@
         "path": "Path/Telegram@SINABIGO/?ed=2048",
         "headers": {
           "Host": "test43.pages.dev"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇨🇦 CA | VLESS | @goldenshiinevpn #1 [fast]",
-      "server": "104.31.16.36",
-      "server_port": 443,
-      "uuid": "376b9861-2fc6-4647-959c-18185cd9c95a",
-      "network": "ws",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "wrk1701790178919.lmn66.sbs"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/fflsws",
-        "headers": {
-          "Host": "lmn1701789842450.lmn66.sbs"
         }
       }
     },

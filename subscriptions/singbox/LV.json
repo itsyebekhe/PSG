@@ -51,7 +51,9 @@
       "outbounds": [
         "auto",
         "🇱🇻 LV | VLESS | @free4allvpn #1 [fast]",
-        "🇱🇻 LV | SS | @netfreedom0 #1 [fast]",
+        "🇱🇻 LV | SS | @nofiltering2 #1 [fast]",
+        "🇱🇻 LV | SS | @netfreedom0 #1 [medium]",
+        "🇱🇻 LV | SS | @netfreedom0 #2 [medium]",
         "direct"
       ],
       "default": "auto"
@@ -61,7 +63,9 @@
       "tag": "auto",
       "outbounds": [
         "🇱🇻 LV | VLESS | @free4allvpn #1 [fast]",
-        "🇱🇻 LV | SS | @netfreedom0 #1 [fast]"
+        "🇱🇻 LV | SS | @nofiltering2 #1 [fast]",
+        "🇱🇻 LV | SS | @netfreedom0 #1 [medium]",
+        "🇱🇻 LV | SS | @netfreedom0 #2 [medium]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -93,11 +97,35 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇱🇻 LV | SS | @netfreedom0 #1 [fast]",
+      "tag": "🇱🇻 LV | SS | @nofiltering2 #1 [fast]",
+      "server": "109.248.148.141",
+      "server_port": 11471,
+      "method": "aes-128-gcm",
+      "password": "EE2VWeKohIwTx6HGOo1X2p1jjNAUfRWS",
+      "network": "tcp",
+      "tls": {
+        "enabled": true
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇱🇻 LV | SS | @netfreedom0 #1 [medium]",
       "server": "185.135.86.175",
       "server_port": 9033,
       "method": "aes-256-cfb",
       "password": "UTJA57ypk2XKQpnm",
+      "network": "tcp",
+      "tls": {
+        "enabled": true
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇱🇻 LV | SS | @netfreedom0 #2 [medium]",
+      "server": "185.135.86.175",
+      "server_port": 9036,
+      "method": "aes-256-cfb",
+      "password": "hbtvgUz5uNYyB3Rf",
       "network": "tcp",
       "tls": {
         "enabled": true

@@ -4,22 +4,22 @@ mode: rule
 log-level: info
 proxies:
   - {"name": "🇦🇪 AE | VLESS | @mehrosaboran #1 [fast]", "server": "212.192.3.113", "port": 9543, "type": "vless", "skip-cert-verify": true, "uuid": "920b3cd9-4f82-4669-bbd2-d4a28b9052c6", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "firefox", "flow": "xtls-rprx-vision", "servername": "storage.yandexcloud.net", "reality-opts": {"public-key": "M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc", "short-id": "123abcdf"}}
-  - {"name": "🇦🇪 AE | VLESS | @beshkan #1 [medium]", "server": "217.60.57.76", "port": 8443, "type": "vless", "skip-cert-verify": true, "uuid": "d6f86ea2-e932-4ee8-aa54-e5203d42c173", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "firefox", "flow": "xtls-rprx-vision", "servername": "glyphs.larchstatic.com", "reality-opts": {"public-key": "17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM", "short-id": "c41e35299956dfb4"}}
-  - {"name": "🇦🇪 AE | VLESS | @red2ray #1 [medium]", "server": "212.192.3.63", "port": 9543, "type": "vless", "skip-cert-verify": true, "uuid": "920b3cd9-4f82-4669-bbd2-d4a28b9052c6", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "firefox", "flow": "xtls-rprx-vision", "servername": "storage.yandexcloud.net", "reality-opts": {"public-key": "M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc", "short-id": "123abcdf"}}
+  - {"name": "🇦🇪 AE | VLESS | @beshkan #1 [fast]", "server": "217.60.57.76", "port": 8443, "type": "vless", "skip-cert-verify": true, "uuid": "d6f86ea2-e932-4ee8-aa54-e5203d42c173", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "firefox", "flow": "xtls-rprx-vision", "servername": "glyphs.larchstatic.com", "reality-opts": {"public-key": "17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM", "short-id": "c41e35299956dfb4"}}
+  - {"name": "🇦🇪 AE | VLESS | @red2ray #1 [fast]", "server": "212.192.3.63", "port": 9543, "type": "vless", "skip-cert-verify": true, "uuid": "920b3cd9-4f82-4669-bbd2-d4a28b9052c6", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "firefox", "flow": "xtls-rprx-vision", "servername": "storage.yandexcloud.net", "reality-opts": {"public-key": "M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc", "short-id": "123abcdf"}}
 proxy-groups:
   - name: "PROXY"
     type: select
     proxies:
       - '🇦🇪 AE | VLESS | @mehrosaboran #1 [fast]'
-      - '🇦🇪 AE | VLESS | @beshkan #1 [medium]'
-      - '🇦🇪 AE | VLESS | @red2ray #1 [medium]'
+      - '🇦🇪 AE | VLESS | @beshkan #1 [fast]'
+      - '🇦🇪 AE | VLESS | @red2ray #1 [fast]'
       - DIRECT
   - name: "Auto"
     type: url-test
     proxies:
       - '🇦🇪 AE | VLESS | @mehrosaboran #1 [fast]'
-      - '🇦🇪 AE | VLESS | @beshkan #1 [medium]'
-      - '🇦🇪 AE | VLESS | @red2ray #1 [medium]'
+      - '🇦🇪 AE | VLESS | @beshkan #1 [fast]'
+      - '🇦🇪 AE | VLESS | @red2ray #1 [fast]'
 rules:
   - GEOIP,IR,DIRECT
   - MATCH,PROXY
