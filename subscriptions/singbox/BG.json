@@ -50,9 +50,13 @@
       "tag": "select",
       "outbounds": [
         "auto",
+        "🇧🇬 BG | VLESS | @prrofile_purple #1 [fast]",
+        "🇧🇬 BG | VLESS | @prrofile_purple #2 [fast]",
         "🇧🇬 BG | VLESS | @hope_net #1 [fast]",
-        "🇧🇬 BG | SS | @netfreedom0 #1 [medium]",
-        "🇧🇬 BG | SS | @netfreedom0 #2 [medium]",
+        "🇧🇬 BG | VLESS | @nofiltering2 #1 [fast]",
+        "🇧🇬 BG | VLESS | @nofiltering2 #2 [fast]",
+        "🇧🇬 BG | SS | @netfreedom0 #1 [fast]",
+        "🇧🇬 BG | SS | @netfreedom0 #2 [fast]",
         "direct"
       ],
       "default": "auto"
@@ -61,14 +65,62 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
+        "🇧🇬 BG | VLESS | @prrofile_purple #1 [fast]",
+        "🇧🇬 BG | VLESS | @prrofile_purple #2 [fast]",
         "🇧🇬 BG | VLESS | @hope_net #1 [fast]",
-        "🇧🇬 BG | SS | @netfreedom0 #1 [medium]",
-        "🇧🇬 BG | SS | @netfreedom0 #2 [medium]"
+        "🇧🇬 BG | VLESS | @nofiltering2 #1 [fast]",
+        "🇧🇬 BG | VLESS | @nofiltering2 #2 [fast]",
+        "🇧🇬 BG | SS | @netfreedom0 #1 [fast]",
+        "🇧🇬 BG | SS | @netfreedom0 #2 [fast]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
       "tolerance": 50,
       "idle_timeout": "30m"
+    },
+    {
+      "type": "vless",
+      "tag": "🇧🇬 BG | VLESS | @prrofile_purple #1 [fast]",
+      "server": "p1real4.greewebservices.ir",
+      "server_port": 1260,
+      "uuid": "56795a1d-0ffd-464f-86fb-c5eddd3ecce0",
+      "network": "tcp",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "play.googleapis.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "ios"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8",
+          "short_id": "9b60d3"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇧🇬 BG | VLESS | @prrofile_purple #2 [fast]",
+      "server": "p11real1.greewebservices.ir",
+      "server_port": 1020,
+      "uuid": "56795a1d-0ffd-464f-86fb-c5eddd3ecce0",
+      "network": "tcp",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "play.googleapis.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "ios"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "GzjL8Jq6iNwatTxuqL9gXElWIUgtOfbbCDaZ_wHG5SY",
+          "short_id": "9b60d3"
+        }
+      }
     },
     {
       "type": "vless",
@@ -93,8 +145,42 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇧🇬 BG | VLESS | @nofiltering2 #1 [fast]",
+      "server": "87.120.92.186",
+      "server_port": 2087,
+      "uuid": "549766c3-fa5f-471e-8031-ffc1f8d5064f",
+      "network": "xhttp",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "maps.blog-forme.ru",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "mbi4BZAuiq_L6pfhG2xxWmtosq0Z1Pzf18fvNSWKMxY",
+          "short_id": "3258252d44113e23"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇧🇬 BG | VLESS | @nofiltering2 #2 [fast]",
+      "server": "87.120.92.186",
+      "server_port": 2087,
+      "uuid": "549766c3-fa5f-471e-8031-ffc1f8d5064f",
+      "network": "xhttp",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true
+      }
+    },
+    {
       "type": "shadowsocks",
-      "tag": "🇧🇬 BG | SS | @netfreedom0 #1 [medium]",
+      "tag": "🇧🇬 BG | SS | @netfreedom0 #1 [fast]",
       "server": "213.183.63.60",
       "server_port": 9066,
       "method": "aes-256-cfb",
@@ -106,7 +192,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇧🇬 BG | SS | @netfreedom0 #2 [medium]",
+      "tag": "🇧🇬 BG | SS | @netfreedom0 #2 [fast]",
       "server": "213.183.63.60",
       "server_port": 9064,
       "method": "aes-256-cfb",

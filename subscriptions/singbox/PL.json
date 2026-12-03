@@ -50,6 +50,7 @@
       "tag": "select",
       "outbounds": [
         "auto",
+        "🇵🇱 PL | VLESS | @outlinereleasedkey #1 [fast]",
         "🇵🇱 PL | SS | @hope_net #1 [fast]",
         "🇵🇱 PL | VLESS | @red2ray #1 [fast]",
         "direct"
@@ -60,6 +61,7 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
+        "🇵🇱 PL | VLESS | @outlinereleasedkey #1 [fast]",
         "🇵🇱 PL | SS | @hope_net #1 [fast]",
         "🇵🇱 PL | VLESS | @red2ray #1 [fast]"
       ],
@@ -67,6 +69,29 @@
       "interval": "3m",
       "tolerance": 50,
       "idle_timeout": "30m"
+    },
+    {
+      "type": "vless",
+      "tag": "🇵🇱 PL | VLESS | @outlinereleasedkey #1 [fast]",
+      "server": "48.102.174.147",
+      "server_port": 443,
+      "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
+      "flow": "xtls-rprx-vision",
+      "network": "tcp",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "lesson15.schoolpizorbz.xyz",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "Wpmzv6fsZD7Lgbxtad3Of-XEl6T2qnjq_GDLCh6eOAg",
+          "short_id": "4e1a1a1c3d18869e"
+        }
+      }
     },
     {
       "type": "shadowsocks",
