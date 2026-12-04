@@ -50,8 +50,9 @@
       "tag": "select",
       "outbounds": [
         "auto",
+        "🇷🇺 RU | VLESS | @mehrosaboran #1 [medium]",
         "🇷🇺 RU | VLESS | @prrofile_purple #1 [fast]",
-        "🇷🇺 RU | VLESS | @prrofile_purple #2 [fast]",
+        "🇷🇺 RU | VLESS | @prrofile_purple #2 [medium]",
         "direct"
       ],
       "default": "auto"
@@ -60,13 +61,37 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
+        "🇷🇺 RU | VLESS | @mehrosaboran #1 [medium]",
         "🇷🇺 RU | VLESS | @prrofile_purple #1 [fast]",
-        "🇷🇺 RU | VLESS | @prrofile_purple #2 [fast]"
+        "🇷🇺 RU | VLESS | @prrofile_purple #2 [medium]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
       "tolerance": 50,
       "idle_timeout": "30m"
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 RU | VLESS | @mehrosaboran #1 [medium]",
+      "server": "a58n97qm.newdomain.pro",
+      "server_port": 443,
+      "uuid": "b432a23a-acff-425c-bf69-70480cd6ed09",
+      "flow": "xtls-rprx-vision",
+      "network": "tcp",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "noda2.worldfly.io",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "EJHvw5K-FdQG4uUrOhb0rTfdDTXGqQpZmaF7RajRgW8",
+          "short_id": "24bdc58c105351b9"
+        }
+      }
     },
     {
       "type": "vless",
@@ -92,7 +117,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 RU | VLESS | @prrofile_purple #2 [fast]",
+      "tag": "🇷🇺 RU | VLESS | @prrofile_purple #2 [medium]",
       "server": "188.130.209.227",
       "server_port": 8443,
       "uuid": "a6be94fc-e742-4714-8a38-c8d7410ae066",

@@ -50,6 +50,7 @@
       "tag": "select",
       "outbounds": [
         "auto",
+        "🇨🇿 CZ | VLESS | @outlinereleasedkey #1 [fast]",
         "🇨🇿 CZ | VMESS | @freev2rays #1 [fast]",
         "direct"
       ],
@@ -59,12 +60,31 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
+        "🇨🇿 CZ | VLESS | @outlinereleasedkey #1 [fast]",
         "🇨🇿 CZ | VMESS | @freev2rays #1 [fast]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
       "tolerance": 50,
       "idle_timeout": "30m"
+    },
+    {
+      "type": "vless",
+      "tag": "🇨🇿 CZ | VLESS | @outlinereleasedkey #1 [fast]",
+      "server": "67.159.18.8",
+      "server_port": 8443,
+      "uuid": "b58564f3-bcc4-4af9-8a47-7ad8039cba93",
+      "network": "xhttp",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.novinky.cz",
+        "reality": {
+          "enabled": true,
+          "public_key": "T1ox3NAq2XpBQWzzHfro5L1ltDC6bv7ouFOYceuPmWQ",
+          "short_id": "27f8050c"
+        }
+      }
     },
     {
       "type": "vmess",

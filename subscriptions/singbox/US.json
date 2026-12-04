@@ -50,11 +50,10 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇺🇸 US | VLESS | @outline_ir #1 [fast]",
         "🇺🇸 US | SS | @outline_ir #1 [fast]",
+        "🇺🇸 US | VLESS | @outline_ir #1 [fast]",
         "🇺🇸 US | VLESS | @outline_ir #2 [fast]",
-        "🇺🇸 US | VLESS | @outline_ir #3 [fast]",
-        "🇺🇸 US | VLESS | @outline_ir #4 [fast]",
+        "🇺🇸 US | SS | @outline_ir #2 [fast]",
         "🇺🇸 US | VMESS | @orange_vpns #1 [fast]",
         "🇺🇸 US | VLESS | @mehrosaboran #1 [fast]",
         "🇺🇸 US | VLESS | @mehrosaboran #2 [fast]",
@@ -63,6 +62,7 @@
         "🇺🇸 US | VLESS | @ehsawn8 #1 [fast]",
         "🇺🇸 US | VLESS | @kafing_2 #1 [fast]",
         "🇺🇸 US | VLESS | @kafing_2 #2 [fast]",
+        "🇺🇸 US | SS | @outlinereleasedkey #1 [fast]",
         "🇺🇸 US | SS | @flyv2ray #1 [fast]",
         "🇺🇸 US | VLESS | @bored_vpn #1 [fast]",
         "🇺🇸 US | VLESS | @bored_vpn #2 [fast]",
@@ -114,11 +114,10 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇺🇸 US | VLESS | @outline_ir #1 [fast]",
         "🇺🇸 US | SS | @outline_ir #1 [fast]",
+        "🇺🇸 US | VLESS | @outline_ir #1 [fast]",
         "🇺🇸 US | VLESS | @outline_ir #2 [fast]",
-        "🇺🇸 US | VLESS | @outline_ir #3 [fast]",
-        "🇺🇸 US | VLESS | @outline_ir #4 [fast]",
+        "🇺🇸 US | SS | @outline_ir #2 [fast]",
         "🇺🇸 US | VMESS | @orange_vpns #1 [fast]",
         "🇺🇸 US | VLESS | @mehrosaboran #1 [fast]",
         "🇺🇸 US | VLESS | @mehrosaboran #2 [fast]",
@@ -127,6 +126,7 @@
         "🇺🇸 US | VLESS | @ehsawn8 #1 [fast]",
         "🇺🇸 US | VLESS | @kafing_2 #1 [fast]",
         "🇺🇸 US | VLESS | @kafing_2 #2 [fast]",
+        "🇺🇸 US | SS | @outlinereleasedkey #1 [fast]",
         "🇺🇸 US | SS | @flyv2ray #1 [fast]",
         "🇺🇸 US | VLESS | @bored_vpn #1 [fast]",
         "🇺🇸 US | VLESS | @bored_vpn #2 [fast]",
@@ -177,26 +177,6 @@
       "idle_timeout": "30m"
     },
     {
-      "type": "vless",
-      "tag": "🇺🇸 US | VLESS | @outline_ir #1 [fast]",
-      "server": "146.75.59.186",
-      "server_port": 443,
-      "uuid": "72881b3f-76f7-4cae-912d-e95e602a5ca4",
-      "network": "ws",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "community.fastly.steamstatic.com"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET",
-        "headers": {
-          "Host": "copy_az_channel_NUFiLTER_6i.global.ssl.fastly.net."
-        }
-      }
-    },
-    {
       "type": "shadowsocks",
       "tag": "🇺🇸 US | SS | @outline_ir #1 [fast]",
       "server": "185.215.132.18",
@@ -210,27 +190,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇺🇸 US | VLESS | @outline_ir #2 [fast]",
-      "server": "199.232.249.131",
-      "server_port": 443,
-      "uuid": "33751cb1-43ea-458c-8dc5-0b8993746bce",
-      "network": "ws",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "cdn.akamai.steamstatic.com"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET",
-        "headers": {
-          "Host": "copy_az_channel_NUFiLTER_17i.global.ssl.fastly.net."
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇺🇸 US | VLESS | @outline_ir #3 [fast]",
+      "tag": "🇺🇸 US | VLESS | @outline_ir #1 [fast]",
       "server": "199.232.249.131",
       "server_port": 443,
       "uuid": "33751cb1-43ea-458c-8dc5-0b8993746bce",
@@ -250,7 +210,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇺🇸 US | VLESS | @outline_ir #4 [fast]",
+      "tag": "🇺🇸 US | VLESS | @outline_ir #2 [fast]",
       "server": "us2.qik-fin.uk",
       "server_port": 443,
       "uuid": "3c4aa500-e3ae-4778-837b-f02dfea8c85f",
@@ -266,6 +226,18 @@
           "enabled": true,
           "fingerprint": "qq"
         }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇺🇸 US | SS | @outline_ir #2 [fast]",
+      "server": "66.23.203.19",
+      "server_port": 19690,
+      "method": "aes-128-gcm",
+      "password": "4e501338a6c03d7626f2fa0e09ed66d6",
+      "network": "tcp",
+      "tls": {
+        "enabled": true
       }
     },
     {
@@ -401,6 +373,18 @@
         "headers": {
           "Host": "sabzb2.global.ssl.fastly.net"
         }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇺🇸 US | SS | @outlinereleasedkey #1 [fast]",
+      "server": "67.220.73.247",
+      "server_port": 443,
+      "method": "chacha20-ietf-poly1305",
+      "password": "DGjtV63aPW3E",
+      "network": "tcp",
+      "tls": {
+        "enabled": true
       }
     },
     {
