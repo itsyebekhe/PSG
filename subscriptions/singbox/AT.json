@@ -50,8 +50,8 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇦🇹 AT | SS | @flyv2ray #1 [fast]",
         "🇦🇹 AT | VMESS | @Proxymelimon #1 [fast]",
+        "🇦🇹 AT | SS | @selinc #1 [fast]",
         "direct"
       ],
       "default": "auto"
@@ -60,25 +60,13 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇦🇹 AT | SS | @flyv2ray #1 [fast]",
-        "🇦🇹 AT | VMESS | @Proxymelimon #1 [fast]"
+        "🇦🇹 AT | VMESS | @Proxymelimon #1 [fast]",
+        "🇦🇹 AT | SS | @selinc #1 [fast]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
       "tolerance": 50,
       "idle_timeout": "30m"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇦🇹 AT | SS | @flyv2ray #1 [fast]",
-      "server": "152.53.1.57",
-      "server_port": 8388,
-      "method": "chacha20-ietf-poly1305",
-      "password": "AdawffFMHymlasRb0VOP3HFf7sTG5sJx",
-      "network": "tcp",
-      "tls": {
-        "enabled": true
-      }
     },
     {
       "type": "vmess",
@@ -95,6 +83,18 @@
       "tls": {
         "enabled": true,
         "server_name": "xmfhlpy.com"
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇦🇹 AT | SS | @selinc #1 [fast]",
+      "server": "152.53.1.57",
+      "server_port": 8388,
+      "method": "chacha20-ietf-poly1305",
+      "password": "AdawffFMHymlasRb0VOP3HFf7sTG5sJx",
+      "network": "tcp",
+      "tls": {
+        "enabled": true
       }
     },
     {
