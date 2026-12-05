@@ -52,10 +52,12 @@
         "auto",
         "🇳🇱 NL | VLESS | @orange_vpns #1 [fast]",
         "🇳🇱 NL | VLESS | @orange_vpns #2 [fast]",
+        "🇳🇱 NL | SS | @orange_vpns #1 [fast]",
         "🇳🇱 NL | VLESS | @orange_vpns #3 [fast]",
         "🇳🇱 NL | VLESS | @nofiltering2 #1 [fast]",
         "🇳🇱 NL | VLESS | @nofiltering2 #2 [fast]",
         "🇳🇱 NL | VLESS | @flyv2ray #1 [fast]",
+        "🇳🇱 NL | VLESS | @NamiraConfigs #1 [fast]",
         "🇳🇱 NL | VLESS | @qeshmserver #1 [fast]",
         "direct"
       ],
@@ -67,10 +69,12 @@
       "outbounds": [
         "🇳🇱 NL | VLESS | @orange_vpns #1 [fast]",
         "🇳🇱 NL | VLESS | @orange_vpns #2 [fast]",
+        "🇳🇱 NL | SS | @orange_vpns #1 [fast]",
         "🇳🇱 NL | VLESS | @orange_vpns #3 [fast]",
         "🇳🇱 NL | VLESS | @nofiltering2 #1 [fast]",
         "🇳🇱 NL | VLESS | @nofiltering2 #2 [fast]",
         "🇳🇱 NL | VLESS | @flyv2ray #1 [fast]",
+        "🇳🇱 NL | VLESS | @NamiraConfigs #1 [fast]",
         "🇳🇱 NL | VLESS | @qeshmserver #1 [fast]"
       ],
       "url": "https://www.gstatic.com/generate_204",
@@ -81,29 +85,6 @@
     {
       "type": "vless",
       "tag": "🇳🇱 NL | VLESS | @orange_vpns #1 [fast]",
-      "server": "51.158.206.97",
-      "server_port": 23576,
-      "uuid": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
-      "flow": "xtls-rprx-vision",
-      "network": "tcp",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "fuck.rkn",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
-          "short_id": "01"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇳🇱 NL | VLESS | @orange_vpns #2 [fast]",
       "server": "193.3.189.14",
       "server_port": 443,
       "uuid": "891f0db1-7a8c-40b5-9c47-39f540e12c64",
@@ -125,7 +106,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇳🇱 NL | VLESS | @orange_vpns #3 [fast]",
+      "tag": "🇳🇱 NL | VLESS | @orange_vpns #2 [fast]",
       "server": "31.77.9.66",
       "server_port": 443,
       "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
@@ -143,6 +124,41 @@
           "enabled": true,
           "public_key": "Ab7oAUxKPnFWCtz_KKs1iUgAZyV8-AxbBo6ojcngQjM",
           "short_id": "db0ba51484982eb2"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇳🇱 NL | SS | @orange_vpns #1 [fast]",
+      "server": "193.29.139.235",
+      "server_port": 443,
+      "method": "chacha20-ietf-poly1305",
+      "password": "oZIoA69Q8yhcQV8ka3Pa3A",
+      "network": "tcp",
+      "tls": {
+        "enabled": true
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇳🇱 NL | VLESS | @orange_vpns #3 [fast]",
+      "server": "51.158.206.34",
+      "server_port": 23576,
+      "uuid": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
+      "flow": "xtls-rprx-vision",
+      "network": "tcp",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "fuck.rkn",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
+          "short_id": "01"
         }
       }
     },
@@ -211,6 +227,28 @@
           "enabled": true,
           "public_key": "Ab7oAUxKPnFWCtz_KKs1iUgAZyV8-AxbBo6ojcngQjM",
           "short_id": "db0ba51484982eb2"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇳🇱 NL | VLESS | @NamiraConfigs #1 [fast]",
+      "server": "144.31.127.236",
+      "server_port": 443,
+      "uuid": "dfcaf0b8-9391-4707-bc39-27f9f0ddc93b",
+      "network": "xhttp",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "nl6.nihaoschool.space",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "3X9EvgweOA-Z1KCtkv_l9iqSu7UBBYgVlVR9Deh8t0k",
+          "short_id": "aa8b733b7d"
         }
       }
     },

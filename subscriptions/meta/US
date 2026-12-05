@@ -3,7 +3,6 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-  - {"name": "🇺🇸 US | VMESS | @orange_vpns #1 [fast]", "server": "38.91.107.49", "port": 18000, "type": "vmess", "skip-cert-verify": true, "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe", "alterId": 0, "cipher": "auto", "network": "tcp", "tls": false}
   - {"name": "🇺🇸 US | VLESS | @mehrosaboran #1 [fast]", "server": "167.82.64.7", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "XpnTeam-3", "network": "xhttp", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "cdn.akamai.steamstatic.com"}
   - {"name": "🇺🇸 US | VLESS | @mehrosaboran #2 [fast]", "server": "167.82.64.7", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "XpnTeam-5", "network": "xhttp", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "cdn.akamai.steamstatic.com"}
   - {"name": "🇺🇸 US | VLESS | @prrofile_purple #1 [fast]", "server": "199.232.8.223", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "771e1d71-bd9f-45fb-af00-b72423f9cd51", "network": "ws", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "global.fastly.com", "ws-opts": {"path": "", "headers": {"Host": "sevenfeshab.global.ssl.fastly.net."}}}
@@ -55,7 +54,6 @@ proxy-groups:
   - name: "PROXY"
     type: select
     proxies:
-      - '🇺🇸 US | VMESS | @orange_vpns #1 [fast]'
       - '🇺🇸 US | VLESS | @mehrosaboran #1 [fast]'
       - '🇺🇸 US | VLESS | @mehrosaboran #2 [fast]'
       - '🇺🇸 US | VLESS | @prrofile_purple #1 [fast]'
@@ -107,7 +105,6 @@ proxy-groups:
   - name: "Auto"
     type: url-test
     proxies:
-      - '🇺🇸 US | VMESS | @orange_vpns #1 [fast]'
       - '🇺🇸 US | VLESS | @mehrosaboran #1 [fast]'
       - '🇺🇸 US | VLESS | @mehrosaboran #2 [fast]'
       - '🇺🇸 US | VLESS | @prrofile_purple #1 [fast]'
