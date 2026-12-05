@@ -50,6 +50,7 @@
       "tag": "select",
       "outbounds": [
         "auto",
+        "🇸🇨 SC | VLESS | @outline_ir #1 [fast]",
         "🇸🇨 SC | VLESS | @tanhanet #1 [fast]",
         "direct"
       ],
@@ -59,12 +60,34 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
+        "🇸🇨 SC | VLESS | @outline_ir #1 [fast]",
         "🇸🇨 SC | VLESS | @tanhanet #1 [fast]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
       "tolerance": 50,
       "idle_timeout": "30m"
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇨 SC | VLESS | @outline_ir #1 [fast]",
+      "server": "196.240.125.227",
+      "server_port": 8443,
+      "uuid": "fedcf544-dc4f-4160-affc-d6aa35fc7e58",
+      "flow": "xtls-rprx-vision",
+      "network": "tcp",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "api-v1-6b10251e.vmagnum.win",
+        "alpn": [
+          "h2"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
     },
     {
       "type": "vless",

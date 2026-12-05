@@ -3,6 +3,7 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
+  - {"name": "🇨🇦 CA | VLESS | @outlinereleasedkey #1 [fast]", "server": "66.70.179.198", "port": 2053, "type": "vless", "skip-cert-verify": true, "uuid": "54e63e71-e69e-4955-ad51-20b8dcb23587", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "www.google.com", "reality-opts": {"public-key": "M4KMy1H25lBtgDaONRFg-p9bdDieF8a_8EruTljF5yU", "short-id": "d9706edfd06bbdd1"}}
   - {"name": "🇨🇦 CA | VLESS | @jokerv2ray #1 [fast]", "server": "23.227.60.12", "port": 2096, "type": "vless", "skip-cert-verify": true, "uuid": "dd777f39-2996-4269-b88f-0b64436d0274", "network": "ws", "tls": true, "udp": true, "client-fingerprint": "firefox", "servername": "joinchannel.jokerv2ray.store", "ws-opts": {"path": "", "headers": {"Host": "capitalnet.jokerv2ray.store"}}}
   - {"name": "🇨🇦 CA | VLESS | @jokerv2ray #2 [fast]", "server": "23.227.60.12", "port": 2096, "type": "vless", "skip-cert-verify": true, "uuid": "dd777f39-2996-4269-b88f-0b64436d0274", "network": "ws", "tls": true, "udp": true, "client-fingerprint": "firefox", "servername": "joinchannel.sameasyou.sbs", "ws-opts": {"path": "", "headers": {"Host": "capitalnet.sameasyou.sbs"}}}
   - {"name": "🇨🇦 CA | VLESS | @serverv2ray00 #1 [fast]", "server": "23.227.60.7", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "d672ec4f-afba-4f61-af09-eec872f97e99", "network": "ws", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "test43.pages.dev", "ws-opts": {"path": "", "headers": {"Host": "test43.pages.dev"}}}
@@ -10,6 +11,7 @@ proxy-groups:
   - name: "PROXY"
     type: select
     proxies:
+      - '🇨🇦 CA | VLESS | @outlinereleasedkey #1 [fast]'
       - '🇨🇦 CA | VLESS | @jokerv2ray #1 [fast]'
       - '🇨🇦 CA | VLESS | @jokerv2ray #2 [fast]'
       - '🇨🇦 CA | VLESS | @serverv2ray00 #1 [fast]'
@@ -17,6 +19,7 @@ proxy-groups:
   - name: "Auto"
     type: url-test
     proxies:
+      - '🇨🇦 CA | VLESS | @outlinereleasedkey #1 [fast]'
       - '🇨🇦 CA | VLESS | @jokerv2ray #1 [fast]'
       - '🇨🇦 CA | VLESS | @jokerv2ray #2 [fast]'
       - '🇨🇦 CA | VLESS | @serverv2ray00 #1 [fast]'

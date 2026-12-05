@@ -3,19 +3,16 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-  - {"name": "🇫🇮 FI | VLESS | @outline_ir #1 [fast]", "server": "213.176.17.26", "port": 80, "type": "vless", "skip-cert-verify": true, "uuid": "2cbf569e-c8f6-4ffb-bf17-495c8d7f1ea2", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
   - {"name": "🇫🇮 FI | VLESS | @orange_vpns #1 [fast]", "server": "77.83.247.149", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "22ddd10f-c3c9-5f31-a315-1b8928b4a38c", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "flow": "xtls-rprx-vision", "servername": "www.cloudflare.com", "reality-opts": {"public-key": "RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA", "short-id": "1b430b2d"}}
 proxy-groups:
   - name: "PROXY"
     type: select
     proxies:
-      - '🇫🇮 FI | VLESS | @outline_ir #1 [fast]'
       - '🇫🇮 FI | VLESS | @orange_vpns #1 [fast]'
       - DIRECT
   - name: "Auto"
     type: url-test
     proxies:
-      - '🇫🇮 FI | VLESS | @outline_ir #1 [fast]'
       - '🇫🇮 FI | VLESS | @orange_vpns #1 [fast]'
 rules:
   - GEOIP,IR,DIRECT
