@@ -5,8 +5,8 @@ log-level: info
 proxies:
   - {"name": "🇬🇧 GB | VLESS | @ehsawn8 #1 [fast]", "server": "151.101.56.9", "port": 80, "type": "vless", "skip-cert-verify": true, "uuid": "d8b3f1c4-94c7-423e-a03a-bfa7f6af0ea1", "network": "ws", "tls": false, "udp": true, "client-fingerprint": "chrome", "ws-opts": {"path": "", "headers": {"Host": "freekabotar.global.ssl.fastly.net"}}}
   - {"name": "🇬🇧 GB | VLESS | @outlinereleasedkey #1 [fast]", "server": "51.89.194.151", "port": 2053, "type": "vless", "skip-cert-verify": true, "uuid": "7a321450-69a3-4fe5-b347-ad2169e5d284", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "firefox", "servername": "www.apple.com", "reality-opts": {"public-key": "OZR8SI6JUFl7nNcJHJb9gMFs_l9so3FRoYVHGNE9MFA", "short-id": "c36042c276917a43"}}
-  - {"name": "🇬🇧 GB | VLESS | @privatevpns #1 [fast]", "server": "18.171.100.226", "port": 22222, "type": "vless", "skip-cert-verify": true, "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
-  - {"name": "🇬🇧 GB | VLESS | @privatevpns #2 [fast]", "server": "18.134.114.42", "port": 22222, "type": "vless", "skip-cert-verify": true, "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
+  - {"name": "🇬🇧 GB | VLESS | @privatevpns #1 [fast]", "server": "3.9.72.184", "port": 22222, "type": "vless", "skip-cert-verify": true, "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
+  - {"name": "🇬🇧 GB | VLESS | @NamiraConfigs #1 [fast]", "server": "3e20f9103865.xirzema.ir", "port": 2096, "type": "vless", "skip-cert-verify": true, "uuid": "56f3c769-4498-4cf9-a931-e89433ddcd22", "network": "grpc", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "www.amd.com", "grpc-opts": {"grpc-service-name": "core.v1.StreamService"}, "reality-opts": {"public-key": "g6Iy_yc7IK3XWL3OqKx4g5qNYrZ9HaMSqivRiakDTWw", "short-id": "e545aee2896a5609"}}
 proxy-groups:
   - name: "PROXY"
     type: select
@@ -14,7 +14,7 @@ proxy-groups:
       - '🇬🇧 GB | VLESS | @ehsawn8 #1 [fast]'
       - '🇬🇧 GB | VLESS | @outlinereleasedkey #1 [fast]'
       - '🇬🇧 GB | VLESS | @privatevpns #1 [fast]'
-      - '🇬🇧 GB | VLESS | @privatevpns #2 [fast]'
+      - '🇬🇧 GB | VLESS | @NamiraConfigs #1 [fast]'
       - DIRECT
   - name: "Auto"
     type: url-test
@@ -22,7 +22,7 @@ proxy-groups:
       - '🇬🇧 GB | VLESS | @ehsawn8 #1 [fast]'
       - '🇬🇧 GB | VLESS | @outlinereleasedkey #1 [fast]'
       - '🇬🇧 GB | VLESS | @privatevpns #1 [fast]'
-      - '🇬🇧 GB | VLESS | @privatevpns #2 [fast]'
+      - '🇬🇧 GB | VLESS | @NamiraConfigs #1 [fast]'
 rules:
   - GEOIP,IR,DIRECT
   - MATCH,PROXY
