@@ -4,9 +4,9 @@
 
 ### سازنده اشتراک پروکسی
 
-![Updated](https://img.shields.io/badge/بروزرسانی-2026-12-05-blue?style=flat-square)
+![Updated](https://img.shields.io/badge/بروزرسانی-2026-12-06-blue?style=flat-square)
 ![Configs](https://img.shields.io/badge/کانفیگ-297-green?style=flat-square)
-![Lite](https://img.shields.io/badge/سبک-145-cyan?style=flat-square)
+![Lite](https://img.shields.io/badge/سبک-146-cyan?style=flat-square)
 ![Channels](https://img.shields.io/badge/کانال-81-orange?style=flat-square)
 ![Countries](https://img.shields.io/badge/کشور-31-purple?style=flat-square)
 
@@ -20,16 +20,16 @@
 
 | | |
 |:---|:---|
-| 🔢 **297** کانفیگ | 🪶 **145** سبک |
+| 🔢 **297** کانفیگ | 🪶 **146** سبک |
 | 📡 **81** کانال | 🌍 **31** کشور |
-| ☁️ **198** کلودفلر | ⚡ **475** سریع |
+| ☁️ **199** کلودفلر | ⚡ **488** سریع |
 
 <details>
 <summary><b>⚡ توزیع پروتکل‌ها</b></summary>
 
-> 🔒 **VLESS** `███████████████` 346 (116.5%)
+> 🔒 **VLESS** `███████████████` 347 (116.8%)
 > ⚡ **REALITY** `███░░░░░░░░░░░░` 77 (25.9%)
-> 🔑 **SS** `██░░░░░░░░░░░░░` 50 (16.8%)
+> 🔑 **SS** `██░░░░░░░░░░░░░` 49 (16.5%)
 > 🛡️ **VMESS** `░░░░░░░░░░░░░░░` 23 (7.7%)
 
 </details>
@@ -37,12 +37,12 @@
 <details>
 <summary><b>🌍 توزیع کشورها</b></summary>
 
-> 🇽🇽 **XX** `████████████` 191
+> 🇽🇽 **XX** `████████████` 192
 > 🇺🇸 **US** `██████░░░░░░` 98
 > 🇩🇪 **DE** `██░░░░░░░░░░` 38
-> 🇬🇧 **GB** `█░░░░░░░░░░░` 27
-> 🇸🇪 **SE** `█░░░░░░░░░░░` 26
-> 🇳🇱 **NL** `█░░░░░░░░░░░` 21
+> 🇸🇪 **SE** `█░░░░░░░░░░░` 27
+> 🇬🇧 **GB** `█░░░░░░░░░░░` 26
+> 🇳🇱 **NL** `█░░░░░░░░░░░` 20
 > 🇮🇷 **IR** `░░░░░░░░░░░░` 14
 > 🇫🇷 **FR** `░░░░░░░░░░░░` 13
 > 🇧🇬 **BG** `░░░░░░░░░░░░` 10
@@ -58,8 +58,8 @@
 <details>
 <summary><b>🚀 توزیع سرعت</b></summary>
 
-> ⚡ **سریع** — 475 کانفیگ (کمتر از ۲۰۰ms)
-> 🟡 **متوسط** — 21 کانفیگ (۲۰۰-۵۰۰ms)
+> ⚡ **سریع** — 488 کانفیگ (کمتر از ۲۰۰ms)
+> 🟡 **متوسط** — 8 کانفیگ (۲۰۰-۵۰۰ms)
 > 🐢 **کند** — 0 کانفیگ (بیش از ۵۰۰ms)
 
 </details>
@@ -155,8 +155,8 @@
 26. **@new_proxy_channel** — 6 configs — New Proxy
 27. **@flyv2ray** — 5 configs — FlyV2ray
 28. **@free1_vpn** — 5 configs — Free_VPN v2ray NapsternetV cus
-29. **@father_vpn** — 5 configs — Father vpn Proxy V2rayNg
-30. **@beshkan** — 5 configs — بشکن Beshkan
+29. **@beshkan** — 5 configs — بشکن Beshkan
+30. **@free4allvpn** — 5 configs — Shadowsocks Outline Vmess Vles
 
 ---
 

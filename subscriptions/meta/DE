@@ -25,7 +25,7 @@ proxies:
   - {"name": "🇩🇪 DE | VMESS | @khoneproxy #1 [fast]", "server": "142.132.163.200", "port": 80, "type": "vmess", "skip-cert-verify": true, "uuid": "7f965e3e-b03f-455e-a96e-01b61f72537a", "alterId": 0, "cipher": "auto", "network": "ws", "tls": false, "ws-opts": {"path": "/graphql", "headers": {"Host": "142.132.163.200"}}}
   - {"name": "🇩🇪 DE | VMESS | @khoneproxy #2 [fast]", "server": "5.75.150.23", "port": 443, "type": "vmess", "skip-cert-verify": true, "uuid": "6b7cbc41-fb80-41a8-8eb6-b5bdb0e86147", "alterId": 0, "cipher": "auto", "network": "tcp", "tls": false}
   - {"name": "🇩🇪 DE | VMESS | @khoneproxy #3 [fast]", "server": "167.235.205.182", "port": 443, "type": "vmess", "skip-cert-verify": true, "uuid": "6b7cbc41-fb80-41a8-8eb6-b5bdb0e86147", "alterId": 0, "cipher": "auto", "network": "tcp", "tls": false}
-  - {"name": "🇩🇪 DE | VLESS | @nepo_v2ray #1 [medium]", "server": "49.13.27.100", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "5f8c9ef2-d6a5-4ef2-bc68-eeef97f6b6af", "network": "grpc", "tls": true, "udp": true, "client-fingerprint": "firefox", "servername": "*.gsmarena.com", "grpc-opts": {"grpc-service-name": "@ipV2Ray"}, "reality-opts": {"public-key": "AQ_czQOq5paFHTJMjxD-uLklfIDCammNofaA8QggRjg", "short-id": "1fefa3a0"}}
+  - {"name": "🇩🇪 DE | VLESS | @nepo_v2ray #1 [fast]", "server": "49.13.27.100", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "5f8c9ef2-d6a5-4ef2-bc68-eeef97f6b6af", "network": "grpc", "tls": true, "udp": true, "client-fingerprint": "firefox", "servername": "*.gsmarena.com", "grpc-opts": {"grpc-service-name": "@ipV2Ray"}, "reality-opts": {"public-key": "AQ_czQOq5paFHTJMjxD-uLklfIDCammNofaA8QggRjg", "short-id": "1fefa3a0"}}
   - {"name": "🇩🇪 DE | VMESS | @ir_netproxy #1 [fast]", "server": "172.67.207.114", "port": 443, "type": "vmess", "skip-cert-verify": true, "uuid": "03fcc618-b93d-6796-6aed-8a38c975d581", "alterId": 1, "cipher": "auto", "network": "ws", "tls": true, "ws-opts": {"path": "linkvws", "headers": {"Host": "ophelia.mom"}}}
 proxy-groups:
   - name: "PROXY"
@@ -53,7 +53,7 @@ proxy-groups:
       - '🇩🇪 DE | VMESS | @khoneproxy #1 [fast]'
       - '🇩🇪 DE | VMESS | @khoneproxy #2 [fast]'
       - '🇩🇪 DE | VMESS | @khoneproxy #3 [fast]'
-      - '🇩🇪 DE | VLESS | @nepo_v2ray #1 [medium]'
+      - '🇩🇪 DE | VLESS | @nepo_v2ray #1 [fast]'
       - '🇩🇪 DE | VMESS | @ir_netproxy #1 [fast]'
       - DIRECT
   - name: "Auto"
@@ -81,7 +81,7 @@ proxy-groups:
       - '🇩🇪 DE | VMESS | @khoneproxy #1 [fast]'
       - '🇩🇪 DE | VMESS | @khoneproxy #2 [fast]'
       - '🇩🇪 DE | VMESS | @khoneproxy #3 [fast]'
-      - '🇩🇪 DE | VLESS | @nepo_v2ray #1 [medium]'
+      - '🇩🇪 DE | VLESS | @nepo_v2ray #1 [fast]'
       - '🇩🇪 DE | VMESS | @ir_netproxy #1 [fast]'
 rules:
   - GEOIP,IR,DIRECT
