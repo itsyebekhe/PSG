@@ -50,11 +50,10 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇬🇧 GB | SS | @outline_ir #1 [fast]",
         "🇬🇧 GB | VLESS | @ehsawn8 #1 [fast]",
         "🇬🇧 GB | SS | @kafing_2 #1 [fast]",
         "🇬🇧 GB | SS | @nofiltering2 #1 [fast]",
-        "🇬🇧 GB | VLESS | @outlinereleasedkey #1 [fast]",
+        "🇬🇧 GB | VMESS | @outlinereleasedkey #1 [fast]",
         "🇬🇧 GB | SS | @free1_vpn #1 [fast]",
         "🇬🇧 GB | SS | @free1_vpn #2 [fast]",
         "🇬🇧 GB | SS | @free1_vpn #3 [fast]",
@@ -67,7 +66,6 @@
         "🇬🇧 GB | SS | @beshkan #4 [fast]",
         "🇬🇧 GB | SS | @free4allvpn #1 [fast]",
         "🇬🇧 GB | VLESS | @privatevpns #1 [fast]",
-        "🇬🇧 GB | VLESS | @NamiraConfigs #1 [fast]",
         "direct"
       ],
       "default": "auto"
@@ -76,11 +74,10 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇬🇧 GB | SS | @outline_ir #1 [fast]",
         "🇬🇧 GB | VLESS | @ehsawn8 #1 [fast]",
         "🇬🇧 GB | SS | @kafing_2 #1 [fast]",
         "🇬🇧 GB | SS | @nofiltering2 #1 [fast]",
-        "🇬🇧 GB | VLESS | @outlinereleasedkey #1 [fast]",
+        "🇬🇧 GB | VMESS | @outlinereleasedkey #1 [fast]",
         "🇬🇧 GB | SS | @free1_vpn #1 [fast]",
         "🇬🇧 GB | SS | @free1_vpn #2 [fast]",
         "🇬🇧 GB | SS | @free1_vpn #3 [fast]",
@@ -92,25 +89,12 @@
         "🇬🇧 GB | SS | @beshkan #3 [fast]",
         "🇬🇧 GB | SS | @beshkan #4 [fast]",
         "🇬🇧 GB | SS | @free4allvpn #1 [fast]",
-        "🇬🇧 GB | VLESS | @privatevpns #1 [fast]",
-        "🇬🇧 GB | VLESS | @NamiraConfigs #1 [fast]"
+        "🇬🇧 GB | VLESS | @privatevpns #1 [fast]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
       "tolerance": 50,
       "idle_timeout": "30m"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇬🇧 GB | SS | @outline_ir #1 [fast]",
-      "server": "57.129.138.142",
-      "server_port": 8080,
-      "method": "chacha20-ietf-poly1305",
-      "password": "3trhawxytex6gj93",
-      "network": "tcp",
-      "tls": {
-        "enabled": true
-      }
     },
     {
       "type": "vless",
@@ -153,25 +137,20 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇬🇧 GB | VLESS | @outlinereleasedkey #1 [fast]",
-      "server": "51.89.194.151",
-      "server_port": 2053,
-      "uuid": "7a321450-69a3-4fe5-b347-ad2169e5d284",
+      "type": "vmess",
+      "tag": "🇬🇧 GB | VMESS | @outlinereleasedkey #1 [fast]",
+      "server": "142.202.51.42",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "global_padding": false,
+      "authenticated_length": true,
       "network": "tcp",
-      "packet_encoding": "xudp",
+      "packet_encoding": "",
       "tls": {
         "enabled": true,
-        "server_name": "www.apple.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "OZR8SI6JUFl7nNcJHJb9gMFs_l9so3FRoYVHGNE9MFA",
-          "short_id": "c36042c276917a43"
-        }
+        "server_name": "xmfhlpy.com"
       }
     },
     {
@@ -309,41 +288,11 @@
     {
       "type": "vless",
       "tag": "🇬🇧 GB | VLESS | @privatevpns #1 [fast]",
-      "server": "3.9.72.184",
+      "server": "13.43.52.201",
       "server_port": 22222,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e",
       "network": "tcp",
       "packet_encoding": "xudp"
-    },
-    {
-      "type": "vless",
-      "tag": "🇬🇧 GB | VLESS | @NamiraConfigs #1 [fast]",
-      "server": "3e20f9103865.xirzema.ir",
-      "server_port": 2096,
-      "uuid": "56f3c769-4498-4cf9-a931-e89433ddcd22",
-      "network": "grpc",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.amd.com",
-        "alpn": [
-          "h2",
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "g6Iy_yc7IK3XWL3OqKx4g5qNYrZ9HaMSqivRiakDTWw",
-          "short_id": "e545aee2896a5609"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "core.v1.StreamService"
-      }
     },
     {
       "type": "direct",
