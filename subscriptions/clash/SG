@@ -1,0 +1,19 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+  - {"name": "🇸🇬 SG | VMESS | @outlinereleasedkey #1 [medium]", "server": "149.88.107.51", "port": 1270, "type": "vmess", "skip-cert-verify": true, "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735", "alterId": 0, "cipher": "auto", "network": "tcp", "tls": true}
+proxy-groups:
+  - name: "PROXY"
+    type: select
+    proxies:
+      - '🇸🇬 SG | VMESS | @outlinereleasedkey #1 [medium]'
+      - DIRECT
+  - name: "Auto"
+    type: url-test
+    proxies:
+      - '🇸🇬 SG | VMESS | @outlinereleasedkey #1 [medium]'
+rules:
+  - GEOIP,IR,DIRECT
+  - MATCH,PROXY
