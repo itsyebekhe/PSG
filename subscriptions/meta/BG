@@ -3,22 +3,28 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
+  - {"name": "🇧🇬 BG | VLESS | @mehrosaboran #1 [fast]", "server": "areal1.greewebservices.ir", "port": 2425, "type": "vless", "skip-cert-verify": true, "uuid": "805176fb-9aef-4dd9-88de-ffa8d66d7b83", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "play.googleapis.com", "reality-opts": {"public-key": "MnPGY1Vo4ZbYdpLRTYHoolv5s_pwO41karyJfnQ0F3o", "short-id": "9b60d3"}}
   - {"name": "🇧🇬 BG | VLESS | @prrofile_purple #1 [fast]", "server": "p1real4.greewebservices.ir", "port": 1260, "type": "vless", "skip-cert-verify": true, "uuid": "56795a1d-0ffd-464f-86fb-c5eddd3ecce0", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "ios", "servername": "play.googleapis.com", "reality-opts": {"public-key": "xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8", "short-id": "9b60d3"}}
   - {"name": "🇧🇬 BG | VLESS | @prrofile_purple #2 [fast]", "server": "p11real1.greewebservices.ir", "port": 1020, "type": "vless", "skip-cert-verify": true, "uuid": "56795a1d-0ffd-464f-86fb-c5eddd3ecce0", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "ios", "servername": "play.googleapis.com", "reality-opts": {"public-key": "GzjL8Jq6iNwatTxuqL9gXElWIUgtOfbbCDaZ_wHG5SY", "short-id": "9b60d3"}}
+  - {"name": "🇧🇬 BG | VLESS | @outlinereleasedkey #1 [fast]", "server": "195.123.226.21", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "6589c320-db68-43cd-a273-b46299bab355", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "random", "flow": "xtls-rprx-vision", "servername": "gateway.icloud.com", "reality-opts": {"public-key": "rabtI-ymNXBUvYYRwAw8DiR-1pdP7U0WPIaCBHEkgzo", "short-id": "77bb0d07bddbc832"}}
   - {"name": "🇧🇬 BG | VLESS | @hope_net #1 [fast]", "server": "p11real3.greewebservices.ir", "port": 1040, "type": "vless", "skip-cert-verify": true, "uuid": "1ca12389-0d86-4197-a79a-49d24539ce05", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "play.googleapis.com", "reality-opts": {"public-key": "xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8", "short-id": "9b60d3"}}
 proxy-groups:
   - name: "PROXY"
     type: select
     proxies:
+      - '🇧🇬 BG | VLESS | @mehrosaboran #1 [fast]'
       - '🇧🇬 BG | VLESS | @prrofile_purple #1 [fast]'
       - '🇧🇬 BG | VLESS | @prrofile_purple #2 [fast]'
+      - '🇧🇬 BG | VLESS | @outlinereleasedkey #1 [fast]'
       - '🇧🇬 BG | VLESS | @hope_net #1 [fast]'
       - DIRECT
   - name: "Auto"
     type: url-test
     proxies:
+      - '🇧🇬 BG | VLESS | @mehrosaboran #1 [fast]'
       - '🇧🇬 BG | VLESS | @prrofile_purple #1 [fast]'
       - '🇧🇬 BG | VLESS | @prrofile_purple #2 [fast]'
+      - '🇧🇬 BG | VLESS | @outlinereleasedkey #1 [fast]'
       - '🇧🇬 BG | VLESS | @hope_net #1 [fast]'
 rules:
   - GEOIP,IR,DIRECT

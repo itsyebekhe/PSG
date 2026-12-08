@@ -1,0 +1,19 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+  - {"name": "🇫🇮 FI | VLESS | @red2ray #1 [fast]", "server": "109.122.195.183", "port": 25565, "type": "vless", "skip-cert-verify": true, "uuid": "06fcc3c9-1853-4eaa-8ba4-de6b9a798939", "network": "xhttp", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "www.pinterest.com", "reality-opts": {"public-key": "SH1_0D6JE-K7bwRHK8vQGfFWv19R9vTH9IBrFm-VfWo", "short-id": "fdf99d671c6af0"}}
+proxy-groups:
+  - name: "PROXY"
+    type: select
+    proxies:
+      - '🇫🇮 FI | VLESS | @red2ray #1 [fast]'
+      - DIRECT
+  - name: "Auto"
+    type: url-test
+    proxies:
+      - '🇫🇮 FI | VLESS | @red2ray #1 [fast]'
+rules:
+  - GEOIP,IR,DIRECT
+  - MATCH,PROXY

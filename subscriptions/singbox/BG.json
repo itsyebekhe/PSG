@@ -50,8 +50,10 @@
       "tag": "select",
       "outbounds": [
         "auto",
+        "🇧🇬 BG | VLESS | @mehrosaboran #1 [fast]",
         "🇧🇬 BG | VLESS | @prrofile_purple #1 [fast]",
         "🇧🇬 BG | VLESS | @prrofile_purple #2 [fast]",
+        "🇧🇬 BG | VLESS | @outlinereleasedkey #1 [fast]",
         "🇧🇬 BG | VLESS | @hope_net #1 [fast]",
         "direct"
       ],
@@ -61,14 +63,38 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
+        "🇧🇬 BG | VLESS | @mehrosaboran #1 [fast]",
         "🇧🇬 BG | VLESS | @prrofile_purple #1 [fast]",
         "🇧🇬 BG | VLESS | @prrofile_purple #2 [fast]",
+        "🇧🇬 BG | VLESS | @outlinereleasedkey #1 [fast]",
         "🇧🇬 BG | VLESS | @hope_net #1 [fast]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
       "tolerance": 50,
       "idle_timeout": "30m"
+    },
+    {
+      "type": "vless",
+      "tag": "🇧🇬 BG | VLESS | @mehrosaboran #1 [fast]",
+      "server": "areal1.greewebservices.ir",
+      "server_port": 2425,
+      "uuid": "805176fb-9aef-4dd9-88de-ffa8d66d7b83",
+      "network": "tcp",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "play.googleapis.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "MnPGY1Vo4ZbYdpLRTYHoolv5s_pwO41karyJfnQ0F3o",
+          "short_id": "9b60d3"
+        }
+      }
     },
     {
       "type": "vless",
@@ -111,6 +137,29 @@
           "enabled": true,
           "public_key": "GzjL8Jq6iNwatTxuqL9gXElWIUgtOfbbCDaZ_wHG5SY",
           "short_id": "9b60d3"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇧🇬 BG | VLESS | @outlinereleasedkey #1 [fast]",
+      "server": "195.123.226.21",
+      "server_port": 443,
+      "uuid": "6589c320-db68-43cd-a273-b46299bab355",
+      "flow": "xtls-rprx-vision",
+      "network": "tcp",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "gateway.icloud.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "rabtI-ymNXBUvYYRwAw8DiR-1pdP7U0WPIaCBHEkgzo",
+          "short_id": "77bb0d07bddbc832"
         }
       }
     },
