@@ -50,6 +50,7 @@
       "tag": "select",
       "outbounds": [
         "auto",
+        "🇳🇴 NO | VLESS | @outlinereleasedkey #1 [fast]",
         "🇳🇴 NO | VLESS | @red2ray #1 [fast]",
         "direct"
       ],
@@ -59,12 +60,36 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
+        "🇳🇴 NO | VLESS | @outlinereleasedkey #1 [fast]",
         "🇳🇴 NO | VLESS | @red2ray #1 [fast]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
       "tolerance": 50,
       "idle_timeout": "30m"
+    },
+    {
+      "type": "vless",
+      "tag": "🇳🇴 NO | VLESS | @outlinereleasedkey #1 [fast]",
+      "server": "185.181.61.35",
+      "server_port": 8443,
+      "uuid": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11",
+      "flow": "xtls-rprx-vision",
+      "network": "tcp",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "no1.nfnpx.online",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "0umbNTMuKSeaTCDhINV7qSjDVagQtDcXMt1wXoz9TzQ",
+          "short_id": "80658c8c412c90a1"
+        }
+      }
     },
     {
       "type": "vless",

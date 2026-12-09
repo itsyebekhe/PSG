@@ -50,7 +50,6 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇯🇵 JP | SS | @outlinereleasedkey #1 [fast]",
         "🇯🇵 JP | SS | @bored_vpn #1 [fast]",
         "direct"
       ],
@@ -60,25 +59,12 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇯🇵 JP | SS | @outlinereleasedkey #1 [fast]",
         "🇯🇵 JP | SS | @bored_vpn #1 [fast]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
       "tolerance": 50,
       "idle_timeout": "30m"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇯🇵 JP | SS | @outlinereleasedkey #1 [fast]",
-      "server": "8.216.18.173",
-      "server_port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456",
-      "network": "tcp",
-      "tls": {
-        "enabled": true
-      }
     },
     {
       "type": "shadowsocks",
