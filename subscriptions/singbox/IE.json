@@ -50,10 +50,7 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇮🇪 IE | VLESS | @nofiltering2 #1 [fast]",
         "🇮🇪 IE | SS | @bored_vpn #1 [fast]",
-        "🇮🇪 IE | VLESS | @NamiraConfigs #1 [fast]",
-        "🇮🇪 IE | VLESS | @NamiraConfigs #2 [fast]",
         "direct"
       ],
       "default": "auto"
@@ -62,10 +59,7 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇮🇪 IE | VLESS | @nofiltering2 #1 [fast]",
-        "🇮🇪 IE | SS | @bored_vpn #1 [fast]",
-        "🇮🇪 IE | VLESS | @NamiraConfigs #1 [fast]",
-        "🇮🇪 IE | VLESS | @NamiraConfigs #2 [fast]"
+        "🇮🇪 IE | SS | @bored_vpn #1 [fast]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -73,82 +67,15 @@
       "idle_timeout": "30m"
     },
     {
-      "type": "vless",
-      "tag": "🇮🇪 IE | VLESS | @nofiltering2 #1 [fast]",
-      "server": "zibanabz.jonsonvip.ir",
-      "server_port": 3939,
-      "uuid": "28148d85-ca5a-4068-b3f4-25300ef37f7a",
-      "flow": "xtls-rprx-vision",
-      "network": "tcp",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "ai.android",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "dnnN66V_xqEbGoG5P8E_Zqk3TaZt2lM4SI9N7Ana7FA",
-          "short_id": "d9a2600fdecd7be2"
-        }
-      }
-    },
-    {
       "type": "shadowsocks",
       "tag": "🇮🇪 IE | SS | @bored_vpn #1 [fast]",
-      "server": "52.236.66.41",
+      "server": "40.112.65.152",
       "server_port": 443,
       "method": "chacha20-ietf-poly1305",
-      "password": "6bfIEo8ZyJycDRxH",
+      "password": "xkGgYccTJ8ngwNAg",
       "network": "tcp",
       "tls": {
         "enabled": true
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇮🇪 IE | VLESS | @NamiraConfigs #1 [fast]",
-      "server": "212.80.221.85",
-      "server_port": 2083,
-      "uuid": "67333e70-6dec-4a66-ae01-37d951dfbc81",
-      "network": "tcp",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "play.google.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "34LGZRaXmTZ60EBrxDOjXG5yiisKpgmcsuBV3aEWqUc",
-          "short_id": "1f3760e88518b10f"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇮🇪 IE | VLESS | @NamiraConfigs #2 [fast]",
-      "server": "212.80.221.85",
-      "server_port": 9015,
-      "uuid": "67333e70-6dec-4a66-ae01-37d951dfbc81",
-      "network": "tcp",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "play.google.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "mz5lSUWV-B9o6uQn796CdJlgnbXAVIui0h5YN4PSuBA",
-          "short_id": "8826b7cfac14b331"
-        }
       }
     },
     {
