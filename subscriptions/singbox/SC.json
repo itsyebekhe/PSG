@@ -50,8 +50,8 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇸🇨 SC | VLESS | @outline_ir #1 [fast]",
         "🇸🇨 SC | VLESS | @ai_duet #1 [fast]",
+        "🇸🇨 SC | VLESS | @bored_vpn #1 [medium]",
         "direct"
       ],
       "default": "auto"
@@ -60,34 +60,13 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇸🇨 SC | VLESS | @outline_ir #1 [fast]",
-        "🇸🇨 SC | VLESS | @ai_duet #1 [fast]"
+        "🇸🇨 SC | VLESS | @ai_duet #1 [fast]",
+        "🇸🇨 SC | VLESS | @bored_vpn #1 [medium]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
       "tolerance": 50,
       "idle_timeout": "30m"
-    },
-    {
-      "type": "vless",
-      "tag": "🇸🇨 SC | VLESS | @outline_ir #1 [fast]",
-      "server": "196.240.125.227",
-      "server_port": 8443,
-      "uuid": "fedcf544-dc4f-4160-affc-d6aa35fc7e58",
-      "flow": "xtls-rprx-vision",
-      "network": "tcp",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "api-v1-6b10251e.vmagnum.win",
-        "alpn": [
-          "h2"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
     },
     {
       "type": "vless",
@@ -107,6 +86,24 @@
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇨 SC | VLESS | @bored_vpn #1 [medium]",
+      "server": "196.242.10.27",
+      "server_port": 443,
+      "uuid": "2d6b68d0-8376-4338-8225-db1c8226a6eb",
+      "network": "tcp",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "8d3887t.nl25.h1clayd.shop",
+        "reality": {
+          "enabled": true,
+          "public_key": "U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM",
+          "short_id": "3c32e1d148f1b29c"
         }
       }
     },

@@ -50,8 +50,9 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇷🇺 RU | VLESS | @mehrosaboran #1 [medium]",
-        "🇷🇺 RU | VLESS | @prrofile_purple #1 [medium]",
+        "🇷🇺 RU | VLESS | @mehrosaboran #1 [fast]",
+        "🇷🇺 RU | VLESS | @prrofile_purple #1 [fast]",
+        "🇷🇺 RU | VLESS | @prrofile_purple #2 [fast]",
         "direct"
       ],
       "default": "auto"
@@ -60,8 +61,9 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇷🇺 RU | VLESS | @mehrosaboran #1 [medium]",
-        "🇷🇺 RU | VLESS | @prrofile_purple #1 [medium]"
+        "🇷🇺 RU | VLESS | @mehrosaboran #1 [fast]",
+        "🇷🇺 RU | VLESS | @prrofile_purple #1 [fast]",
+        "🇷🇺 RU | VLESS | @prrofile_purple #2 [fast]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -70,7 +72,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 RU | VLESS | @mehrosaboran #1 [medium]",
+      "tag": "🇷🇺 RU | VLESS | @mehrosaboran #1 [fast]",
       "server": "a58n97qm.newdomain.pro",
       "server_port": 443,
       "uuid": "b432a23a-acff-425c-bf69-70480cd6ed09",
@@ -93,7 +95,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 RU | VLESS | @prrofile_purple #1 [medium]",
+      "tag": "🇷🇺 RU | VLESS | @prrofile_purple #1 [fast]",
       "server": "g2de.velnix-services.ir",
       "server_port": 1080,
       "uuid": "250865f0-4a0f-4e2e-8d14-4c39a25d0bef",
@@ -110,6 +112,29 @@
           "enabled": true,
           "public_key": "qmCIBP5Y6Pu7oxY--0sOXglNvHV9byxo2cyVsfAqUiI",
           "short_id": "307eb35dbf3a5385"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 RU | VLESS | @prrofile_purple #2 [fast]",
+      "server": "188.130.209.227",
+      "server_port": 8443,
+      "uuid": "a6be94fc-e742-4714-8a38-c8d7410ae066",
+      "flow": "xtls-rprx-vision",
+      "network": "tcp",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "edge-fr.extazy.org",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "ygxQyBcJzlLgpSl3MCRDDiFET4TT-3wxa4GdG1obkCY",
+          "short_id": "ba4b2afa9e7193ea"
         }
       }
     },
