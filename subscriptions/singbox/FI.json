@@ -50,8 +50,7 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇫🇮 FI | SS | @orange_vpns #1 [fast]",
-        "🇫🇮 FI | VLESS | @bored_vpn #1 [fast]",
+        "🇫🇮 FI | VLESS | @outlinereleasedkey #1 [fast]",
         "direct"
       ],
       "default": "auto"
@@ -60,8 +59,7 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇫🇮 FI | SS | @orange_vpns #1 [fast]",
-        "🇫🇮 FI | VLESS | @bored_vpn #1 [fast]"
+        "🇫🇮 FI | VLESS | @outlinereleasedkey #1 [fast]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -69,33 +67,20 @@
       "idle_timeout": "30m"
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇫🇮 FI | SS | @orange_vpns #1 [fast]",
-      "server": "ssospsll.rovfelo.ir",
-      "server_port": 58413,
-      "method": "2022-blake3-aes-128-gcm",
-      "password": "Qe2jWXfTcV+3WjuDp55hOQ==:iPwhuUnfvege100tQ9c14Q==",
-      "network": "tcp",
-      "tls": {
-        "enabled": true
-      }
-    },
-    {
       "type": "vless",
-      "tag": "🇫🇮 FI | VLESS | @bored_vpn #1 [fast]",
-      "server": "144.31.150.19",
-      "server_port": 443,
-      "uuid": "06285b43-b428-4512-9e49-715154406d4a",
-      "flow": "xtls-rprx-vision",
-      "network": "tcp",
+      "tag": "🇫🇮 FI | VLESS | @outlinereleasedkey #1 [fast]",
+      "server": "109.122.195.183",
+      "server_port": 25565,
+      "uuid": "06fcc3c9-1853-4eaa-8ba4-de6b9a798939",
+      "network": "xhttp",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
-        "server_name": "fi-outgress.cdn.msemse.ru",
+        "server_name": "www.pinterest.com",
         "reality": {
           "enabled": true,
-          "public_key": "9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww",
-          "short_id": "56cf3d9448b626bf"
+          "public_key": "SH1_0D6JE-K7bwRHK8vQGfFWv19R9vTH9IBrFm-VfWo",
+          "short_id": "fdf99d671c6af0"
         }
       }
     },

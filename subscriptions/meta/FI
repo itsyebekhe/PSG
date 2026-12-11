@@ -3,17 +3,17 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-  - {"name": "🇫🇮 FI | VLESS | @bored_vpn #1 [fast]", "server": "144.31.150.19", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "06285b43-b428-4512-9e49-715154406d4a", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "flow": "xtls-rprx-vision", "servername": "fi-outgress.cdn.msemse.ru", "reality-opts": {"public-key": "9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww", "short-id": "56cf3d9448b626bf"}}
+  - {"name": "🇫🇮 FI | VLESS | @outlinereleasedkey #1 [fast]", "server": "109.122.195.183", "port": 25565, "type": "vless", "skip-cert-verify": true, "uuid": "06fcc3c9-1853-4eaa-8ba4-de6b9a798939", "network": "xhttp", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "www.pinterest.com", "reality-opts": {"public-key": "SH1_0D6JE-K7bwRHK8vQGfFWv19R9vTH9IBrFm-VfWo", "short-id": "fdf99d671c6af0"}}
 proxy-groups:
   - name: "PROXY"
     type: select
     proxies:
-      - '🇫🇮 FI | VLESS | @bored_vpn #1 [fast]'
+      - '🇫🇮 FI | VLESS | @outlinereleasedkey #1 [fast]'
       - DIRECT
   - name: "Auto"
     type: url-test
     proxies:
-      - '🇫🇮 FI | VLESS | @bored_vpn #1 [fast]'
+      - '🇫🇮 FI | VLESS | @outlinereleasedkey #1 [fast]'
 rules:
   - GEOIP,IR,DIRECT
   - MATCH,PROXY

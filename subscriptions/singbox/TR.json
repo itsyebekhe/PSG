@@ -50,6 +50,7 @@
       "tag": "select",
       "outbounds": [
         "auto",
+        "🇹🇷 TR | VLESS | @orange_vpns #1 [fast]",
         "🇹🇷 TR | SS | @mtproxy22_v2ray #1 [fast]",
         "direct"
       ],
@@ -59,12 +60,36 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
+        "🇹🇷 TR | VLESS | @orange_vpns #1 [fast]",
         "🇹🇷 TR | SS | @mtproxy22_v2ray #1 [fast]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
       "tolerance": 50,
       "idle_timeout": "30m"
+    },
+    {
+      "type": "vless",
+      "tag": "🇹🇷 TR | VLESS | @orange_vpns #1 [fast]",
+      "server": "trtn.fusetea.ir",
+      "server_port": 4545,
+      "uuid": "b5fa8497-0473-44e0-b85c-30e3151ba72a",
+      "network": "xhttp",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.aparat.com",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "NzBAI3nli7Fb9FwociYTkMlpSF9uWaB2IbtI5glHMDM",
+          "short_id": "1d1307693a8f18f9"
+        }
+      }
     },
     {
       "type": "shadowsocks",
