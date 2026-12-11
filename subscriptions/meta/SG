@@ -1,0 +1,19 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+  - {"name": "🇸🇬 SG | VLESS | @netfreedom0 #1 [medium]", "server": "147.93.173.45", "port": 10444, "type": "vless", "skip-cert-verify": true, "uuid": "75c5f51b-d548-4eab-a26e-aa10fc3dbc7b", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "flow": "xtls-rprx-vision", "servername": "video.yandex.ru", "reality-opts": {"public-key": "0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo", "short-id": "8debcf36f1cc69ff"}}
+proxy-groups:
+  - name: "PROXY"
+    type: select
+    proxies:
+      - '🇸🇬 SG | VLESS | @netfreedom0 #1 [medium]'
+      - DIRECT
+  - name: "Auto"
+    type: url-test
+    proxies:
+      - '🇸🇬 SG | VLESS | @netfreedom0 #1 [medium]'
+rules:
+  - GEOIP,IR,DIRECT
+  - MATCH,PROXY

@@ -7,8 +7,7 @@ proxies:
   - {"name": "🇬🇧 GB | VLESS | @orange_vpns #1 [fast]", "server": "de-fra-2.opentun.net", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "faf1e445-794c-4c2d-8838-ccd886c99e8b", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "firefox", "flow": "xtls-rprx-vision", "servername": "www.bing.com", "reality-opts": {"public-key": "6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA", "short-id": "be7988e8"}}
   - {"name": "🇬🇧 GB | VLESS | @ehsawn8 #1 [fast]", "server": "151.101.56.9", "port": 80, "type": "vless", "skip-cert-verify": true, "uuid": "d8b3f1c4-94c7-423e-a03a-bfa7f6af0ea1", "network": "ws", "tls": false, "udp": true, "client-fingerprint": "chrome", "ws-opts": {"path": "", "headers": {"Host": "freekabotar.global.ssl.fastly.net"}}}
   - {"name": "🇬🇧 GB | VLESS | @free1_vpn #1 [fast]", "server": "uk.menzyla.ru", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "fb57976e-6bdf-4382-a0d7-8da0aa2c2d0f", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "uk.filezix.com", "reality-opts": {"public-key": "HQZtEaAIlF-frbPcDo6tB4nZCbO4qBf2hOI89B65UEM", "short-id": "dfed98d880ed9d00"}}
-  - {"name": "🇬🇧 GB | VLESS | @privatevpns #1 [fast]", "server": "16.61.75.36", "port": 22222, "type": "vless", "skip-cert-verify": true, "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
-  - {"name": "🇬🇧 GB | VLESS | @privatevpns #2 [fast]", "server": "13.43.39.38", "port": 22222, "type": "vless", "skip-cert-verify": true, "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
+  - {"name": "🇬🇧 GB | VLESS | @privatevpns #1 [fast]", "server": "18.168.229.173", "port": 22222, "type": "vless", "skip-cert-verify": true, "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
 proxy-groups:
   - name: "PROXY"
     type: select
@@ -18,7 +17,6 @@ proxy-groups:
       - '🇬🇧 GB | VLESS | @ehsawn8 #1 [fast]'
       - '🇬🇧 GB | VLESS | @free1_vpn #1 [fast]'
       - '🇬🇧 GB | VLESS | @privatevpns #1 [fast]'
-      - '🇬🇧 GB | VLESS | @privatevpns #2 [fast]'
       - DIRECT
   - name: "Auto"
     type: url-test
@@ -28,7 +26,6 @@ proxy-groups:
       - '🇬🇧 GB | VLESS | @ehsawn8 #1 [fast]'
       - '🇬🇧 GB | VLESS | @free1_vpn #1 [fast]'
       - '🇬🇧 GB | VLESS | @privatevpns #1 [fast]'
-      - '🇬🇧 GB | VLESS | @privatevpns #2 [fast]'
 rules:
   - GEOIP,IR,DIRECT
   - MATCH,PROXY

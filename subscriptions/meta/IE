@@ -3,17 +3,17 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-  - {"name": "🇮🇪 IE | VLESS | @nofiltering2 #1 [slow]", "server": "zibanabz.jonsonvip.ir", "port": 3939, "type": "vless", "skip-cert-verify": true, "uuid": "28148d85-ca5a-4068-b3f4-25300ef37f7a", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "firefox", "flow": "xtls-rprx-vision", "servername": "ai.android", "reality-opts": {"public-key": "dnnN66V_xqEbGoG5P8E_Zqk3TaZt2lM4SI9N7Ana7FA", "short-id": "d9a2600fdecd7be2"}}
+  - {"name": "🇮🇪 IE | VLESS | @nofiltering2 #1 [fast]", "server": "zibanabz.jonsonvip.ir", "port": 3939, "type": "vless", "skip-cert-verify": true, "uuid": "28148d85-ca5a-4068-b3f4-25300ef37f7a", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "firefox", "flow": "xtls-rprx-vision", "servername": "ai.android", "reality-opts": {"public-key": "dnnN66V_xqEbGoG5P8E_Zqk3TaZt2lM4SI9N7Ana7FA", "short-id": "d9a2600fdecd7be2"}}
 proxy-groups:
   - name: "PROXY"
     type: select
     proxies:
-      - '🇮🇪 IE | VLESS | @nofiltering2 #1 [slow]'
+      - '🇮🇪 IE | VLESS | @nofiltering2 #1 [fast]'
       - DIRECT
   - name: "Auto"
     type: url-test
     proxies:
-      - '🇮🇪 IE | VLESS | @nofiltering2 #1 [slow]'
+      - '🇮🇪 IE | VLESS | @nofiltering2 #1 [fast]'
 rules:
   - GEOIP,IR,DIRECT
   - MATCH,PROXY

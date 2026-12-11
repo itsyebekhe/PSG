@@ -1,4 +1,4 @@
-//profile-title: base64:UFNHIHwgSlA=
+//profile-title: base64:UFNHIHwgQlk=
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 //support-url: https://telegram.me/yebekhe
@@ -50,7 +50,7 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇯🇵 JP | SS | @bored_vpn #1 [medium]",
+        "🇧🇾 BY | VMESS | @ir_netproxy #1 [fast]",
         "direct"
       ],
       "default": "auto"
@@ -59,7 +59,7 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇯🇵 JP | SS | @bored_vpn #1 [medium]"
+        "🇧🇾 BY | VMESS | @ir_netproxy #1 [fast]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -67,16 +67,17 @@
       "idle_timeout": "30m"
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇯🇵 JP | SS | @bored_vpn #1 [medium]",
-      "server": "54.64.16.147",
-      "server_port": 8087,
-      "method": "chacha20-ietf-poly1305",
-      "password": "fuckfuckxjpgfw",
+      "type": "vmess",
+      "tag": "🇧🇾 BY | VMESS | @ir_netproxy #1 [fast]",
+      "server": "5.161.156.196",
+      "server_port": 443,
+      "uuid": "d20e38ef-1a4d-4009-a00d-2f0d44e3c65a",
+      "security": "auto",
+      "alter_id": 0,
+      "global_padding": false,
+      "authenticated_length": true,
       "network": "tcp",
-      "tls": {
-        "enabled": true
-      }
+      "packet_encoding": ""
     },
     {
       "type": "direct",

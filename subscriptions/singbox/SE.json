@@ -50,7 +50,7 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇸🇪 SE | VLESS | @outlinereleasedkey #1 [fast]",
+        "🇸🇪 SE | HY2 | @outlinereleasedkey #1 [fast]",
         "🇸🇪 SE | SS | @mtproxy22_v2ray #1 [fast]",
         "🇸🇪 SE | VLESS | @minovpnch #1 [fast]",
         "🇸🇪 SE | VLESS | @deli_servers #1 [fast]",
@@ -77,7 +77,7 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇸🇪 SE | VLESS | @outlinereleasedkey #1 [fast]",
+        "🇸🇪 SE | HY2 | @outlinereleasedkey #1 [fast]",
         "🇸🇪 SE | SS | @mtproxy22_v2ray #1 [fast]",
         "🇸🇪 SE | VLESS | @minovpnch #1 [fast]",
         "🇸🇪 SE | VLESS | @deli_servers #1 [fast]",
@@ -103,26 +103,17 @@
       "idle_timeout": "30m"
     },
     {
-      "type": "vless",
-      "tag": "🇸🇪 SE | VLESS | @outlinereleasedkey #1 [fast]",
-      "server": "62.93.166.155",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
-      "network": "tcp",
-      "packet_encoding": "xudp",
+      "type": "hysteria2",
+      "tag": "🇸🇪 SE | HY2 | @outlinereleasedkey #1 [fast]",
+      "server": "se-reserv.alderfield.apruxdomain.xyz",
+      "server_port": 443,
+      "password": "96c05d38-f509-4968-8970-4a11918983ec",
       "tls": {
         "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
+        "server_name": "se-reserv.alderfield.apruxdomain.xyz",
+        "alpn": [
+          "h3"
+        ]
       }
     },
     {

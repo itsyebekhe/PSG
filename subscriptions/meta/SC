@@ -3,20 +3,23 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
+  - {"name": "🇸🇨 SC | VLESS | @bored_vpn #1 [fast]", "server": "196.242.10.27", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "2d6b68d0-8376-4338-8225-db1c8226a6eb", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "8d3887t.nl25.h1clayd.shop", "reality-opts": {"public-key": "U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM", "short-id": "3c32e1d148f1b29c"}}
+  - {"name": "🇸🇨 SC | VLESS | @bored_vpn #2 [fast]", "server": "196.240.6.121", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "3b6238aa-cd74-4798-8166-c57795a80c12", "network": "xhttp", "tls": true, "udp": true, "client-fingerprint": "firefox", "servername": "3b6238aa.ferrin.uk"}
   - {"name": "🇸🇨 SC | VLESS | @ai_duet #1 [fast]", "server": "45.130.125.160", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "406d8436-0eb9-4eb2-84fb-960e076ffba6", "network": "xhttp", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "de.lezzatzone.ir"}
-  - {"name": "🇸🇨 SC | VLESS | @bored_vpn #1 [medium]", "server": "196.242.10.27", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "2d6b68d0-8376-4338-8225-db1c8226a6eb", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "8d3887t.nl25.h1clayd.shop", "reality-opts": {"public-key": "U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM", "short-id": "3c32e1d148f1b29c"}}
 proxy-groups:
   - name: "PROXY"
     type: select
     proxies:
+      - '🇸🇨 SC | VLESS | @bored_vpn #1 [fast]'
+      - '🇸🇨 SC | VLESS | @bored_vpn #2 [fast]'
       - '🇸🇨 SC | VLESS | @ai_duet #1 [fast]'
-      - '🇸🇨 SC | VLESS | @bored_vpn #1 [medium]'
       - DIRECT
   - name: "Auto"
     type: url-test
     proxies:
+      - '🇸🇨 SC | VLESS | @bored_vpn #1 [fast]'
+      - '🇸🇨 SC | VLESS | @bored_vpn #2 [fast]'
       - '🇸🇨 SC | VLESS | @ai_duet #1 [fast]'
-      - '🇸🇨 SC | VLESS | @bored_vpn #1 [medium]'
 rules:
   - GEOIP,IR,DIRECT
   - MATCH,PROXY
