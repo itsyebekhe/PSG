@@ -3,16 +3,19 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
+  - {"name": "🇱🇻 LV | VLESS | @outlinereleasedkey #1 [fast]", "server": "91.108.189.10", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "400a9bd2-6399-46c6-9f53-8cb8ffb2ba81", "network": "grpc", "tls": true, "udp": true, "client-fingerprint": "firefox", "servername": "91-108-189-10.sslip.io", "grpc-opts": {"grpc-service-name": "grpc"}, "reality-opts": {"public-key": "Der0ecA0XVxBF6ZDWRaH2piMh2cuCsDN1zqzr5HDB1M", "short-id": "cf24c8ef2fb0a005"}}
   - {"name": "🇱🇻 LV | VLESS | @free4allvpn #1 [fast]", "server": "195.135.252.28", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "099dbf2d-a8e0-406e-a85f-eba0ac9a68aa", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "flow": "xtls-rprx-vision", "servername": "yahoo.com", "reality-opts": {"public-key": "hGGVm0PiHJwNL34pBG6NLtbFGYVdcWhDu5zHYDoct08", "short-id": "4360e536"}}
 proxy-groups:
   - name: "PROXY"
     type: select
     proxies:
+      - '🇱🇻 LV | VLESS | @outlinereleasedkey #1 [fast]'
       - '🇱🇻 LV | VLESS | @free4allvpn #1 [fast]'
       - DIRECT
   - name: "Auto"
     type: url-test
     proxies:
+      - '🇱🇻 LV | VLESS | @outlinereleasedkey #1 [fast]'
       - '🇱🇻 LV | VLESS | @free4allvpn #1 [fast]'
 rules:
   - GEOIP,IR,DIRECT

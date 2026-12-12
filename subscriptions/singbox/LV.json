@@ -50,6 +50,7 @@
       "tag": "select",
       "outbounds": [
         "auto",
+        "🇱🇻 LV | VLESS | @outlinereleasedkey #1 [fast]",
         "🇱🇻 LV | VLESS | @free4allvpn #1 [fast]",
         "🇱🇻 LV | SS | @netfreedom0 #1 [fast]",
         "direct"
@@ -60,6 +61,7 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
+        "🇱🇻 LV | VLESS | @outlinereleasedkey #1 [fast]",
         "🇱🇻 LV | VLESS | @free4allvpn #1 [fast]",
         "🇱🇻 LV | SS | @netfreedom0 #1 [fast]"
       ],
@@ -67,6 +69,32 @@
       "interval": "3m",
       "tolerance": 50,
       "idle_timeout": "30m"
+    },
+    {
+      "type": "vless",
+      "tag": "🇱🇻 LV | VLESS | @outlinereleasedkey #1 [fast]",
+      "server": "91.108.189.10",
+      "server_port": 443,
+      "uuid": "400a9bd2-6399-46c6-9f53-8cb8ffb2ba81",
+      "network": "grpc",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "91-108-189-10.sslip.io",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "Der0ecA0XVxBF6ZDWRaH2piMh2cuCsDN1zqzr5HDB1M",
+          "short_id": "cf24c8ef2fb0a005"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "grpc"
+      }
     },
     {
       "type": "vless",

@@ -3,16 +3,19 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
+  - {"name": "🇨🇭 CH | VLESS | @outlinereleasedkey #1 [fast]", "server": "208.69.78.217", "port": 2053, "type": "vless", "skip-cert-verify": true, "uuid": "d29d7c7e-3dc0-4f21-9861-501ffbf936ae", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "www.apple.com", "reality-opts": {"public-key": "Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU", "short-id": "e5bf7369f94cab43"}}
   - {"name": "🇨🇭 CH | VLESS | @filtershekan_channel #1 [fast]", "server": "prvtch.titun.su", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "90157e25-cee1-4217-921e-91f300bc1a24", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "firefox", "flow": "xtls-rprx-vision", "servername": "perevodchiki.su", "reality-opts": {"public-key": "1vSZjvhZO01oAEH3b7eebR1qF5dLU1Dq2E7xu8pwGSs", "short-id": "428ef87fd47a3a32"}}
 proxy-groups:
   - name: "PROXY"
     type: select
     proxies:
+      - '🇨🇭 CH | VLESS | @outlinereleasedkey #1 [fast]'
       - '🇨🇭 CH | VLESS | @filtershekan_channel #1 [fast]'
       - DIRECT
   - name: "Auto"
     type: url-test
     proxies:
+      - '🇨🇭 CH | VLESS | @outlinereleasedkey #1 [fast]'
       - '🇨🇭 CH | VLESS | @filtershekan_channel #1 [fast]'
 rules:
   - GEOIP,IR,DIRECT

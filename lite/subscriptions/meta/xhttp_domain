@@ -6,6 +6,8 @@ proxies:
   - {"name": "همکاری_ملی", "server": "127.0.0.1", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "00000000-0000-0000-0000-000000000000", "network": "ws", "tls": false, "udp": true, "client-fingerprint": "chrome", "ws-opts": {"path": "", "headers": {"Host": "127.0.0.1"}}}
   - {"name": "جاویدشاه", "server": "127.0.0.1", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "00000000-0000-0000-0000-000000000000", "network": "ws", "tls": false, "udp": true, "client-fingerprint": "chrome", "ws-opts": {"path": "", "headers": {"Host": "127.0.0.1"}}}
   - {"name": "KingRezaPahlavi", "server": "127.0.0.1", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "00000000-0000-0000-0000-000000000000", "network": "ws", "tls": false, "udp": true, "client-fingerprint": "chrome", "ws-opts": {"path": "", "headers": {"Host": "127.0.0.1"}}}
+  - {"name": "🇮🇷 IR | VLESS | @nofiltering2 #1 [medium]", "server": "sos.zompen.ir", "port": 2087, "type": "vless", "skip-cert-verify": true, "uuid": "3c100886-f0c3-49da-9b0d-626201511d35", "network": "xhttp", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "sos.zompen.ir"}
+  - {"name": "🇺🇸 US | VLESS | @NamiraConfigs #1 [fast]", "server": "us2.x8lab.org", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "3e6302a4-bdd9-4fee-93ce-300638d289d2", "network": "xhttp", "tls": true, "udp": true, "client-fingerprint": "firefox", "servername": "s.tradingview.com", "reality-opts": {"public-key": "k9BuzZPnzofDcPTaa7ROHNIc9ww2jy3tLAJ04GuKvAQ", "short-id": "c44bcdb731f12c41"}}
   - {"name": "🇽🇽 XX | VLESS | @proxy_confiingir #2 [fast]", "server": "securitytrails.com", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "90c09d42-c5f6-4602-bba8-957df1ed5598", "network": "xhttp", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "cdn.nimrome.dpdns.org"}
 proxy-groups:
   - name: "PROXY"
@@ -14,6 +16,8 @@ proxy-groups:
       - 'همکاری_ملی'
       - 'جاویدشاه'
       - 'KingRezaPahlavi'
+      - '🇮🇷 IR | VLESS | @nofiltering2 #1 [medium]'
+      - '🇺🇸 US | VLESS | @NamiraConfigs #1 [fast]'
       - '🇽🇽 XX | VLESS | @proxy_confiingir #2 [fast]'
       - DIRECT
   - name: "Auto"
@@ -22,6 +26,8 @@ proxy-groups:
       - 'همکاری_ملی'
       - 'جاویدشاه'
       - 'KingRezaPahlavi'
+      - '🇮🇷 IR | VLESS | @nofiltering2 #1 [medium]'
+      - '🇺🇸 US | VLESS | @NamiraConfigs #1 [fast]'
       - '🇽🇽 XX | VLESS | @proxy_confiingir #2 [fast]'
 rules:
   - GEOIP,IR,DIRECT
