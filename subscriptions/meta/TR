@@ -1,0 +1,22 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+  - {"name": "🇹🇷 TR | VMESS | @Proxymelimon #1 [fast]", "server": "155.103.70.195", "port": 26779, "type": "vmess", "skip-cert-verify": true, "uuid": "82648b5b-b01f-4bee-b9dd-260144fe6be4", "alterId": 0, "cipher": "auto", "network": "tcp", "tls": false}
+  - {"name": "🇹🇷 TR | VLESS | @orange_vpns #1 [fast]", "server": "188.132.174.106", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "45e66283-51ea-4184-8104-bef27b73b989", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "firefox", "flow": "xtls-rprx-vision", "servername": "6eceedt.tr2.safetunn.shop", "reality-opts": {"public-key": "oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY", "short-id": "35743ad235e9b7aa"}}
+proxy-groups:
+  - name: "PROXY"
+    type: select
+    proxies:
+      - '🇹🇷 TR | VMESS | @Proxymelimon #1 [fast]'
+      - '🇹🇷 TR | VLESS | @orange_vpns #1 [fast]'
+      - DIRECT
+  - name: "Auto"
+    type: url-test
+    proxies:
+      - '🇹🇷 TR | VMESS | @Proxymelimon #1 [fast]'
+      - '🇹🇷 TR | VLESS | @orange_vpns #1 [fast]'
+rules:
+  - GEOIP,IR,DIRECT
+  - MATCH,PROXY

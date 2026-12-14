@@ -50,11 +50,12 @@
       "tag": "select",
       "outbounds": [
         "auto",
+        "🇺🇸 US | SS | @outline_ir #1 [fast]",
         "🇺🇸 US | VLESS | @mehrosaboran #1 [fast]",
         "🇺🇸 US | VLESS | @prrofile_purple #1 [fast]",
         "🇺🇸 US | VLESS | @prrofile_purple #2 [fast]",
         "🇺🇸 US | VLESS | @ehsawn8 #1 [fast]",
-        "🇺🇸 US | VLESS | @kafing_2 #1 [fast]",
+        "🇺🇸 US | VMESS | @outlinereleasedkey #1 [fast]",
         "🇺🇸 US | VMESS | @freev2rays #1 [fast]",
         "🇺🇸 US | VMESS | @freev2rays #2 [fast]",
         "🇺🇸 US | VLESS | @netmellianti #1 [fast]",
@@ -67,11 +68,6 @@
         "🇺🇸 US | VLESS | @jokerv2ray #1 [fast]",
         "🇺🇸 US | VLESS | @jokerv2ray #2 [fast]",
         "🇺🇸 US | VLESS | @jokerv2ray #3 [fast]",
-        "🇺🇸 US | VLESS | @outline_ir #1 [fast]",
-        "🇺🇸 US | SS | @outline_ir #1 [fast]",
-        "🇺🇸 US | VLESS | @NamiraConfigs #1 [fast]",
-        "🇺🇸 US | VLESS | @NamiraConfigs #2 [fast]",
-        "🇺🇸 US | VLESS | @NamiraConfigs #3 [fast]",
         "🇺🇸 US | VLESS | @iranvipnet #1 [fast]",
         "🇺🇸 US | VLESS | @iranvipnet #2 [fast]",
         "🇺🇸 US | VLESS | @iranvipnet #3 [fast]",
@@ -107,11 +103,12 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
+        "🇺🇸 US | SS | @outline_ir #1 [fast]",
         "🇺🇸 US | VLESS | @mehrosaboran #1 [fast]",
         "🇺🇸 US | VLESS | @prrofile_purple #1 [fast]",
         "🇺🇸 US | VLESS | @prrofile_purple #2 [fast]",
         "🇺🇸 US | VLESS | @ehsawn8 #1 [fast]",
-        "🇺🇸 US | VLESS | @kafing_2 #1 [fast]",
+        "🇺🇸 US | VMESS | @outlinereleasedkey #1 [fast]",
         "🇺🇸 US | VMESS | @freev2rays #1 [fast]",
         "🇺🇸 US | VMESS | @freev2rays #2 [fast]",
         "🇺🇸 US | VLESS | @netmellianti #1 [fast]",
@@ -124,11 +121,6 @@
         "🇺🇸 US | VLESS | @jokerv2ray #1 [fast]",
         "🇺🇸 US | VLESS | @jokerv2ray #2 [fast]",
         "🇺🇸 US | VLESS | @jokerv2ray #3 [fast]",
-        "🇺🇸 US | VLESS | @outline_ir #1 [fast]",
-        "🇺🇸 US | SS | @outline_ir #1 [fast]",
-        "🇺🇸 US | VLESS | @NamiraConfigs #1 [fast]",
-        "🇺🇸 US | VLESS | @NamiraConfigs #2 [fast]",
-        "🇺🇸 US | VLESS | @NamiraConfigs #3 [fast]",
         "🇺🇸 US | VLESS | @iranvipnet #1 [fast]",
         "🇺🇸 US | VLESS | @iranvipnet #2 [fast]",
         "🇺🇸 US | VLESS | @iranvipnet #3 [fast]",
@@ -161,6 +153,18 @@
       "interval": "3m",
       "tolerance": 50,
       "idle_timeout": "30m"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇺🇸 US | SS | @outline_ir #1 [fast]",
+      "server": "185.215.132.18",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "network": "tcp",
+      "tls": {
+        "enabled": true
+      }
     },
     {
       "type": "vless",
@@ -253,22 +257,26 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇺🇸 US | VLESS | @kafing_2 #1 [fast]",
-      "server": "speedtest.net",
-      "server_port": 80,
-      "uuid": "056d10f1-4ebd-40e1-9f78-c7e11fce5258",
+      "type": "vmess",
+      "tag": "🇺🇸 US | VMESS | @outlinereleasedkey #1 [fast]",
+      "server": "uk01a.anyco.vip",
+      "server_port": 443,
+      "uuid": "9242ddb3-4b5c-451e-890a-7d7294a28f8f",
+      "security": "auto",
+      "alter_id": 0,
+      "global_padding": false,
+      "authenticated_length": true,
       "network": "ws",
-      "packet_encoding": "xudp",
+      "packet_encoding": "",
       "tls": {
         "enabled": true,
-        "server_name": "sabzb2.global.ssl.fastly.net"
+        "server_name": "uk01a.anyco.vip"
       },
       "transport": {
         "type": "ws",
-        "path": "/download",
+        "path": "/ccLS/fsldse_192.m3u8",
         "headers": {
-          "Host": "sabzb2.global.ssl.fastly.net"
+          "Host": "www.bing.com"
         }
       }
     },
@@ -495,97 +503,6 @@
       "transport": {
         "type": "grpc",
         "service_name": "jkrv2ry"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇺🇸 US | VLESS | @outline_ir #1 [fast]",
-      "server": "38.107.232.36",
-      "server_port": 80,
-      "uuid": "18cf8db1-9f86-43f7-baa0-382efb7f2dfa",
-      "network": "ws",
-      "packet_encoding": "xudp",
-      "transport": {
-        "type": "ws",
-        "path": "/vless/"
-      }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇺🇸 US | SS | @outline_ir #1 [fast]",
-      "server": "15.204.247.206",
-      "server_port": 4444,
-      "method": "aes-256-gcm",
-      "password": "pKEW8JPByTVTLtM",
-      "network": "tcp",
-      "tls": {
-        "enabled": true
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇺🇸 US | VLESS | @NamiraConfigs #1 [fast]",
-      "server": "hello-up.myservicehptt11.ir",
-      "server_port": 23113,
-      "uuid": "e82fb509-5254-438d-a724-cbc2c8e79adc",
-      "network": "xhttp",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "play.google.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "OwylBoEiTfOrwp2Vac4g3STA0UvSdY1a36dF89tqMFs",
-          "short_id": "333f6b0c3f775107"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇺🇸 US | VLESS | @NamiraConfigs #2 [fast]",
-      "server": "hello-up.myservicehptt11.ir",
-      "server_port": 30248,
-      "uuid": "e82fb509-5254-438d-a724-cbc2c8e79adc",
-      "network": "xhttp",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.linkedin.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "W0tyRjzc5rVny0q1Aj7ds0qNMWJxx0EO1V6sR400hFE",
-          "short_id": "dc7951877b18e4f8"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇺🇸 US | VLESS | @NamiraConfigs #3 [fast]",
-      "server": "64.49.12.160",
-      "server_port": 23113,
-      "uuid": "e82fb509-5254-438d-a724-cbc2c8e79adc",
-      "network": "xhttp",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "play.google.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "OwylBoEiTfOrwp2Vac4g3STA0UvSdY1a36dF89tqMFs",
-          "short_id": "333f6b0c3f775107"
-        }
       }
     },
     {

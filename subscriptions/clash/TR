@@ -1,0 +1,19 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+  - {"name": "🇹🇷 TR | VMESS | @Proxymelimon #1 [fast]", "server": "155.103.70.195", "port": 26779, "type": "vmess", "skip-cert-verify": true, "uuid": "82648b5b-b01f-4bee-b9dd-260144fe6be4", "alterId": 0, "cipher": "auto", "network": "tcp", "tls": false}
+proxy-groups:
+  - name: "PROXY"
+    type: select
+    proxies:
+      - '🇹🇷 TR | VMESS | @Proxymelimon #1 [fast]'
+      - DIRECT
+  - name: "Auto"
+    type: url-test
+    proxies:
+      - '🇹🇷 TR | VMESS | @Proxymelimon #1 [fast]'
+rules:
+  - GEOIP,IR,DIRECT
+  - MATCH,PROXY

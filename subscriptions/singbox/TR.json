@@ -1,4 +1,4 @@
-//profile-title: base64:UFNHIHwgUk8=
+//profile-title: base64:UFNHIHwgVFI=
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 //support-url: https://telegram.me/yebekhe
@@ -50,7 +50,8 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇷🇴 RO | HY2 | @outlinereleasedkey #1 [medium]",
+        "🇹🇷 TR | VMESS | @Proxymelimon #1 [fast]",
+        "🇹🇷 TR | VLESS | @orange_vpns #1 [fast]",
         "direct"
       ],
       "default": "auto"
@@ -59,7 +60,8 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇷🇴 RO | HY2 | @outlinereleasedkey #1 [medium]"
+        "🇹🇷 TR | VMESS | @Proxymelimon #1 [fast]",
+        "🇹🇷 TR | VLESS | @orange_vpns #1 [fast]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -67,15 +69,39 @@
       "idle_timeout": "30m"
     },
     {
-      "type": "hysteria2",
-      "tag": "🇷🇴 RO | HY2 | @outlinereleasedkey #1 [medium]",
-      "server": "72.5.43.195",
+      "type": "vmess",
+      "tag": "🇹🇷 TR | VMESS | @Proxymelimon #1 [fast]",
+      "server": "155.103.70.195",
+      "server_port": 26779,
+      "uuid": "82648b5b-b01f-4bee-b9dd-260144fe6be4",
+      "security": "auto",
+      "alter_id": 0,
+      "global_padding": false,
+      "authenticated_length": true,
+      "network": "tcp",
+      "packet_encoding": ""
+    },
+    {
+      "type": "vless",
+      "tag": "🇹🇷 TR | VLESS | @orange_vpns #1 [fast]",
+      "server": "188.132.174.106",
       "server_port": 443,
-      "password": "9f1c560b-441f-40a4-a5fd-14b81b53838e",
+      "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
+      "flow": "xtls-rprx-vision",
+      "network": "tcp",
+      "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
-        "server_name": "buch-3.turbo-tunnel.com",
-        "insecure": true
+        "server_name": "6eceedt.tr2.safetunn.shop",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY",
+          "short_id": "35743ad235e9b7aa"
+        }
       }
     },
     {

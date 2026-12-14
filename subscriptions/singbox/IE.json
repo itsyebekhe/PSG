@@ -50,6 +50,7 @@
       "tag": "select",
       "outbounds": [
         "auto",
+        "🇮🇪 IE | SS | @outline_ir #1 [fast]",
         "🇮🇪 IE | SS | @mehrosaboran #1 [fast]",
         "🇮🇪 IE | VLESS | @nofiltering2 #1 [fast]",
         "direct"
@@ -60,6 +61,7 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
+        "🇮🇪 IE | SS | @outline_ir #1 [fast]",
         "🇮🇪 IE | SS | @mehrosaboran #1 [fast]",
         "🇮🇪 IE | VLESS | @nofiltering2 #1 [fast]"
       ],
@@ -67,6 +69,18 @@
       "interval": "3m",
       "tolerance": 50,
       "idle_timeout": "30m"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇮🇪 IE | SS | @outline_ir #1 [fast]",
+      "server": "34.245.179.150",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=",
+      "network": "tcp",
+      "tls": {
+        "enabled": true
+      }
     },
     {
       "type": "shadowsocks",

@@ -51,6 +51,7 @@
       "outbounds": [
         "auto",
         "🇦🇪 AE | VLESS | @beshkan #1 [fast]",
+        "🇦🇪 AE | VLESS | @kafing_2 #1 [fast]",
         "direct"
       ],
       "default": "auto"
@@ -59,7 +60,8 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇦🇪 AE | VLESS | @beshkan #1 [fast]"
+        "🇦🇪 AE | VLESS | @beshkan #1 [fast]",
+        "🇦🇪 AE | VLESS | @kafing_2 #1 [fast]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -90,6 +92,27 @@
       "transport": {
         "type": "grpc",
         "service_name": "grpc"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇦🇪 AE | VLESS | @kafing_2 #1 [fast]",
+      "server": "94.140.0.74",
+      "server_port": 2087,
+      "uuid": "dca945d2-6d9b-434f-8754-3626a6a75e21",
+      "network": "ws",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "aza002.vaslbash.site",
+        "insecure": true
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "aza002.vaslbash.site"
+        }
       }
     },
     {
