@@ -50,8 +50,8 @@
       "tag": "select",
       "outbounds": [
         "auto",
+        "🇫🇮 FI | VLESS | @outline_ir #1 [fast]",
         "🇫🇮 FI | VLESS | @outlinereleasedkey #1 [fast]",
-        "🇫🇮 FI | VLESS | @orange_vpns #1 [fast]",
         "direct"
       ],
       "default": "auto"
@@ -60,13 +60,22 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇫🇮 FI | VLESS | @outlinereleasedkey #1 [fast]",
-        "🇫🇮 FI | VLESS | @orange_vpns #1 [fast]"
+        "🇫🇮 FI | VLESS | @outline_ir #1 [fast]",
+        "🇫🇮 FI | VLESS | @outlinereleasedkey #1 [fast]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
       "tolerance": 50,
       "idle_timeout": "30m"
+    },
+    {
+      "type": "vless",
+      "tag": "🇫🇮 FI | VLESS | @outline_ir #1 [fast]",
+      "server": "65.109.182.74",
+      "server_port": 8585,
+      "uuid": "c57dfe75-f85d-45db-a59a-56ec1563ea84",
+      "network": "tcp",
+      "packet_encoding": "xudp"
     },
     {
       "type": "vless",
@@ -86,15 +95,6 @@
           "short_id": "1b430b2d"
         }
       }
-    },
-    {
-      "type": "vless",
-      "tag": "🇫🇮 FI | VLESS | @orange_vpns #1 [fast]",
-      "server": "65.109.182.74",
-      "server_port": 8585,
-      "uuid": "c57dfe75-f85d-45db-a59a-56ec1563ea84",
-      "network": "tcp",
-      "packet_encoding": "xudp"
     },
     {
       "type": "direct",

@@ -3,17 +3,17 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-  - {"name": "🇹🇷 TR | VMESS | @Proxymelimon #1 [fast]", "server": "155.103.70.195", "port": 26779, "type": "vmess", "skip-cert-verify": true, "uuid": "82648b5b-b01f-4bee-b9dd-260144fe6be4", "alterId": 0, "cipher": "auto", "network": "tcp", "tls": false}
+  - {"name": "🇹🇷 TR | VMESS | @orange_vpns #1 [medium]", "server": "155.103.70.195", "port": 26779, "type": "vmess", "skip-cert-verify": true, "uuid": "82648b5b-b01f-4bee-b9dd-260144fe6be4", "alterId": 0, "cipher": "auto", "network": "tcp", "tls": false}
 proxy-groups:
   - name: "PROXY"
     type: select
     proxies:
-      - '🇹🇷 TR | VMESS | @Proxymelimon #1 [fast]'
+      - '🇹🇷 TR | VMESS | @orange_vpns #1 [medium]'
       - DIRECT
   - name: "Auto"
     type: url-test
     proxies:
-      - '🇹🇷 TR | VMESS | @Proxymelimon #1 [fast]'
+      - '🇹🇷 TR | VMESS | @orange_vpns #1 [medium]'
 rules:
   - GEOIP,IR,DIRECT
   - MATCH,PROXY
