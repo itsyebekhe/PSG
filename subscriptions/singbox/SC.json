@@ -50,8 +50,8 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇸🇨 SC | VLESS | @tanhanet #1 [fast]",
         "🇸🇨 SC | VLESS | @kafing_2 #1 [fast]",
+        "🇸🇨 SC | VLESS | @ai_duet #1 [fast]",
         "direct"
       ],
       "default": "auto"
@@ -60,8 +60,8 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇸🇨 SC | VLESS | @tanhanet #1 [fast]",
-        "🇸🇨 SC | VLESS | @kafing_2 #1 [fast]"
+        "🇸🇨 SC | VLESS | @kafing_2 #1 [fast]",
+        "🇸🇨 SC | VLESS | @ai_duet #1 [fast]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -70,7 +70,16 @@
     },
     {
       "type": "vless",
-      "tag": "🇸🇨 SC | VLESS | @tanhanet #1 [fast]",
+      "tag": "🇸🇨 SC | VLESS | @kafing_2 #1 [fast]",
+      "server": "45.130.125.160",
+      "server_port": 2095,
+      "uuid": "dca945d2-6d9b-434f-8754-3626a6a75e21",
+      "network": "httpupgrade",
+      "packet_encoding": "xudp"
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇨 SC | VLESS | @ai_duet #1 [fast]",
       "server": "45.130.125.160",
       "server_port": 443,
       "uuid": "406d8436-0eb9-4eb2-84fb-960e076ffba6",
@@ -88,15 +97,6 @@
           "fingerprint": "chrome"
         }
       }
-    },
-    {
-      "type": "vless",
-      "tag": "🇸🇨 SC | VLESS | @kafing_2 #1 [fast]",
-      "server": "45.130.125.160",
-      "server_port": 2095,
-      "uuid": "dca945d2-6d9b-434f-8754-3626a6a75e21",
-      "network": "httpupgrade",
-      "packet_encoding": "xudp"
     },
     {
       "type": "direct",
