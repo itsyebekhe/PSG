@@ -51,18 +51,17 @@
       "outbounds": [
         "auto",
         "🇩🇪 DE | SS | @outline_ir #1 [fast]",
-        "🇩🇪 DE | VLESS | @mehrosaboran #1 [fast]",
+        "🇩🇪 DE | VLESS | @outline_ir #1 [fast]",
         "🇩🇪 DE | VLESS | @ehsawn8 #1 [fast]",
         "🇩🇪 DE | VLESS | @kafing_2 #1 [fast]",
+        "🇩🇪 DE | HY2 | @outlinereleasedkey #1 [fast]",
         "🇩🇪 DE | SS | @free1_vpn #1 [fast]",
         "🇩🇪 DE | VLESS | @father_vpn #1 [fast]",
         "🇩🇪 DE | VLESS | @father_vpn #2 [fast]",
         "🇩🇪 DE | VLESS | @mpproxy #1 [fast]",
-        "🇩🇪 DE | VLESS | @Proxymelimon #1 [fast]",
+        "🇩🇪 DE | VLESS | @mtproxy22_v2ray #1 [fast]",
         "🇩🇪 DE | VLESS | @red2ray #1 [fast]",
         "🇩🇪 DE | VLESS | @red2ray #2 [fast]",
-        "🇩🇪 DE | VLESS | @NamiraConfigs #1 [fast]",
-        "🇩🇪 DE | VLESS | @netfreedom0 #1 [fast]",
         "🇩🇪 DE | VLESS | @minovpnch #1 [fast]",
         "🇩🇪 DE | VMESS | @khoneproxy #1 [fast]",
         "🇩🇪 DE | VMESS | @khoneproxy #2 [fast]",
@@ -78,18 +77,17 @@
       "tag": "auto",
       "outbounds": [
         "🇩🇪 DE | SS | @outline_ir #1 [fast]",
-        "🇩🇪 DE | VLESS | @mehrosaboran #1 [fast]",
+        "🇩🇪 DE | VLESS | @outline_ir #1 [fast]",
         "🇩🇪 DE | VLESS | @ehsawn8 #1 [fast]",
         "🇩🇪 DE | VLESS | @kafing_2 #1 [fast]",
+        "🇩🇪 DE | HY2 | @outlinereleasedkey #1 [fast]",
         "🇩🇪 DE | SS | @free1_vpn #1 [fast]",
         "🇩🇪 DE | VLESS | @father_vpn #1 [fast]",
         "🇩🇪 DE | VLESS | @father_vpn #2 [fast]",
         "🇩🇪 DE | VLESS | @mpproxy #1 [fast]",
-        "🇩🇪 DE | VLESS | @Proxymelimon #1 [fast]",
+        "🇩🇪 DE | VLESS | @mtproxy22_v2ray #1 [fast]",
         "🇩🇪 DE | VLESS | @red2ray #1 [fast]",
         "🇩🇪 DE | VLESS | @red2ray #2 [fast]",
-        "🇩🇪 DE | VLESS | @NamiraConfigs #1 [fast]",
-        "🇩🇪 DE | VLESS | @netfreedom0 #1 [fast]",
         "🇩🇪 DE | VLESS | @minovpnch #1 [fast]",
         "🇩🇪 DE | VMESS | @khoneproxy #1 [fast]",
         "🇩🇪 DE | VMESS | @khoneproxy #2 [fast]",
@@ -116,21 +114,24 @@
     },
     {
       "type": "vless",
-      "tag": "🇩🇪 DE | VLESS | @mehrosaboran #1 [fast]",
-      "server": "sos.v4.rnpteam.com",
+      "tag": "🇩🇪 DE | VLESS | @outline_ir #1 [fast]",
+      "server": "130.78.23.12",
       "server_port": 443,
-      "uuid": "d4d4e5b8-de0b-4453-a75e-46d7f331ba7d",
-      "network": "ws",
+      "uuid": "2b884bbc-5674-4360-a782-62189b5ec314",
+      "flow": "xtls-rprx-vision",
+      "network": "tcp",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
-        "server_name": "force-xn.xelfona.ir"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "force-xn.xelfona.ir"
+        "server_name": "de3.global-cdn.org",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "bg_o5_i-5MSy-t3CB3iyqIeI8Uqyy_wTP2kheJCXngg",
+          "short_id": "f7d0420b8ab26060"
         }
       }
     },
@@ -176,6 +177,17 @@
           "enabled": true,
           "fingerprint": "chrome"
         }
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇩🇪 DE | HY2 | @outlinereleasedkey #1 [fast]",
+      "server": "217.60.94.247",
+      "server_port": 443,
+      "password": "cf4bb54a-7b88-4edf-962b-8068c7ecfffa",
+      "tls": {
+        "enabled": true,
+        "server_name": "dc1.evilnet.lat"
       }
     },
     {
@@ -256,21 +268,20 @@
     },
     {
       "type": "vless",
-      "tag": "🇩🇪 DE | VLESS | @Proxymelimon #1 [fast]",
-      "server": "sos.v4.rnpteam.com",
+      "tag": "🇩🇪 DE | VLESS | @mtproxy22_v2ray #1 [fast]",
+      "server": "91.98.98.152",
       "server_port": 443,
-      "uuid": "d4d4e5b8-de0b-4453-a75e-46d7f331ba7d",
-      "network": "ws",
+      "uuid": "e3861ee2-1512-496c-bd5f-c49ca2608776",
+      "flow": "xtls-rprx-vision",
+      "network": "tcp",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
-        "server_name": "force-xn.xelfona.ir"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET",
-        "headers": {
-          "Host": "force-xn.xelfona.ir"
+        "server_name": "www.asus.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "GWAB1Wid-gJl3-jfLmi_2Ab4qv_2pPEJZlnK2hNQczk",
+          "short_id": "158e0d07275f5969"
         }
       }
     },
@@ -314,52 +325,6 @@
         "path": "/cdn/v3/live",
         "headers": {
           "Host": "st3b6e5.rumedia-cdn.com"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇩🇪 DE | VLESS | @NamiraConfigs #1 [fast]",
-      "server": "gormesabzi.jafarghasemiturkk.ir",
-      "server_port": 8080,
-      "uuid": "1ea86880-a42a-4aa5-a8c7-7365596ce932",
-      "flow": "xtls-rprx-vision",
-      "network": "tcp",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "TIdh1S4dJGGurVVbUSUn935zr2eVH7VKVxN90GBbC3k",
-          "short_id": "165901123375ee36"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇩🇪 DE | VLESS | @netfreedom0 #1 [fast]",
-      "server": "vde.b.qaz.it.com",
-      "server_port": 9543,
-      "uuid": "1863d809-4d9e-4b5b-bbdf-7b3ed14aaf56",
-      "flow": "xtls-rprx-vision",
-      "network": "tcp",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "storage.yandexcloud.net",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc",
-          "short_id": "123abcdf"
         }
       }
     },

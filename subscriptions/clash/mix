@@ -3,9 +3,8 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-  - {"name": "🇹🇷 TR | VMESS | @orange_vpns #1 [medium]", "server": "155.103.70.195", "port": 26779, "type": "vmess", "skip-cert-verify": true, "uuid": "82648b5b-b01f-4bee-b9dd-260144fe6be4", "alterId": 0, "cipher": "auto", "network": "tcp", "tls": false}
+  - {"name": "🇹🇷 TR | VMESS | @orange_vpns #1 [slow]", "server": "155.103.70.195", "port": 26779, "type": "vmess", "skip-cert-verify": true, "uuid": "82648b5b-b01f-4bee-b9dd-260144fe6be4", "alterId": 0, "cipher": "auto", "network": "tcp", "tls": false}
   - {"name": "🇽🇽 XX | VMESS | @nofiltering2 #1 [fast]", "server": "172.67.156.121", "port": 443, "type": "vmess", "skip-cert-verify": true, "uuid": "e70a5b70-f63c-4450-af8b-94990cdf80c0", "alterId": 0, "cipher": "auto", "network": "ws", "tls": true, "ws-opts": {"path": "/truth", "headers": {"Host": "www.gptcloudai.com"}}}
-  - {"name": "🇺🇸 US | VMESS | @outlinereleasedkey #1 [fast]", "server": "uk01a.anyco.vip", "port": 443, "type": "vmess", "skip-cert-verify": true, "uuid": "9242ddb3-4b5c-451e-890a-7d7294a28f8f", "alterId": 0, "cipher": "auto", "network": "ws", "tls": true, "ws-opts": {"path": "/ccLS/fsldse_192.m3u8", "headers": {"Host": "www.bing.com"}}}
   - {"name": "🇸🇪 SE | VMESS | @outlinereleasedkey #1 [fast]", "server": "62.93.166.184", "port": 1270, "type": "vmess", "skip-cert-verify": true, "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735", "alterId": 0, "cipher": "auto", "network": "tcp", "tls": true}
   - {"name": "🇺🇸 US | VMESS | @freev2rays #1 [fast]", "server": "xc115-1.meiziba5566.com", "port": 443, "type": "vmess", "skip-cert-verify": true, "uuid": "f40a8d65-a9ac-42ce-ebcc-9e6447a9866d", "alterId": 0, "cipher": "auto", "network": "ws", "tls": true, "ws-opts": {"path": "/f40a8d65", "headers": {"Host": "xc115-1.meiziba5566.com"}}}
   - {"name": "🇺🇸 US | VMESS | @freev2rays #2 [fast]", "server": "xcf037.facai2024.com", "port": 443, "type": "vmess", "skip-cert-verify": true, "uuid": "d9863037-0463-4615-e972-36ba9662d1e9", "alterId": 0, "cipher": "auto", "network": "ws", "tls": true, "ws-opts": {"path": "/d9863037", "headers": {"Host": "xcf037.facai2024.com"}}}
@@ -28,9 +27,8 @@ proxy-groups:
   - name: "PROXY"
     type: select
     proxies:
-      - '🇹🇷 TR | VMESS | @orange_vpns #1 [medium]'
+      - '🇹🇷 TR | VMESS | @orange_vpns #1 [slow]'
       - '🇽🇽 XX | VMESS | @nofiltering2 #1 [fast]'
-      - '🇺🇸 US | VMESS | @outlinereleasedkey #1 [fast]'
       - '🇸🇪 SE | VMESS | @outlinereleasedkey #1 [fast]'
       - '🇺🇸 US | VMESS | @freev2rays #1 [fast]'
       - '🇺🇸 US | VMESS | @freev2rays #2 [fast]'
@@ -53,9 +51,8 @@ proxy-groups:
   - name: "Auto"
     type: url-test
     proxies:
-      - '🇹🇷 TR | VMESS | @orange_vpns #1 [medium]'
+      - '🇹🇷 TR | VMESS | @orange_vpns #1 [slow]'
       - '🇽🇽 XX | VMESS | @nofiltering2 #1 [fast]'
-      - '🇺🇸 US | VMESS | @outlinereleasedkey #1 [fast]'
       - '🇸🇪 SE | VMESS | @outlinereleasedkey #1 [fast]'
       - '🇺🇸 US | VMESS | @freev2rays #1 [fast]'
       - '🇺🇸 US | VMESS | @freev2rays #2 [fast]'

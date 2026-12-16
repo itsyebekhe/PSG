@@ -4,10 +4,8 @@ mode: rule
 log-level: info
 proxies:
   - {"name": "🇫🇷 FR | VLESS | @outline_ir #1 [fast]", "server": "185.16.110.62", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "b538377e-c372-414d-bd02-becfed21852f", "network": "ws", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "shazam.wbciran.com", "ws-opts": {"path": "", "headers": {"Host": "shazam.wbciran.com"}}}
-  - {"name": "🇫🇷 FR | VLESS | @mehrosaboran #1 [fast]", "server": "frq2.sublinkplas.ir", "port": 64361, "type": "vless", "skip-cert-verify": true, "uuid": "5e4b186f-e3fb-479c-bd44-e49ff27b6297", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "firefox", "flow": "xtls-rprx-vision", "servername": "play.google.com", "reality-opts": {"public-key": "BY0QfaqwH2Kv1WUU584R7NHcm4Z1Praq5YuYGrJ1BkM", "short-id": "8101b9ba16eb77c7"}}
   - {"name": "🇫🇷 FR | VLESS | @mpproxy #1 [fast]", "server": "84.247.129.205", "port": 4433, "type": "vless", "skip-cert-verify": true, "uuid": "00000000-0000-4000-8000-000000000000", "network": "ws", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "sub.mot.ip-ddns.com", "ws-opts": {"path": "", "headers": {"Host": "sub.mot.ip-ddns.com"}}}
-  - {"name": "🇫🇷 FR | VLESS | @privatevpns #1 [fast]", "server": "15.236.240.232", "port": 22222, "type": "vless", "skip-cert-verify": true, "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
-  - {"name": "🇫🇷 FR | VLESS | @privatevpns #2 [fast]", "server": "51.45.41.191", "port": 22222, "type": "vless", "skip-cert-verify": true, "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
+  - {"name": "🇫🇷 FR | VLESS | @privatevpns #1 [fast]", "server": "51.44.94.145", "port": 22222, "type": "vless", "skip-cert-verify": true, "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
   - {"name": "🇫🇷 FR | VLESS | @minovpnch #1 [fast]", "server": "199.232.169.135", "port": 80, "type": "vless", "skip-cert-verify": true, "uuid": "f408696c-cdbe-49a1-90e9-ab602003315c", "network": "ws", "tls": false, "udp": true, "client-fingerprint": "firefox", "servername": "speedtest.net", "ws-opts": {"path": "", "headers": {"Host": "googleb.net"}}}
   - {"name": "🇫🇷 FR | VLESS | @minovpnch #2 [fast]", "server": "199.232.169.135", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "f408696c-cdbe-49a1-90e9-ab602003315c", "network": "ws", "tls": true, "udp": true, "client-fingerprint": "randomized", "servername": "speedtest.net", "ws-opts": {"path": "", "headers": {"Host": "googleb.net"}}}
   - {"name": "🇫🇷 FR | VLESS | @proxy48 #1 [fast]", "server": "51.75.30.8", "port": 80, "type": "vless", "skip-cert-verify": true, "uuid": "1949f066-bcb0-49be-88e9-74abd940f80e", "network": "ws", "tls": false, "udp": true, "client-fingerprint": "chrome", "ws-opts": {"path": "", "headers": {"Host": "51.75.30.8"}}}
@@ -17,10 +15,8 @@ proxy-groups:
     type: select
     proxies:
       - '🇫🇷 FR | VLESS | @outline_ir #1 [fast]'
-      - '🇫🇷 FR | VLESS | @mehrosaboran #1 [fast]'
       - '🇫🇷 FR | VLESS | @mpproxy #1 [fast]'
       - '🇫🇷 FR | VLESS | @privatevpns #1 [fast]'
-      - '🇫🇷 FR | VLESS | @privatevpns #2 [fast]'
       - '🇫🇷 FR | VLESS | @minovpnch #1 [fast]'
       - '🇫🇷 FR | VLESS | @minovpnch #2 [fast]'
       - '🇫🇷 FR | VLESS | @proxy48 #1 [fast]'
@@ -30,10 +26,8 @@ proxy-groups:
     type: url-test
     proxies:
       - '🇫🇷 FR | VLESS | @outline_ir #1 [fast]'
-      - '🇫🇷 FR | VLESS | @mehrosaboran #1 [fast]'
       - '🇫🇷 FR | VLESS | @mpproxy #1 [fast]'
       - '🇫🇷 FR | VLESS | @privatevpns #1 [fast]'
-      - '🇫🇷 FR | VLESS | @privatevpns #2 [fast]'
       - '🇫🇷 FR | VLESS | @minovpnch #1 [fast]'
       - '🇫🇷 FR | VLESS | @minovpnch #2 [fast]'
       - '🇫🇷 FR | VLESS | @proxy48 #1 [fast]'

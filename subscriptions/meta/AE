@@ -4,19 +4,16 @@ mode: rule
 log-level: info
 proxies:
   - {"name": "🇦🇪 AE | VLESS | @kafing_2 #1 [fast]", "server": "94.140.0.74", "port": 2087, "type": "vless", "skip-cert-verify": true, "uuid": "dca945d2-6d9b-434f-8754-3626a6a75e21", "network": "ws", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "aza002.vaslbash.site", "ws-opts": {"path": "", "headers": {"Host": "aza002.vaslbash.site"}}}
-  - {"name": "🇦🇪 AE | VLESS | @beshkan #1 [fast]", "server": "31.59.169.173", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "400a9bd2-6399-46c6-9f53-8cb8ffb2ba81", "network": "grpc", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "31-59-169-173.sslip.io", "grpc-opts": {"grpc-service-name": "grpc"}, "reality-opts": {"public-key": "QVq6xjHAVdgdRojPFArpW13c1wnAm_GevlFzZPXCuz8", "short-id": "f3893dce87b95694"}}
 proxy-groups:
   - name: "PROXY"
     type: select
     proxies:
       - '🇦🇪 AE | VLESS | @kafing_2 #1 [fast]'
-      - '🇦🇪 AE | VLESS | @beshkan #1 [fast]'
       - DIRECT
   - name: "Auto"
     type: url-test
     proxies:
       - '🇦🇪 AE | VLESS | @kafing_2 #1 [fast]'
-      - '🇦🇪 AE | VLESS | @beshkan #1 [fast]'
 rules:
   - GEOIP,IR,DIRECT
   - MATCH,PROXY

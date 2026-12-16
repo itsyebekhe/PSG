@@ -51,6 +51,7 @@
       "outbounds": [
         "auto",
         "🇸🇨 SC | VLESS | @kafing_2 #1 [fast]",
+        "🇸🇨 SC | VLESS | @outlinereleasedkey #1 [fast]",
         "🇸🇨 SC | VLESS | @ai_duet #1 [fast]",
         "direct"
       ],
@@ -61,6 +62,7 @@
       "tag": "auto",
       "outbounds": [
         "🇸🇨 SC | VLESS | @kafing_2 #1 [fast]",
+        "🇸🇨 SC | VLESS | @outlinereleasedkey #1 [fast]",
         "🇸🇨 SC | VLESS | @ai_duet #1 [fast]"
       ],
       "url": "https://www.gstatic.com/generate_204",
@@ -76,6 +78,26 @@
       "uuid": "dca945d2-6d9b-434f-8754-3626a6a75e21",
       "network": "httpupgrade",
       "packet_encoding": "xudp"
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇨 SC | VLESS | @outlinereleasedkey #1 [fast]",
+      "server": "45.145.56.45",
+      "server_port": 443,
+      "uuid": "c23c9520-ae93-4380-8328-921fd7bedc5f",
+      "network": "grpc",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "45.145.56.78",
+        "alpn": [
+          "http/1.1"
+        ]
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "grpc"
+      }
     },
     {
       "type": "vless",

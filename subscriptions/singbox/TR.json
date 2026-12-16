@@ -50,10 +50,9 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇷 TR | VMESS | @orange_vpns #1 [medium]",
+        "🇹🇷 TR | VMESS | @orange_vpns #1 [slow]",
         "🇹🇷 TR | VLESS | @orange_vpns #1 [medium]",
         "🇹🇷 TR | SS | @free1_vpn #1 [fast]",
-        "🇹🇷 TR | VLESS | @bored_vpn #1 [medium]",
         "direct"
       ],
       "default": "auto"
@@ -62,10 +61,9 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇷 TR | VMESS | @orange_vpns #1 [medium]",
+        "🇹🇷 TR | VMESS | @orange_vpns #1 [slow]",
         "🇹🇷 TR | VLESS | @orange_vpns #1 [medium]",
-        "🇹🇷 TR | SS | @free1_vpn #1 [fast]",
-        "🇹🇷 TR | VLESS | @bored_vpn #1 [medium]"
+        "🇹🇷 TR | SS | @free1_vpn #1 [fast]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -74,7 +72,7 @@
     },
     {
       "type": "vmess",
-      "tag": "🇹🇷 TR | VMESS | @orange_vpns #1 [medium]",
+      "tag": "🇹🇷 TR | VMESS | @orange_vpns #1 [slow]",
       "server": "155.103.70.195",
       "server_port": 26779,
       "uuid": "82648b5b-b01f-4bee-b9dd-260144fe6be4",
@@ -118,28 +116,6 @@
       "network": "tcp",
       "tls": {
         "enabled": true
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇹🇷 TR | VLESS | @bored_vpn #1 [medium]",
-      "server": "pl9.h1cloud.net",
-      "server_port": 25945,
-      "uuid": "eb49d7c0-b97f-470a-86eb-323587467980",
-      "network": "xhttp",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "cdn-pl.floweb.club",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "KYtJJ_vpgfSod4XHA1vFE4_xe5nABx5_jel5P-asd2U",
-          "short_id": "022706ea9525069e"
-        }
       }
     },
     {

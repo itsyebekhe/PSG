@@ -50,6 +50,8 @@
       "tag": "select",
       "outbounds": [
         "auto",
+        "🇽🇽 XX | VLESS | @prrofile_purple #1 [fast]",
+        "🇽🇽 XX | VLESS | @prrofile_purple #2 [fast]",
         "🇽🇽 XX | VLESS | @mester_v2ray #1 [fast]",
         "🇽🇽 XX | VLESS | @mester_v2ray #2 [fast]",
         "🇽🇽 XX | VLESS | @mester_v2ray #3 [fast]",
@@ -165,7 +167,7 @@
         "🇽🇽 XX | VLESS | @manstervpn #2 [fast]",
         "🇽🇽 XX | VLESS | @manstervpn #3 [fast]",
         "🇽🇽 XX | VLESS | @manstervpn #4 [fast]",
-        "🇽🇽 XX | VLESS | @goldenshiinevpn #1 [medium]",
+        "🇽🇽 XX | VLESS | @goldenshiinevpn #1 [fast]",
         "🇽🇽 XX | VLESS | @goldenshiinevpn #2 [fast]",
         "🇽🇽 XX | VLESS | @lemonshopvpn #1 [fast]",
         "direct"
@@ -176,6 +178,8 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
+        "🇽🇽 XX | VLESS | @prrofile_purple #1 [fast]",
+        "🇽🇽 XX | VLESS | @prrofile_purple #2 [fast]",
         "🇽🇽 XX | VLESS | @mester_v2ray #1 [fast]",
         "🇽🇽 XX | VLESS | @mester_v2ray #2 [fast]",
         "🇽🇽 XX | VLESS | @mester_v2ray #3 [fast]",
@@ -291,7 +295,7 @@
         "🇽🇽 XX | VLESS | @manstervpn #2 [fast]",
         "🇽🇽 XX | VLESS | @manstervpn #3 [fast]",
         "🇽🇽 XX | VLESS | @manstervpn #4 [fast]",
-        "🇽🇽 XX | VLESS | @goldenshiinevpn #1 [medium]",
+        "🇽🇽 XX | VLESS | @goldenshiinevpn #1 [fast]",
         "🇽🇽 XX | VLESS | @goldenshiinevpn #2 [fast]",
         "🇽🇽 XX | VLESS | @lemonshopvpn #1 [fast]"
       ],
@@ -299,6 +303,57 @@
       "interval": "3m",
       "tolerance": 50,
       "idle_timeout": "30m"
+    },
+    {
+      "type": "vless",
+      "tag": "🇽🇽 XX | VLESS | @prrofile_purple #1 [fast]",
+      "server": "www.speedtest.net",
+      "server_port": 8443,
+      "uuid": "dd3b59f1-1fa8-44f2-b188-45d8929a08ae",
+      "network": "ws",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "ch2.talanetwork.eu.org",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/sg-melbi",
+        "headers": {
+          "Host": "ch2.talanetwork.eu.org"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇽🇽 XX | VLESS | @prrofile_purple #2 [fast]",
+      "server": "188.114.97.6",
+      "server_port": 443,
+      "uuid": "495c7195-85b8-498a-bf20-2ea9ce9175b5",
+      "network": "ws",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "snip.edgeoneai.cc.cd",
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/?Telegram---@MTMVPN---@MTMVPN---@MTMVPN---@MTMVPN",
+        "headers": {
+          "Host": "snip.edgeoneai.cc.cd"
+        }
+      }
     },
     {
       "type": "vless",
@@ -2504,7 +2559,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇽🇽 XX | VLESS | @goldenshiinevpn #1 [medium]",
+      "tag": "🇽🇽 XX | VLESS | @goldenshiinevpn #1 [fast]",
       "server": "104.21.12.150",
       "server_port": 8443,
       "uuid": "a2dadb95-3f15-4e1c-b517-0b54c336a5fd",
