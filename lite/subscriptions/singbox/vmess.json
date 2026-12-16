@@ -53,17 +53,18 @@
         "همکاری_ملی",
         "جاویدشاه",
         "KingRezaPahlavi",
+        "🇹🇷 TR | VMESS | @orange_vpns #1 [slow]",
+        "🇩🇪 DE | VMESS | @khoneproxy #1 [fast]",
+        "🇩🇪 DE | VMESS | @khoneproxy #2 [fast]",
         "🇺🇸 US | VMESS | @freev2rays #1 [fast]",
-        "🇺🇸 US | VMESS | @freev2rays #2 [fast]",
+        "🇨🇿 CZ | VMESS | @freev2rays #1 [fast]",
         "🇽🇽 XX | VMESS | @iranvpnet #1 [fast]",
         "🇺🇸 US | VMESS | @mi_pn_official #1 [fast]",
         "🇺🇸 US | VMESS | @mi_pn_official #2 [fast]",
         "🇺🇸 US | VMESS | @proxy48 #1 [fast]",
         "🇽🇽 XX | VMESS | @manstervpn #1 [fast]",
         "🇧🇾 BY | VMESS | @ir_netproxy #1 [fast]",
-        "🇩🇪 DE | VMESS | @ir_netproxy #1 [fast]",
-        "🇩🇪 DE | VMESS | @khoneproxy #1 [fast]",
-        "🇩🇪 DE | VMESS | @khoneproxy #2 [fast]",
+        "🇺🇸 US | VMESS | @ir_netproxy #1 [fast]",
         "direct"
       ],
       "default": "auto"
@@ -75,17 +76,18 @@
         "همکاری_ملی",
         "جاویدشاه",
         "KingRezaPahlavi",
+        "🇹🇷 TR | VMESS | @orange_vpns #1 [slow]",
+        "🇩🇪 DE | VMESS | @khoneproxy #1 [fast]",
+        "🇩🇪 DE | VMESS | @khoneproxy #2 [fast]",
         "🇺🇸 US | VMESS | @freev2rays #1 [fast]",
-        "🇺🇸 US | VMESS | @freev2rays #2 [fast]",
+        "🇨🇿 CZ | VMESS | @freev2rays #1 [fast]",
         "🇽🇽 XX | VMESS | @iranvpnet #1 [fast]",
         "🇺🇸 US | VMESS | @mi_pn_official #1 [fast]",
         "🇺🇸 US | VMESS | @mi_pn_official #2 [fast]",
         "🇺🇸 US | VMESS | @proxy48 #1 [fast]",
         "🇽🇽 XX | VMESS | @manstervpn #1 [fast]",
         "🇧🇾 BY | VMESS | @ir_netproxy #1 [fast]",
-        "🇩🇪 DE | VMESS | @ir_netproxy #1 [fast]",
-        "🇩🇪 DE | VMESS | @khoneproxy #1 [fast]",
-        "🇩🇪 DE | VMESS | @khoneproxy #2 [fast]"
+        "🇺🇸 US | VMESS | @ir_netproxy #1 [fast]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -133,28 +135,50 @@
     },
     {
       "type": "vmess",
-      "tag": "🇺🇸 US | VMESS | @freev2rays #1 [fast]",
-      "server": "xc115-1.meiziba5566.com",
-      "server_port": 443,
-      "uuid": "f40a8d65-a9ac-42ce-ebcc-9e6447a9866d",
+      "tag": "🇹🇷 TR | VMESS | @orange_vpns #1 [slow]",
+      "server": "155.103.70.195",
+      "server_port": 26779,
+      "uuid": "82648b5b-b01f-4bee-b9dd-260144fe6be4",
+      "security": "auto",
+      "alter_id": 0,
+      "global_padding": false,
+      "authenticated_length": true,
+      "network": "tcp",
+      "packet_encoding": ""
+    },
+    {
+      "type": "vmess",
+      "tag": "🇩🇪 DE | VMESS | @khoneproxy #1 [fast]",
+      "server": "142.132.163.200",
+      "server_port": 80,
+      "uuid": "7f965e3e-b03f-455e-a96e-01b61f72537a",
       "security": "auto",
       "alter_id": 0,
       "global_padding": false,
       "authenticated_length": true,
       "network": "ws",
       "packet_encoding": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "xc115-1.meiziba5566.com"
-      },
       "transport": {
         "type": "ws",
-        "path": "/f40a8d65"
+        "path": "/graphql"
       }
     },
     {
       "type": "vmess",
-      "tag": "🇺🇸 US | VMESS | @freev2rays #2 [fast]",
+      "tag": "🇩🇪 DE | VMESS | @khoneproxy #2 [fast]",
+      "server": "5.75.150.23",
+      "server_port": 443,
+      "uuid": "6b7cbc41-fb80-41a8-8eb6-b5bdb0e86147",
+      "security": "auto",
+      "alter_id": 0,
+      "global_padding": false,
+      "authenticated_length": true,
+      "network": "tcp",
+      "packet_encoding": ""
+    },
+    {
+      "type": "vmess",
+      "tag": "🇺🇸 US | VMESS | @freev2rays #1 [fast]",
       "server": "xcf037.facai2024.com",
       "server_port": 443,
       "uuid": "d9863037-0463-4615-e972-36ba9662d1e9",
@@ -173,6 +197,30 @@
         "path": "/d9863037",
         "headers": {
           "Host": "xcf037.facai2024.com"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇨🇿 CZ | VMESS | @freev2rays #1 [fast]",
+      "server": "time.is",
+      "server_port": 443,
+      "uuid": "b526926d-1474-4f41-985e-8b877cb840cd",
+      "security": "auto",
+      "alter_id": 0,
+      "global_padding": false,
+      "authenticated_length": true,
+      "network": "ws",
+      "packet_encoding": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "time.is"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "shs111.kejixiaoqi666.store"
         }
       }
     },
@@ -307,7 +355,7 @@
     },
     {
       "type": "vmess",
-      "tag": "🇩🇪 DE | VMESS | @ir_netproxy #1 [fast]",
+      "tag": "🇺🇸 US | VMESS | @ir_netproxy #1 [fast]",
       "server": "172.67.207.114",
       "server_port": 443,
       "uuid": "03fcc618-b93d-6796-6aed-8a38c975d581",
@@ -328,36 +376,6 @@
           "Host": "ophelia.mom"
         }
       }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇩🇪 DE | VMESS | @khoneproxy #1 [fast]",
-      "server": "142.132.163.200",
-      "server_port": 80,
-      "uuid": "7f965e3e-b03f-455e-a96e-01b61f72537a",
-      "security": "auto",
-      "alter_id": 0,
-      "global_padding": false,
-      "authenticated_length": true,
-      "network": "ws",
-      "packet_encoding": "",
-      "transport": {
-        "type": "ws",
-        "path": "/graphql"
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇩🇪 DE | VMESS | @khoneproxy #2 [fast]",
-      "server": "5.75.150.23",
-      "server_port": 443,
-      "uuid": "6b7cbc41-fb80-41a8-8eb6-b5bdb0e86147",
-      "security": "auto",
-      "alter_id": 0,
-      "global_padding": false,
-      "authenticated_length": true,
-      "network": "tcp",
-      "packet_encoding": ""
     },
     {
       "type": "direct",
