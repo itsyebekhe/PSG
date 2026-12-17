@@ -52,7 +52,7 @@
         "auto",
         "🇹🇷 TR | VMESS | @orange_vpns #1 [slow]",
         "🇹🇷 TR | VLESS | @orange_vpns #1 [fast]",
-        "🇹🇷 TR | VLESS | @NamiraConfigs #1 [fast]",
+        "🇹🇷 TR | SS | @free1_vpn #1 [fast]",
         "direct"
       ],
       "default": "auto"
@@ -63,7 +63,7 @@
       "outbounds": [
         "🇹🇷 TR | VMESS | @orange_vpns #1 [slow]",
         "🇹🇷 TR | VLESS | @orange_vpns #1 [fast]",
-        "🇹🇷 TR | VLESS | @NamiraConfigs #1 [fast]"
+        "🇹🇷 TR | SS | @free1_vpn #1 [fast]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -107,25 +107,15 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇹🇷 TR | VLESS | @NamiraConfigs #1 [fast]",
-      "server": "nx.shadowcrow.ir",
-      "server_port": 2093,
-      "uuid": "b0be9e0e-6222-4fc1-9f45-bd8ab7b5d8ce",
+      "type": "shadowsocks",
+      "tag": "🇹🇷 TR | SS | @free1_vpn #1 [fast]",
+      "server": "tr.subscriptionservice.ir",
+      "server_port": 2089,
+      "method": "chacha20-ietf-poly1305",
+      "password": "bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH",
       "network": "tcp",
-      "packet_encoding": "xudp",
       "tls": {
-        "enabled": true,
-        "server_name": "speed.cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "MReUy6En4SVITy59vCH7hi5YpnEptMVSCZrheBzeyCY",
-          "short_id": "cfc194e774eea858"
-        }
+        "enabled": true
       }
     },
     {

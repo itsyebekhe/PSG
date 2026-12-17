@@ -50,9 +50,9 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇬🇧 GB | SS | @orange_vpns #1 [fast]",
         "🇬🇧 GB | VLESS | @ehsawn8 #1 [fast]",
         "🇬🇧 GB | SS | @nofiltering2 #1 [fast]",
+        "🇬🇧 GB | SS | @nofiltering2 #2 [fast]",
         "🇬🇧 GB | SS | @free1_vpn #1 [fast]",
         "🇬🇧 GB | SS | @free1_vpn #2 [fast]",
         "🇬🇧 GB | SS | @father_vpn #1 [fast]",
@@ -68,9 +68,9 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇬🇧 GB | SS | @orange_vpns #1 [fast]",
         "🇬🇧 GB | VLESS | @ehsawn8 #1 [fast]",
         "🇬🇧 GB | SS | @nofiltering2 #1 [fast]",
+        "🇬🇧 GB | SS | @nofiltering2 #2 [fast]",
         "🇬🇧 GB | SS | @free1_vpn #1 [fast]",
         "🇬🇧 GB | SS | @free1_vpn #2 [fast]",
         "🇬🇧 GB | SS | @father_vpn #1 [fast]",
@@ -83,18 +83,6 @@
       "interval": "3m",
       "tolerance": 50,
       "idle_timeout": "30m"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇬🇧 GB | SS | @orange_vpns #1 [fast]",
-      "server": "141.98.101.182",
-      "server_port": 443,
-      "method": "aes-128-gcm",
-      "password": "shadowsocks",
-      "network": "tcp",
-      "tls": {
-        "enabled": true
-      }
     },
     {
       "type": "vless",
@@ -115,6 +103,18 @@
     {
       "type": "shadowsocks",
       "tag": "🇬🇧 GB | SS | @nofiltering2 #1 [fast]",
+      "server": "141.98.101.182",
+      "server_port": 443,
+      "method": "aes-128-gcm",
+      "password": "shadowsocks",
+      "network": "tcp",
+      "tls": {
+        "enabled": true
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇬🇧 GB | SS | @nofiltering2 #2 [fast]",
       "server": "82.38.31.186",
       "server_port": 8080,
       "method": "chacha20-ietf-poly1305",
@@ -127,8 +127,8 @@
     {
       "type": "shadowsocks",
       "tag": "🇬🇧 GB | SS | @free1_vpn #1 [fast]",
-      "server": "82.38.31.61",
-      "server_port": 8080,
+      "server": "82.38.31.165",
+      "server_port": 443,
       "method": "chacha20-ietf-poly1305",
       "password": "oZIoA69Q8yhcQV8ka3Pa3A",
       "network": "tcp",
@@ -139,7 +139,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇬🇧 GB | SS | @free1_vpn #2 [fast]",
-      "server": "82.38.31.156",
+      "server": "82.38.31.61",
       "server_port": 8080,
       "method": "chacha20-ietf-poly1305",
       "password": "oZIoA69Q8yhcQV8ka3Pa3A",
