@@ -4,22 +4,16 @@ mode: rule
 log-level: info
 proxies:
   - {"name": "🇫🇮 FI | VLESS | @orange_vpns #1 [fast]", "server": "65.109.182.74", "port": 8585, "type": "vless", "skip-cert-verify": true, "uuid": "c57dfe75-f85d-45db-a59a-56ec1563ea84", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
-  - {"name": "🇫🇮 FI | VLESS | @kafing_2 #1 [fast]", "server": "www.tgju.org", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "f4e1ae51-3b3d-48b5-ae26-dd71bd4af38a", "network": "xhttp", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "1Z6i1nhm.85858569.Xyz"}
-  - {"name": "🇫🇮 FI | VLESS | @outlinereleasedkey #1 [fast]", "server": "31.76.30.253", "port": 8010, "type": "vless", "skip-cert-verify": true, "uuid": "43875cea-4940-4e9c-8362-b3858171968f", "network": "xhttp", "tls": true, "udp": true, "client-fingerprint": "firefox", "servername": "fi2.detectivegame.world"}
 proxy-groups:
   - name: "PROXY"
     type: select
     proxies:
       - '🇫🇮 FI | VLESS | @orange_vpns #1 [fast]'
-      - '🇫🇮 FI | VLESS | @kafing_2 #1 [fast]'
-      - '🇫🇮 FI | VLESS | @outlinereleasedkey #1 [fast]'
       - DIRECT
   - name: "Auto"
     type: url-test
     proxies:
       - '🇫🇮 FI | VLESS | @orange_vpns #1 [fast]'
-      - '🇫🇮 FI | VLESS | @kafing_2 #1 [fast]'
-      - '🇫🇮 FI | VLESS | @outlinereleasedkey #1 [fast]'
 rules:
   - GEOIP,IR,DIRECT
   - MATCH,PROXY

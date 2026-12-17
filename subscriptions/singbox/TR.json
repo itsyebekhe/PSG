@@ -50,9 +50,7 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇷 TR | VMESS | @orange_vpns #1 [slow]",
         "🇹🇷 TR | VLESS | @orange_vpns #1 [fast]",
-        "🇹🇷 TR | SS | @free1_vpn #1 [fast]",
         "direct"
       ],
       "default": "auto"
@@ -61,27 +59,12 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇷 TR | VMESS | @orange_vpns #1 [slow]",
-        "🇹🇷 TR | VLESS | @orange_vpns #1 [fast]",
-        "🇹🇷 TR | SS | @free1_vpn #1 [fast]"
+        "🇹🇷 TR | VLESS | @orange_vpns #1 [fast]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
       "tolerance": 50,
       "idle_timeout": "30m"
-    },
-    {
-      "type": "vmess",
-      "tag": "🇹🇷 TR | VMESS | @orange_vpns #1 [slow]",
-      "server": "155.103.70.195",
-      "server_port": 26779,
-      "uuid": "82648b5b-b01f-4bee-b9dd-260144fe6be4",
-      "security": "auto",
-      "alter_id": 0,
-      "global_padding": false,
-      "authenticated_length": true,
-      "network": "tcp",
-      "packet_encoding": ""
     },
     {
       "type": "vless",
@@ -104,18 +87,6 @@
           "public_key": "oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY",
           "short_id": "35743ad235e9b7aa"
         }
-      }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇹🇷 TR | SS | @free1_vpn #1 [fast]",
-      "server": "tr.subscriptionservice.ir",
-      "server_port": 2089,
-      "method": "chacha20-ietf-poly1305",
-      "password": "bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH",
-      "network": "tcp",
-      "tls": {
-        "enabled": true
       }
     },
     {

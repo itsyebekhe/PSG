@@ -56,7 +56,8 @@
         "🇩🇪 DE | SS | @outline_ir #1 [fast]",
         "🇨🇭 CH | SS | @outline_ir #1 [fast]",
         "🇬🇧 GB | SS | @nofiltering2 #1 [fast]",
-        "🇨🇭 CH | SS | @outlinereleasedkey #1 [fast]",
+        "🇳🇱 NL | SS | @outlinereleasedkey #1 [fast]",
+        "🇳🇱 NL | SS | @free1_vpn #1 [fast]",
         "🇬🇧 GB | SS | @free1_vpn #1 [fast]",
         "🇬🇧 GB | SS | @father_vpn #1 [fast]",
         "🇮🇪 IE | SS | @bored_vpn #1 [fast]",
@@ -64,7 +65,6 @@
         "🇬🇧 GB | SS | @beshkan #2 [fast]",
         "🇲🇾 MY | SS | @netfreedom0 #1 [medium]",
         "🇪🇸 ES | SS | @netfreedom0 #1 [fast]",
-        "🇹🇷 TR | SS | @free1_vpn #1 [fast]",
         "direct"
       ],
       "default": "auto"
@@ -79,15 +79,15 @@
         "🇩🇪 DE | SS | @outline_ir #1 [fast]",
         "🇨🇭 CH | SS | @outline_ir #1 [fast]",
         "🇬🇧 GB | SS | @nofiltering2 #1 [fast]",
-        "🇨🇭 CH | SS | @outlinereleasedkey #1 [fast]",
+        "🇳🇱 NL | SS | @outlinereleasedkey #1 [fast]",
+        "🇳🇱 NL | SS | @free1_vpn #1 [fast]",
         "🇬🇧 GB | SS | @free1_vpn #1 [fast]",
         "🇬🇧 GB | SS | @father_vpn #1 [fast]",
         "🇮🇪 IE | SS | @bored_vpn #1 [fast]",
         "🇬🇧 GB | SS | @beshkan #1 [fast]",
         "🇬🇧 GB | SS | @beshkan #2 [fast]",
         "🇲🇾 MY | SS | @netfreedom0 #1 [medium]",
-        "🇪🇸 ES | SS | @netfreedom0 #1 [fast]",
-        "🇹🇷 TR | SS | @free1_vpn #1 [fast]"
+        "🇪🇸 ES | SS | @netfreedom0 #1 [fast]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -171,11 +171,23 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇨🇭 CH | SS | @outlinereleasedkey #1 [fast]",
-      "server": "23.166.88.127",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "tag": "🇳🇱 NL | SS | @outlinereleasedkey #1 [fast]",
+      "server": "5.8.34.93",
+      "server_port": 8444,
+      "method": "2022-blake3-aes-256-gcm",
+      "password": "YoO9WHQgblEYq9YHR2AFambKt8ADad0PI5LcUR7Jnj8=:ZvE6yOKUS+F+zMe5989Mnx84et61Y37233tXqMqtSmc=",
+      "network": "tcp",
+      "tls": {
+        "enabled": true
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇳🇱 NL | SS | @free1_vpn #1 [fast]",
+      "server": "193.29.139.168",
+      "server_port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "QCXDxuDlTTMD7jtgHUjIoj",
       "network": "tcp",
       "tls": {
         "enabled": true
@@ -184,8 +196,8 @@
     {
       "type": "shadowsocks",
       "tag": "🇬🇧 GB | SS | @free1_vpn #1 [fast]",
-      "server": "82.38.31.165",
-      "server_port": 443,
+      "server": "82.38.31.61",
+      "server_port": 8080,
       "method": "chacha20-ietf-poly1305",
       "password": "oZIoA69Q8yhcQV8ka3Pa3A",
       "network": "tcp",
@@ -260,18 +272,6 @@
       "server_port": 9054,
       "method": "aes-256-cfb",
       "password": "VcFuyXvND2yQWSFY",
-      "network": "tcp",
-      "tls": {
-        "enabled": true
-      }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇹🇷 TR | SS | @free1_vpn #1 [fast]",
-      "server": "tr.subscriptionservice.ir",
-      "server_port": 2089,
-      "method": "chacha20-ietf-poly1305",
-      "password": "bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH",
       "network": "tcp",
       "tls": {
         "enabled": true
