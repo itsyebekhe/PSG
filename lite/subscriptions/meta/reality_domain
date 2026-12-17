@@ -9,8 +9,7 @@ proxies:
   - {"name": "🇧🇬 BG | VLESS | @mehrosaboran #1 [fast]", "server": "areal1.greewebservices.ir", "port": 2425, "type": "vless", "skip-cert-verify": true, "uuid": "805176fb-9aef-4dd9-88de-ffa8d66d7b83", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "play.googleapis.com", "reality-opts": {"public-key": "MnPGY1Vo4ZbYdpLRTYHoolv5s_pwO41karyJfnQ0F3o", "short-id": "9b60d3"}}
   - {"name": "🇷🇺 RU | VLESS | @prrofile_purple #1 [fast]", "server": "g2de.velnix-services.ir", "port": 1080, "type": "vless", "skip-cert-verify": true, "uuid": "250865f0-4a0f-4e2e-8d14-4c39a25d0bef", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "www6.gameservice-iramn3.com", "reality-opts": {"public-key": "qmCIBP5Y6Pu7oxY--0sOXglNvHV9byxo2cyVsfAqUiI", "short-id": "307eb35dbf3a5385"}}
   - {"name": "🇳🇱 NL | VLESS | @mtproxy22_v2ray #1 [fast]", "server": "leviko-nl9898.shopingggg.ir", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "9f6cb107-93db-4b1a-baf8-8b557d9f0921", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "firefox", "flow": "xtls-rprx-vision", "servername": "www.asus.com", "reality-opts": {"public-key": "JU4raPtQVSMnDE7qcak9XI4Eo4DHOfqtT8Gef43uQV8", "short-id": "b79e34c67850ba15"}}
-  - {"name": "🇫🇷 FR | VLESS | @NamiraConfigs #1 [fast]", "server": "ssl-ger.zorfel.ir", "port": 2053, "type": "vless", "skip-cert-verify": true, "uuid": "3267c690-ebc5-477b-a125-ce747a25c0ac", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "play.google.com", "reality-opts": {"public-key": "l2bwAZlV-l0TOFqLEP1WYHe5yrR7eI4q-8XXYeDublI", "short-id": "8f0724dffa9786ea"}}
-  - {"name": "🇮🇷 IR | VLESS | @bored_vpn #1 [slow]", "server": "beta.altheora.ir", "port": 42188, "type": "vless", "skip-cert-verify": true, "uuid": "bc0965a7-f3a2-41e7-a93e-6e8de5853d0c", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "aparat.com", "reality-opts": {"public-key": "wFi-Pb4HQp1yClv7T0rl50lcywB5WBu9qU8YEUA7ZHI", "short-id": "913ba29b511713ad"}}
+  - {"name": "🇮🇷 IR | VLESS | @bored_vpn #1 [medium]", "server": "beta.altheora.ir", "port": 42188, "type": "vless", "skip-cert-verify": true, "uuid": "bc0965a7-f3a2-41e7-a93e-6e8de5853d0c", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "aparat.com", "reality-opts": {"public-key": "wFi-Pb4HQp1yClv7T0rl50lcywB5WBu9qU8YEUA7ZHI", "short-id": "913ba29b511713ad"}}
 proxy-groups:
   - name: "PROXY"
     type: select
@@ -21,8 +20,7 @@ proxy-groups:
       - '🇧🇬 BG | VLESS | @mehrosaboran #1 [fast]'
       - '🇷🇺 RU | VLESS | @prrofile_purple #1 [fast]'
       - '🇳🇱 NL | VLESS | @mtproxy22_v2ray #1 [fast]'
-      - '🇫🇷 FR | VLESS | @NamiraConfigs #1 [fast]'
-      - '🇮🇷 IR | VLESS | @bored_vpn #1 [slow]'
+      - '🇮🇷 IR | VLESS | @bored_vpn #1 [medium]'
       - DIRECT
   - name: "Auto"
     type: url-test
@@ -33,8 +31,7 @@ proxy-groups:
       - '🇧🇬 BG | VLESS | @mehrosaboran #1 [fast]'
       - '🇷🇺 RU | VLESS | @prrofile_purple #1 [fast]'
       - '🇳🇱 NL | VLESS | @mtproxy22_v2ray #1 [fast]'
-      - '🇫🇷 FR | VLESS | @NamiraConfigs #1 [fast]'
-      - '🇮🇷 IR | VLESS | @bored_vpn #1 [slow]'
+      - '🇮🇷 IR | VLESS | @bored_vpn #1 [medium]'
 rules:
   - GEOIP,IR,DIRECT
   - MATCH,PROXY
