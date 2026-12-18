@@ -4,19 +4,16 @@ mode: rule
 log-level: info
 proxies:
   - {"name": "🇦🇪 AE | VLESS | @kafing_2 #1 [fast]", "server": "94.140.0.74", "port": 2087, "type": "vless", "skip-cert-verify": true, "uuid": "dca945d2-6d9b-434f-8754-3626a6a75e21", "network": "ws", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "aza002.vaslbash.site", "ws-opts": {"path": "", "headers": {"Host": "aza002.vaslbash.site"}}}
-  - {"name": "🇦🇪 AE | VLESS | @NamiraConfigs #1 [fast]", "server": "soralia.ir", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "03938f8b-5158-4b50-b6e6-936ad489587d", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
 proxy-groups:
   - name: "PROXY"
     type: select
     proxies:
       - '🇦🇪 AE | VLESS | @kafing_2 #1 [fast]'
-      - '🇦🇪 AE | VLESS | @NamiraConfigs #1 [fast]'
       - DIRECT
   - name: "Auto"
     type: url-test
     proxies:
       - '🇦🇪 AE | VLESS | @kafing_2 #1 [fast]'
-      - '🇦🇪 AE | VLESS | @NamiraConfigs #1 [fast]'
 rules:
   - GEOIP,IR,DIRECT
   - MATCH,PROXY

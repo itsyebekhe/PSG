@@ -4,21 +4,21 @@ mode: rule
 log-level: info
 proxies:
   - {"name": "🇸🇨 SC | VLESS | @kafing_2 #1 [fast]", "server": "45.130.125.160", "port": 2095, "type": "vless", "skip-cert-verify": true, "uuid": "dca945d2-6d9b-434f-8754-3626a6a75e21", "network": "httpupgrade", "tls": false, "udp": true, "client-fingerprint": "chrome"}
-  - {"name": "🇸🇨 SC | VLESS | @beshkan #1 [slow]", "server": "196.196.148.85", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "firefox", "servername": "5d0319t.nl7.h1clayd.click", "reality-opts": {"public-key": "l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs", "short-id": "361d0dd59c70516f"}}
+  - {"name": "🇸🇨 SC | VLESS | @beshkan #1 [fast]", "server": "196.196.148.85", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "firefox", "servername": "5d0319t.nl7.h1clayd.click", "reality-opts": {"public-key": "l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs", "short-id": "361d0dd59c70516f"}}
   - {"name": "🇸🇨 SC | VLESS | @tanhanet #1 [fast]", "server": "45.130.125.160", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "406d8436-0eb9-4eb2-84fb-960e076ffba6", "network": "xhttp", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "de.lezzatzone.ir"}
 proxy-groups:
   - name: "PROXY"
     type: select
     proxies:
       - '🇸🇨 SC | VLESS | @kafing_2 #1 [fast]'
-      - '🇸🇨 SC | VLESS | @beshkan #1 [slow]'
+      - '🇸🇨 SC | VLESS | @beshkan #1 [fast]'
       - '🇸🇨 SC | VLESS | @tanhanet #1 [fast]'
       - DIRECT
   - name: "Auto"
     type: url-test
     proxies:
       - '🇸🇨 SC | VLESS | @kafing_2 #1 [fast]'
-      - '🇸🇨 SC | VLESS | @beshkan #1 [slow]'
+      - '🇸🇨 SC | VLESS | @beshkan #1 [fast]'
       - '🇸🇨 SC | VLESS | @tanhanet #1 [fast]'
 rules:
   - GEOIP,IR,DIRECT
