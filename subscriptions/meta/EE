@@ -4,22 +4,25 @@ mode: rule
 log-level: info
 proxies:
   - {"name": "🇪🇪 EE | VLESS | @outline_ir #1 [fast]", "server": "141.0.187.4", "port": 11443, "type": "vless", "skip-cert-verify": true, "uuid": "6cf6d70c-c444-4f49-894e-9f33429238b6", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "firefox", "flow": "xtls-rprx-vision", "servername": "141.0.187.4", "reality-opts": {"public-key": "GPz7dacpjZ5iHT5pbZfYap1vpyt85mNKV7BVW3R92hE", "short-id": "26ca0f0ba115925d"}}
+  - {"name": "🇪🇪 EE | VLESS | @outline_ir #2 [fast]", "server": "141.0.187.4", "port": 11443, "type": "vless", "skip-cert-verify": true, "uuid": "6cf6d70c-c444-4f49-894e-9f33429238b6", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "flow": "xtls-rprx-vision", "servername": "141.0.187.4", "reality-opts": {"public-key": "GPz7dacpjZ5iHT5pbZfYap1vpyt85mNKV7BVW3R92hE", "short-id": "26ca0f0ba115925d"}}
   - {"name": "🇪🇪 EE | VLESS | @mehrosaboran #1 [fast]", "server": "141.0.187.4", "port": 11443, "type": "vless", "skip-cert-verify": true, "uuid": "6cf6d70c-c444-4f49-894e-9f33429238b6", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "flow": "xtls-rprx-vision", "servername": "141.0.187.4", "reality-opts": {"public-key": "GPz7dacpjZ5iHT5pbZfYap1vpyt85mNKV7BVW3R92hE", "short-id": "26ca0f0ba115925d"}}
-  - {"name": "🇪🇪 EE | VLESS | @netfreedom0 #1 [fast]", "server": "77.239.126.156", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "dab82fd3-2ca5-4379-bf52-28aff793c106", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "qq", "flow": "xtls-rprx-vision", "servername": "ee2-balancer.gmsc.store", "reality-opts": {"public-key": "kEa6jlXPBrk-7NQGGR-mN6An1eXHEwSd2DMMNhtLQEU", "short-id": "0922ca730299d13f"}}
+  - {"name": "🇪🇪 EE | VLESS | @netfreedom0 #1 [medium]", "server": "77.239.126.156", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "dab82fd3-2ca5-4379-bf52-28aff793c106", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "qq", "flow": "xtls-rprx-vision", "servername": "ee2-balancer.gmsc.store", "reality-opts": {"public-key": "kEa6jlXPBrk-7NQGGR-mN6An1eXHEwSd2DMMNhtLQEU", "short-id": "0922ca730299d13f"}}
 proxy-groups:
   - name: "PROXY"
     type: select
     proxies:
       - '🇪🇪 EE | VLESS | @outline_ir #1 [fast]'
+      - '🇪🇪 EE | VLESS | @outline_ir #2 [fast]'
       - '🇪🇪 EE | VLESS | @mehrosaboran #1 [fast]'
-      - '🇪🇪 EE | VLESS | @netfreedom0 #1 [fast]'
+      - '🇪🇪 EE | VLESS | @netfreedom0 #1 [medium]'
       - DIRECT
   - name: "Auto"
     type: url-test
     proxies:
       - '🇪🇪 EE | VLESS | @outline_ir #1 [fast]'
+      - '🇪🇪 EE | VLESS | @outline_ir #2 [fast]'
       - '🇪🇪 EE | VLESS | @mehrosaboran #1 [fast]'
-      - '🇪🇪 EE | VLESS | @netfreedom0 #1 [fast]'
+      - '🇪🇪 EE | VLESS | @netfreedom0 #1 [medium]'
 rules:
   - GEOIP,IR,DIRECT
   - MATCH,PROXY

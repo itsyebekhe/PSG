@@ -51,8 +51,9 @@
       "outbounds": [
         "auto",
         "🇪🇪 EE | VLESS | @outline_ir #1 [fast]",
+        "🇪🇪 EE | VLESS | @outline_ir #2 [fast]",
         "🇪🇪 EE | VLESS | @mehrosaboran #1 [fast]",
-        "🇪🇪 EE | VLESS | @netfreedom0 #1 [fast]",
+        "🇪🇪 EE | VLESS | @netfreedom0 #1 [medium]",
         "direct"
       ],
       "default": "auto"
@@ -62,8 +63,9 @@
       "tag": "auto",
       "outbounds": [
         "🇪🇪 EE | VLESS | @outline_ir #1 [fast]",
+        "🇪🇪 EE | VLESS | @outline_ir #2 [fast]",
         "🇪🇪 EE | VLESS | @mehrosaboran #1 [fast]",
-        "🇪🇪 EE | VLESS | @netfreedom0 #1 [fast]"
+        "🇪🇪 EE | VLESS | @netfreedom0 #1 [medium]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -95,6 +97,25 @@
     },
     {
       "type": "vless",
+      "tag": "🇪🇪 EE | VLESS | @outline_ir #2 [fast]",
+      "server": "141.0.187.4",
+      "server_port": 11443,
+      "uuid": "6cf6d70c-c444-4f49-894e-9f33429238b6",
+      "flow": "xtls-rprx-vision",
+      "network": "tcp",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "141.0.187.4",
+        "reality": {
+          "enabled": true,
+          "public_key": "GPz7dacpjZ5iHT5pbZfYap1vpyt85mNKV7BVW3R92hE",
+          "short_id": "26ca0f0ba115925d"
+        }
+      }
+    },
+    {
+      "type": "vless",
       "tag": "🇪🇪 EE | VLESS | @mehrosaboran #1 [fast]",
       "server": "141.0.187.4",
       "server_port": 11443,
@@ -114,7 +135,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇪🇪 EE | VLESS | @netfreedom0 #1 [fast]",
+      "tag": "🇪🇪 EE | VLESS | @netfreedom0 #1 [medium]",
       "server": "77.239.126.156",
       "server_port": 443,
       "uuid": "dab82fd3-2ca5-4379-bf52-28aff793c106",
