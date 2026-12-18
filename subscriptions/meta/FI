@@ -3,23 +3,17 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-  - {"name": "🇫🇮 FI | VLESS | @orange_vpns #1 [medium]", "server": "65.109.182.74", "port": 8585, "type": "vless", "skip-cert-verify": true, "uuid": "c57dfe75-f85d-45db-a59a-56ec1563ea84", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
   - {"name": "🇫🇮 FI | VLESS | @outlinereleasedkey #1 [fast]", "server": "31.76.30.224", "port": 8010, "type": "vless", "skip-cert-verify": true, "uuid": "43875cea-4940-4e9c-8362-b3858171968f", "network": "xhttp", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "fi1.detectivegame.world"}
-  - {"name": "🇫🇮 FI | VLESS | @bored_vpn #1 [fast]", "server": "img.tworiverssoftware.com", "port": 3320, "type": "vless", "skip-cert-verify": true, "uuid": "T%40ELEGRAM-ID-conf0088", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
 proxy-groups:
   - name: "PROXY"
     type: select
     proxies:
-      - '🇫🇮 FI | VLESS | @orange_vpns #1 [medium]'
       - '🇫🇮 FI | VLESS | @outlinereleasedkey #1 [fast]'
-      - '🇫🇮 FI | VLESS | @bored_vpn #1 [fast]'
       - DIRECT
   - name: "Auto"
     type: url-test
     proxies:
-      - '🇫🇮 FI | VLESS | @orange_vpns #1 [medium]'
       - '🇫🇮 FI | VLESS | @outlinereleasedkey #1 [fast]'
-      - '🇫🇮 FI | VLESS | @bored_vpn #1 [fast]'
 rules:
   - GEOIP,IR,DIRECT
   - MATCH,PROXY

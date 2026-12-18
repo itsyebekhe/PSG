@@ -50,22 +50,24 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇮🇷 IR | VLESS | @mehrosaboran #1 [medium]",
-        "🇮🇷 IR | VLESS | @nofiltering2 #1 [medium]",
+        "🇮🇷 IR | VLESS | @mehrosaboran #1 [fast]",
+        "🇮🇷 IR | VLESS | @nofiltering2 #1 [fast]",
         "🇮🇷 IR | VLESS | @nofiltering2 #2 [medium]",
+        "🇮🇷 IR | VLESS | @flyv2ray #1 [fast]",
         "🇮🇷 IR | VLESS | @father_vpn #1 [fast]",
         "🇮🇷 IR | VLESS | @netmellianti #1 [fast]",
         "🇮🇷 IR | VLESS | @mpproxy #1 [fast]",
-        "🇮🇷 IR | SS | @ai_duet #1 [medium]",
         "🇮🇷 IR | VLESS | @miov2ray #1 [fast]",
+        "🇮🇷 IR | VLESS | @NamiraConfigs #1 [medium]",
         "🇮🇷 IR | VLESS | @config_proxy #1 [fast]",
         "🇮🇷 IR | VLESS | @config_proxy #2 [fast]",
         "🇮🇷 IR | VLESS | @bored_vpn #1 [medium]",
+        "🇮🇷 IR | SS | @tanhanet #1 [medium]",
         "🇮🇷 IR | VLESS | @prooxyk #1 [fast]",
         "🇮🇷 IR | VMESS | @khoneproxy #1 [fast]",
-        "🇮🇷 IR | VLESS | @nn_vpn #1 [medium]",
-        "🇮🇷 IR | VLESS | @lemonshopvpn #1 [medium]",
-        "🇮🇷 IR | VLESS | @realvpnmaster #1 [medium]",
+        "🇮🇷 IR | VLESS | @nn_vpn #1 [fast]",
+        "🇮🇷 IR | VLESS | @lemonshopvpn #1 [fast]",
+        "🇮🇷 IR | VLESS | @realvpnmaster #1 [fast]",
         "direct"
       ],
       "default": "auto"
@@ -74,22 +76,24 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇮🇷 IR | VLESS | @mehrosaboran #1 [medium]",
-        "🇮🇷 IR | VLESS | @nofiltering2 #1 [medium]",
+        "🇮🇷 IR | VLESS | @mehrosaboran #1 [fast]",
+        "🇮🇷 IR | VLESS | @nofiltering2 #1 [fast]",
         "🇮🇷 IR | VLESS | @nofiltering2 #2 [medium]",
+        "🇮🇷 IR | VLESS | @flyv2ray #1 [fast]",
         "🇮🇷 IR | VLESS | @father_vpn #1 [fast]",
         "🇮🇷 IR | VLESS | @netmellianti #1 [fast]",
         "🇮🇷 IR | VLESS | @mpproxy #1 [fast]",
-        "🇮🇷 IR | SS | @ai_duet #1 [medium]",
         "🇮🇷 IR | VLESS | @miov2ray #1 [fast]",
+        "🇮🇷 IR | VLESS | @NamiraConfigs #1 [medium]",
         "🇮🇷 IR | VLESS | @config_proxy #1 [fast]",
         "🇮🇷 IR | VLESS | @config_proxy #2 [fast]",
         "🇮🇷 IR | VLESS | @bored_vpn #1 [medium]",
+        "🇮🇷 IR | SS | @tanhanet #1 [medium]",
         "🇮🇷 IR | VLESS | @prooxyk #1 [fast]",
         "🇮🇷 IR | VMESS | @khoneproxy #1 [fast]",
-        "🇮🇷 IR | VLESS | @nn_vpn #1 [medium]",
-        "🇮🇷 IR | VLESS | @lemonshopvpn #1 [medium]",
-        "🇮🇷 IR | VLESS | @realvpnmaster #1 [medium]"
+        "🇮🇷 IR | VLESS | @nn_vpn #1 [fast]",
+        "🇮🇷 IR | VLESS | @lemonshopvpn #1 [fast]",
+        "🇮🇷 IR | VLESS | @realvpnmaster #1 [fast]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -98,7 +102,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇮🇷 IR | VLESS | @mehrosaboran #1 [medium]",
+      "tag": "🇮🇷 IR | VLESS | @mehrosaboran #1 [fast]",
       "server": "mych.lostgaming.ir",
       "server_port": 2626,
       "uuid": "adb6dbbd-b9bb-4ba9-bf4c-474f58b049db",
@@ -120,7 +124,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇮🇷 IR | VLESS | @nofiltering2 #1 [medium]",
+      "tag": "🇮🇷 IR | VLESS | @nofiltering2 #1 [fast]",
       "server": "sos.zompen.ir",
       "server_port": 2087,
       "uuid": "3c100886-f0c3-49da-9b0d-626201511d35",
@@ -146,6 +150,28 @@
       "tls": {
         "enabled": true,
         "server_name": "sos.zompen.ir"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇮🇷 IR | VLESS | @flyv2ray #1 [fast]",
+      "server": "176.117.107.240",
+      "server_port": 55749,
+      "uuid": "b0be9e0e-6222-4fc1-9f45-bd8ab7b5d8ce",
+      "network": "tcp",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "play.google.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "jGTw2A3OVtL8vxvB5knXRvB7WYyedft4K9I2wRNlHXs",
+          "short_id": "f3c0030178c382ac"
+        }
       }
     },
     {
@@ -190,18 +216,6 @@
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇮🇷 IR | SS | @ai_duet #1 [medium]",
-      "server": "109.122.251.86",
-      "server_port": 20700,
-      "method": "chacha20-ietf-poly1305",
-      "password": "pLGCPnj2WgzxX1IedW8yd7trwRlXqjLa",
-      "network": "tcp",
-      "tls": {
-        "enabled": true
-      }
-    },
-    {
       "type": "vless",
       "tag": "🇮🇷 IR | VLESS | @miov2ray #1 [fast]",
       "server": "parspack.com",
@@ -226,6 +240,28 @@
         "path": "/",
         "headers": {
           "Host": "biA.ALlhub.LTD"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇮🇷 IR | VLESS | @NamiraConfigs #1 [medium]",
+      "server": "109.94.164.216",
+      "server_port": 8080,
+      "uuid": "d2cb2f12-7456-45fc-b09a-6c8f46e7c0e0",
+      "network": "xhttp",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.aparat.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "Bi2qpMSXxG_4HP1YUAE4oM82s7fOD55PJ1wiTpJCPQ8",
+          "short_id": "319e2d"
         }
       }
     },
@@ -277,6 +313,18 @@
       }
     },
     {
+      "type": "shadowsocks",
+      "tag": "🇮🇷 IR | SS | @tanhanet #1 [medium]",
+      "server": "109.122.251.86",
+      "server_port": 20700,
+      "method": "chacha20-ietf-poly1305",
+      "password": "pLGCPnj2WgzxX1IedW8yd7trwRlXqjLa",
+      "network": "tcp",
+      "tls": {
+        "enabled": true
+      }
+    },
+    {
       "type": "vless",
       "tag": "🇮🇷 IR | VLESS | @prooxyk #1 [fast]",
       "server": "avalpardakht.com",
@@ -307,7 +355,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇮🇷 IR | VLESS | @nn_vpn #1 [medium]",
+      "tag": "🇮🇷 IR | VLESS | @nn_vpn #1 [fast]",
       "server": "allsms.rozfa.com",
       "server_port": 443,
       "uuid": "6a89dc04-7781-46fe-b35c-e14a6b6e60b8",
@@ -335,7 +383,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇮🇷 IR | VLESS | @lemonshopvpn #1 [medium]",
+      "tag": "🇮🇷 IR | VLESS | @lemonshopvpn #1 [fast]",
       "server": "www.zula.ir",
       "server_port": 443,
       "uuid": "2b5e2b86-55b6-4571-abc1-c1dec8605725",
@@ -355,7 +403,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇮🇷 IR | VLESS | @realvpnmaster #1 [medium]",
+      "tag": "🇮🇷 IR | VLESS | @realvpnmaster #1 [fast]",
       "server": "zula.ir",
       "server_port": 80,
       "uuid": "19f935c2-4c92-4b8a-b024-3e378f396255",
