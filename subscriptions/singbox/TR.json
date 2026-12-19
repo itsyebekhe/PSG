@@ -50,8 +50,7 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇷 TR | VLESS | @orange_vpns #1 [fast]",
-        "🇹🇷 TR | VLESS | @free1_vpn #1 [fast]",
+        "🇹🇷 TR | VLESS | @orange_vpns #1 [medium]",
         "direct"
       ],
       "default": "auto"
@@ -60,8 +59,7 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇷 TR | VLESS | @orange_vpns #1 [fast]",
-        "🇹🇷 TR | VLESS | @free1_vpn #1 [fast]"
+        "🇹🇷 TR | VLESS | @orange_vpns #1 [medium]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -70,35 +68,12 @@
     },
     {
       "type": "vless",
-      "tag": "🇹🇷 TR | VLESS | @orange_vpns #1 [fast]",
+      "tag": "🇹🇷 TR | VLESS | @orange_vpns #1 [medium]",
       "server": "tr.subscriptionservice.ir",
       "server_port": 8443,
       "uuid": "c297349a-02e0-435e-99e9-d6364cba6afd",
       "network": "tcp",
       "packet_encoding": "xudp"
-    },
-    {
-      "type": "vless",
-      "tag": "🇹🇷 TR | VLESS | @free1_vpn #1 [fast]",
-      "server": "tajomk.co.uk",
-      "server_port": 2083,
-      "uuid": "b56a7590-d6fc-461f-8bbf-bbaa02e33747",
-      "flow": "xtls-rprx-vision",
-      "network": "tcp",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "tajomk.co.uk",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "5vA8j4TqM3oC_Y0ot3ZM5ZtvGAm2y6xWKtwgFi7fhXU",
-          "short_id": "8f1672adae6b9a11"
-        }
-      }
     },
     {
       "type": "direct",

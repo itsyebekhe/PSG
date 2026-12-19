@@ -6,8 +6,7 @@ proxies:
   - {"name": "همکاری_ملی", "server": "127.0.0.1", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "00000000-0000-0000-0000-000000000000", "network": "ws", "tls": false, "udp": true, "client-fingerprint": "chrome", "ws-opts": {"path": "", "headers": {"Host": "127.0.0.1"}}}
   - {"name": "جاویدشاه", "server": "127.0.0.1", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "00000000-0000-0000-0000-000000000000", "network": "ws", "tls": false, "udp": true, "client-fingerprint": "chrome", "ws-opts": {"path": "", "headers": {"Host": "127.0.0.1"}}}
   - {"name": "KingRezaPahlavi", "server": "127.0.0.1", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "00000000-0000-0000-0000-000000000000", "network": "ws", "tls": false, "udp": true, "client-fingerprint": "chrome", "ws-opts": {"path": "", "headers": {"Host": "127.0.0.1"}}}
-  - {"name": "🇮🇷 IR | VLESS | @mehrosaboran #1 [fast]", "server": "mych.lostgaming.ir", "port": 2626, "type": "vless", "skip-cert-verify": true, "uuid": "adb6dbbd-b9bb-4ba9-bf4c-474f58b049db", "network": "xhttp", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "Aparat.com", "reality-opts": {"public-key": "3ie1FxvUVye5Vxv5dPjiGSbkVELMvUVJ_NrPdSB2SAU", "short-id": "d730b1113d638b44"}}
-  - {"name": "🇩🇪 DE | VLESS | @NamiraConfigs #1 [fast]", "server": "dl4.viramiss.ir", "port": 8080, "type": "vless", "skip-cert-verify": true, "uuid": "96f3918d-3e2d-4cc6-ae60-067348d6a880", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "play.google.com", "reality-opts": {"public-key": "OldFNzXLyryYy9IR_Eh6lKeKN15Socot16gMWVaA9U0", "short-id": "a3d8fe580e902db4"}}
+  - {"name": "🇮🇷 IR | VLESS | @mehrosaboran #1 [medium]", "server": "mych.lostgaming.ir", "port": 2626, "type": "vless", "skip-cert-verify": true, "uuid": "adb6dbbd-b9bb-4ba9-bf4c-474f58b049db", "network": "xhttp", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "Aparat.com", "reality-opts": {"public-key": "3ie1FxvUVye5Vxv5dPjiGSbkVELMvUVJ_NrPdSB2SAU", "short-id": "d730b1113d638b44"}}
 proxy-groups:
   - name: "PROXY"
     type: select
@@ -15,8 +14,7 @@ proxy-groups:
       - 'همکاری_ملی'
       - 'جاویدشاه'
       - 'KingRezaPahlavi'
-      - '🇮🇷 IR | VLESS | @mehrosaboran #1 [fast]'
-      - '🇩🇪 DE | VLESS | @NamiraConfigs #1 [fast]'
+      - '🇮🇷 IR | VLESS | @mehrosaboran #1 [medium]'
       - DIRECT
   - name: "Auto"
     type: url-test
@@ -24,8 +22,7 @@ proxy-groups:
       - 'همکاری_ملی'
       - 'جاویدشاه'
       - 'KingRezaPahlavi'
-      - '🇮🇷 IR | VLESS | @mehrosaboran #1 [fast]'
-      - '🇩🇪 DE | VLESS | @NamiraConfigs #1 [fast]'
+      - '🇮🇷 IR | VLESS | @mehrosaboran #1 [medium]'
 rules:
   - GEOIP,IR,DIRECT
   - MATCH,PROXY
