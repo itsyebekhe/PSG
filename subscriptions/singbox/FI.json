@@ -50,6 +50,7 @@
       "tag": "select",
       "outbounds": [
         "auto",
+        "🇫🇮 FI | VLESS | @kafing_2 #1 [fast]",
         "🇫🇮 FI | SS | @mtproxy22_v2ray #1 [fast]",
         "direct"
       ],
@@ -59,12 +60,34 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
+        "🇫🇮 FI | VLESS | @kafing_2 #1 [fast]",
         "🇫🇮 FI | SS | @mtproxy22_v2ray #1 [fast]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
       "tolerance": 50,
       "idle_timeout": "30m"
+    },
+    {
+      "type": "vless",
+      "tag": "🇫🇮 FI | VLESS | @kafing_2 #1 [fast]",
+      "server": "www.tgju.org",
+      "server_port": 443,
+      "uuid": "f4e1ae51-3b3d-48b5-ae26-dd71bd4af38a",
+      "network": "xhttp",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "1Z6i1nhm.85858569.Xyz",
+        "alpn": [
+          "h3",
+          "h2"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
     },
     {
       "type": "shadowsocks",

@@ -7,7 +7,7 @@ proxies:
   - {"name": "جاویدشاه", "server": "127.0.0.1", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "00000000-0000-0000-0000-000000000000", "network": "ws", "tls": false, "udp": true, "client-fingerprint": "chrome", "ws-opts": {"path": "", "headers": {"Host": "127.0.0.1"}}}
   - {"name": "KingRezaPahlavi", "server": "127.0.0.1", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "00000000-0000-0000-0000-000000000000", "network": "ws", "tls": false, "udp": true, "client-fingerprint": "chrome", "ws-opts": {"path": "", "headers": {"Host": "127.0.0.1"}}}
   - {"name": "🇳🇱 NL | VLESS | @NamiraConfigs #1 [fast]", "server": "19636dx.pl15.hollins.pics", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "8bb9eb74-b75c-42a5-8679-eec47e8169ec", "network": "xhttp", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "19636dx.pl15.hollins.pics", "reality-opts": {"public-key": "ildGPZpxpu1jNk2WeZS5_pOU_z5UkiaxIXEO7GdpazM", "short-id": "466cbc3ae8aac71c"}}
-  - {"name": "🇫🇷 FR | VLESS | @netfreedom0 #1 [fast]", "server": "vde.b.qaz.it.com", "port": 9543, "type": "vless", "skip-cert-verify": true, "uuid": "1863d809-4d9e-4b5b-bbdf-7b3ed14aaf56", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "firefox", "flow": "xtls-rprx-vision", "servername": "storage.yandexcloud.net", "reality-opts": {"public-key": "M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc", "short-id": "123abcdf"}}
+  - {"name": "🇦🇪 AE | VLESS | @netfreedom0 #1 [fast]", "server": "vde.b.qaz.it.com", "port": 9543, "type": "vless", "skip-cert-verify": true, "uuid": "1863d809-4d9e-4b5b-bbdf-7b3ed14aaf56", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "firefox", "flow": "xtls-rprx-vision", "servername": "storage.yandexcloud.net", "reality-opts": {"public-key": "M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc", "short-id": "123abcdf"}}
 proxy-groups:
   - name: "PROXY"
     type: select
@@ -16,7 +16,7 @@ proxy-groups:
       - 'جاویدشاه'
       - 'KingRezaPahlavi'
       - '🇳🇱 NL | VLESS | @NamiraConfigs #1 [fast]'
-      - '🇫🇷 FR | VLESS | @netfreedom0 #1 [fast]'
+      - '🇦🇪 AE | VLESS | @netfreedom0 #1 [fast]'
       - DIRECT
   - name: "Auto"
     type: url-test
@@ -25,7 +25,7 @@ proxy-groups:
       - 'جاویدشاه'
       - 'KingRezaPahlavi'
       - '🇳🇱 NL | VLESS | @NamiraConfigs #1 [fast]'
-      - '🇫🇷 FR | VLESS | @netfreedom0 #1 [fast]'
+      - '🇦🇪 AE | VLESS | @netfreedom0 #1 [fast]'
 rules:
   - GEOIP,IR,DIRECT
   - MATCH,PROXY

@@ -1,0 +1,19 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+  - {"name": "🇫🇮 FI | VLESS | @kafing_2 #1 [fast]", "server": "www.tgju.org", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "f4e1ae51-3b3d-48b5-ae26-dd71bd4af38a", "network": "xhttp", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "1Z6i1nhm.85858569.Xyz"}
+proxy-groups:
+  - name: "PROXY"
+    type: select
+    proxies:
+      - '🇫🇮 FI | VLESS | @kafing_2 #1 [fast]'
+      - DIRECT
+  - name: "Auto"
+    type: url-test
+    proxies:
+      - '🇫🇮 FI | VLESS | @kafing_2 #1 [fast]'
+rules:
+  - GEOIP,IR,DIRECT
+  - MATCH,PROXY

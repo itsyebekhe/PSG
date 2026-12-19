@@ -3,10 +3,10 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
+  - {"name": "🇩🇪 DE | VLESS | @orange_vpns #1 [fast]", "server": "ci.cloudof1.ir", "port": 2053, "type": "vless", "skip-cert-verify": true, "uuid": "2aad78e0-bb27-49cd-a116-3e5ea45f70df", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
   - {"name": "🇩🇪 DE | VLESS | @mehrosaboran #1 [fast]", "server": "sos.v4.rnpteam.com", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "d4d4e5b8-de0b-4453-a75e-46d7f331ba7d", "network": "ws", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "force-xn.xelfona.ir", "ws-opts": {"path": "", "headers": {"Host": "force-xn.xelfona.ir"}}}
   - {"name": "🇩🇪 DE | VLESS | @mehrosaboran #2 [fast]", "server": "cloud-de04.dynv6.net", "port": 8443, "type": "vless", "skip-cert-verify": true, "uuid": "1d1eda2e-0bd7-4478-877b-1c5425c6c4dd", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "flow": "xtls-rprx-vision", "servername": "tradingview.com", "reality-opts": {"public-key": "yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38", "short-id": "8f3c6e2a1b5d4f09"}}
   - {"name": "🇩🇪 DE | VLESS | @ehsawn8 #1 [fast]", "server": "13.140.92.21", "port": 80, "type": "vless", "skip-cert-verify": true, "uuid": "35eb914a-f7c2-4ffa-8503-1bf30df0f1a5", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "flow": "xtls-rprx-vision", "servername": "www.cloudflare.com", "reality-opts": {"public-key": "rtYs5r9380Y2zvtXBFfaBbnypJQ7_1x_uYu0cLpOXk4", "short-id": "d8fee47b2d3d94"}}
-  - {"name": "🇩🇪 DE | VLESS | @kafing_2 #1 [fast]", "server": "www.tgju.org", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "f4e1ae51-3b3d-48b5-ae26-dd71bd4af38a", "network": "xhttp", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "1Z6i1nhm.85858569.Xyz"}
   - {"name": "🇩🇪 DE | VLESS | @nofiltering2 #1 [fast]", "server": "92.118.206.218", "port": 8443, "type": "vless", "skip-cert-verify": true, "uuid": "c53ea5e9-ed8b-4990-805d-7f1d6451426c", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "firefox", "flow": "xtls-rprx-vision", "servername": "dur.sky-vault.top", "reality-opts": {"public-key": "fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI", "short-id": "3cbc3d737fb9c4af"}}
   - {"name": "🇩🇪 DE | VLESS | @Proxymelimon #1 [fast]", "server": "sos.v4.rnpteam.com", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "d4d4e5b8-de0b-4453-a75e-46d7f331ba7d", "network": "ws", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "force-xn.xelfona.ir", "ws-opts": {"path": "", "headers": {"Host": "force-xn.xelfona.ir"}}}
   - {"name": "🇩🇪 DE | VLESS | @NamiraConfigs #1 [fast]", "server": "91.107.255.199", "port": 330, "type": "vless", "skip-cert-verify": true, "uuid": "9f850a66-14c6-408e-ad8e-5870aba52d9a", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "updates.cdn-apple.com", "reality-opts": {"public-key": "x8U_rnyU2FP0EmB7YJ7tbpJOT5JF1f0L6pPUbTnFljg", "short-id": "f4a7307502937fdc"}}
@@ -23,10 +23,10 @@ proxy-groups:
   - name: "PROXY"
     type: select
     proxies:
+      - '🇩🇪 DE | VLESS | @orange_vpns #1 [fast]'
       - '🇩🇪 DE | VLESS | @mehrosaboran #1 [fast]'
       - '🇩🇪 DE | VLESS | @mehrosaboran #2 [fast]'
       - '🇩🇪 DE | VLESS | @ehsawn8 #1 [fast]'
-      - '🇩🇪 DE | VLESS | @kafing_2 #1 [fast]'
       - '🇩🇪 DE | VLESS | @nofiltering2 #1 [fast]'
       - '🇩🇪 DE | VLESS | @Proxymelimon #1 [fast]'
       - '🇩🇪 DE | VLESS | @NamiraConfigs #1 [fast]'
@@ -43,10 +43,10 @@ proxy-groups:
   - name: "Auto"
     type: url-test
     proxies:
+      - '🇩🇪 DE | VLESS | @orange_vpns #1 [fast]'
       - '🇩🇪 DE | VLESS | @mehrosaboran #1 [fast]'
       - '🇩🇪 DE | VLESS | @mehrosaboran #2 [fast]'
       - '🇩🇪 DE | VLESS | @ehsawn8 #1 [fast]'
-      - '🇩🇪 DE | VLESS | @kafing_2 #1 [fast]'
       - '🇩🇪 DE | VLESS | @nofiltering2 #1 [fast]'
       - '🇩🇪 DE | VLESS | @Proxymelimon #1 [fast]'
       - '🇩🇪 DE | VLESS | @NamiraConfigs #1 [fast]'

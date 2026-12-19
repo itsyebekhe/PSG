@@ -61,6 +61,7 @@
         "🇽🇽 XX | VLESS | @f_nirevil #1 [fast]",
         "🇽🇽 XX | VLESS | @f_nirevil #2 [fast]",
         "🇽🇽 XX | VLESS | @free4allvpn #1 [fast]",
+        "🇮🇷 IR | VLESS | @nofilter_v2rayng #1 [slow]",
         "🇽🇽 XX | VLESS | @shadowsocksshop #1 [fast]",
         "🇩🇪 DE | VLESS | @Proxymelimon #1 [fast]",
         "🇽🇽 XX | VLESS | @artemis_vpn_free #1 [fast]",
@@ -71,7 +72,7 @@
         "🇽🇽 XX | VLESS | @kurdvpn1 #1 [fast]",
         "🇽🇽 XX | VLESS | @kurdvpn1 #2 [fast]",
         "🇮🇷 IR | VLESS | @prooxyk #1 [fast]",
-        "🇫🇷 FR | VLESS | @netfreedom0 #1 [fast]",
+        "🇦🇪 AE | VLESS | @netfreedom0 #1 [fast]",
         "🇽🇽 XX | VLESS | @iranvipnet #1 [fast]",
         "🇺🇸 US | VLESS | @iranvipnet #1 [fast]",
         "🇺🇸 US | VLESS | @garnet_free #1 [fast]",
@@ -91,7 +92,6 @@
         "🇽🇽 XX | VLESS | @kopltall_vpn #2 [fast]",
         "🇮🇷 IR | VLESS | @nn_vpn #1 [medium]",
         "🇺🇸 US | VLESS | @serverv2ray00 #1 [fast]",
-        "🇮🇷 IR | VLESS | @lemonshopvpn #1 [slow]",
         "🇽🇽 XX | VLESS | @lemonshopvpn #1 [fast]",
         "direct"
       ],
@@ -112,6 +112,7 @@
         "🇽🇽 XX | VLESS | @f_nirevil #1 [fast]",
         "🇽🇽 XX | VLESS | @f_nirevil #2 [fast]",
         "🇽🇽 XX | VLESS | @free4allvpn #1 [fast]",
+        "🇮🇷 IR | VLESS | @nofilter_v2rayng #1 [slow]",
         "🇽🇽 XX | VLESS | @shadowsocksshop #1 [fast]",
         "🇩🇪 DE | VLESS | @Proxymelimon #1 [fast]",
         "🇽🇽 XX | VLESS | @artemis_vpn_free #1 [fast]",
@@ -122,7 +123,7 @@
         "🇽🇽 XX | VLESS | @kurdvpn1 #1 [fast]",
         "🇽🇽 XX | VLESS | @kurdvpn1 #2 [fast]",
         "🇮🇷 IR | VLESS | @prooxyk #1 [fast]",
-        "🇫🇷 FR | VLESS | @netfreedom0 #1 [fast]",
+        "🇦🇪 AE | VLESS | @netfreedom0 #1 [fast]",
         "🇽🇽 XX | VLESS | @iranvipnet #1 [fast]",
         "🇺🇸 US | VLESS | @iranvipnet #1 [fast]",
         "🇺🇸 US | VLESS | @garnet_free #1 [fast]",
@@ -142,7 +143,6 @@
         "🇽🇽 XX | VLESS | @kopltall_vpn #2 [fast]",
         "🇮🇷 IR | VLESS | @nn_vpn #1 [medium]",
         "🇺🇸 US | VLESS | @serverv2ray00 #1 [fast]",
-        "🇮🇷 IR | VLESS | @lemonshopvpn #1 [slow]",
         "🇽🇽 XX | VLESS | @lemonshopvpn #1 [fast]"
       ],
       "url": "https://www.gstatic.com/generate_204",
@@ -318,6 +318,27 @@
     },
     {
       "type": "vless",
+      "tag": "🇮🇷 IR | VLESS | @nofilter_v2rayng #1 [slow]",
+      "server": "op.morafest.com",
+      "server_port": 2087,
+      "uuid": "4f8a3ed8-7760-4d3c-82dd-861638783579",
+      "network": "xhttp",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "op.morafest.com",
+        "alpn": [
+          "h2",
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "type": "vless",
       "tag": "🇽🇽 XX | VLESS | @shadowsocksshop #1 [fast]",
       "server": "sub.shadowsokstes.workers.dev",
       "server_port": 2096,
@@ -480,7 +501,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇫🇷 FR | VLESS | @netfreedom0 #1 [fast]",
+      "tag": "🇦🇪 AE | VLESS | @netfreedom0 #1 [fast]",
       "server": "vde.b.qaz.it.com",
       "server_port": 9543,
       "uuid": "1863d809-4d9e-4b5b-bbdf-7b3ed14aaf56",
@@ -882,26 +903,6 @@
         "path": "/?ed=2048",
         "headers": {
           "Host": "join-sho-falcunargo-cz.falcunar.uk.eu.org"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇮🇷 IR | VLESS | @lemonshopvpn #1 [slow]",
-      "server": "www.zula.ir",
-      "server_port": 443,
-      "uuid": "2b5e2b86-55b6-4571-abc1-c1dec8605725",
-      "network": "ws",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "tr1-vless.sshmax.xyz"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/vless",
-        "headers": {
-          "Host": "tr1-vless.sshmax.xyz"
         }
       }
     },
