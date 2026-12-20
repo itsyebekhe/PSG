@@ -4,19 +4,16 @@ mode: rule
 log-level: info
 proxies:
   - {"name": "🇦🇪 AE | VLESS | @kafing_2 #1 [fast]", "server": "94.140.0.74", "port": 2087, "type": "vless", "skip-cert-verify": true, "uuid": "dca945d2-6d9b-434f-8754-3626a6a75e21", "network": "ws", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "aza002.vaslbash.site", "ws-opts": {"path": "", "headers": {"Host": "aza002.vaslbash.site"}}}
-  - {"name": "🇦🇪 AE | VLESS | @netfreedom0 #1 [fast]", "server": "vde.b.qaz.it.com", "port": 9543, "type": "vless", "skip-cert-verify": true, "uuid": "1863d809-4d9e-4b5b-bbdf-7b3ed14aaf56", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "firefox", "flow": "xtls-rprx-vision", "servername": "storage.yandexcloud.net", "reality-opts": {"public-key": "M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc", "short-id": "123abcdf"}}
 proxy-groups:
   - name: "PROXY"
     type: select
     proxies:
       - '🇦🇪 AE | VLESS | @kafing_2 #1 [fast]'
-      - '🇦🇪 AE | VLESS | @netfreedom0 #1 [fast]'
       - DIRECT
   - name: "Auto"
     type: url-test
     proxies:
       - '🇦🇪 AE | VLESS | @kafing_2 #1 [fast]'
-      - '🇦🇪 AE | VLESS | @netfreedom0 #1 [fast]'
 rules:
   - GEOIP,IR,DIRECT
   - MATCH,PROXY

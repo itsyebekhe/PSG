@@ -3,7 +3,6 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-  - {"name": "🇺🇸 US | VMESS | @orange_vpns #1 [fast]", "server": "107.172.18.132", "port": 52080, "type": "vmess", "skip-cert-verify": true, "uuid": "2ceddc69-0f1a-44b2-b7b3-fd6674c3fc59", "alterId": 0, "cipher": "auto", "network": "tcp", "tls": false}
   - {"name": "🇺🇸 US | VMESS | @free1_vpn #1 [fast]", "server": "84.17.41.2", "port": 18000, "type": "vmess", "skip-cert-verify": true, "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe", "alterId": 0, "cipher": "auto", "network": "tcp", "tls": false}
   - {"name": "🇺🇸 US | VMESS | @freev2rays #1 [fast]", "server": "xcf037.facai2024.com", "port": 443, "type": "vmess", "skip-cert-verify": true, "uuid": "d9863037-0463-4615-e972-36ba9662d1e9", "alterId": 0, "cipher": "auto", "network": "ws", "tls": true, "ws-opts": {"path": "/d9863037", "headers": {"Host": "xcf037.facai2024.com"}}}
   - {"name": "🇺🇸 US | VMESS | @beshkan #1 [fast]", "server": "uk01a.anyco.vip", "port": 443, "type": "vmess", "skip-cert-verify": true, "uuid": "9242ddb3-4b5c-451e-890a-7d7294a28f8f", "alterId": 0, "cipher": "auto", "network": "ws", "tls": true, "ws-opts": {"path": "/ccLS/fsldse_192.m3u8", "headers": {"Host": "www.bing.com"}}}
@@ -16,7 +15,6 @@ proxy-groups:
   - name: "PROXY"
     type: select
     proxies:
-      - '🇺🇸 US | VMESS | @orange_vpns #1 [fast]'
       - '🇺🇸 US | VMESS | @free1_vpn #1 [fast]'
       - '🇺🇸 US | VMESS | @freev2rays #1 [fast]'
       - '🇺🇸 US | VMESS | @beshkan #1 [fast]'
@@ -29,7 +27,6 @@ proxy-groups:
   - name: "Auto"
     type: url-test
     proxies:
-      - '🇺🇸 US | VMESS | @orange_vpns #1 [fast]'
       - '🇺🇸 US | VMESS | @free1_vpn #1 [fast]'
       - '🇺🇸 US | VMESS | @freev2rays #1 [fast]'
       - '🇺🇸 US | VMESS | @beshkan #1 [fast]'

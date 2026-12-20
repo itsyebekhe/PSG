@@ -50,6 +50,7 @@
       "tag": "select",
       "outbounds": [
         "auto",
+        "🇹🇷 TR | VLESS | @orange_vpns #1 [fast]",
         "🇹🇷 TR | VLESS | @free1_vpn #1 [fast]",
         "direct"
       ],
@@ -59,12 +60,22 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
+        "🇹🇷 TR | VLESS | @orange_vpns #1 [fast]",
         "🇹🇷 TR | VLESS | @free1_vpn #1 [fast]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
       "tolerance": 50,
       "idle_timeout": "30m"
+    },
+    {
+      "type": "vless",
+      "tag": "🇹🇷 TR | VLESS | @orange_vpns #1 [fast]",
+      "server": "tr.subscriptionservice.ir",
+      "server_port": 8443,
+      "uuid": "c297349a-02e0-435e-99e9-d6364cba6afd",
+      "network": "tcp",
+      "packet_encoding": "xudp"
     },
     {
       "type": "vless",
