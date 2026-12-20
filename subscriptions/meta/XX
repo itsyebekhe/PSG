@@ -3,7 +3,6 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-  - {"name": "🇽🇽 XX | VLESS | @outline_ir #1 [fast]", "server": "104.19.229.21", "port": 2095, "type": "vless", "skip-cert-verify": true, "uuid": "ed809ef1-338d-4355-b9e8-2de0e522202f", "network": "httpupgrade", "tls": false, "udp": true, "client-fingerprint": "chrome", "servername": "render.com"}
   - {"name": "🇽🇽 XX | VLESS | @prrofile_purple #1 [fast]", "server": "188.114.97.6", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "03790b11-e3d9-4966-859b-4e524bb04645", "network": "ws", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "vfuhf4iqn9b0-pyqr62d.qfem579emmb5z6ne0ejfcb.workers.dev", "ws-opts": {"path": "", "headers": {"Host": "vfuhf4iqn9b0-pyqr62d.qfem579emmb5z6ne0ejfcb.workers.dev"}}}
   - {"name": "🇽🇽 XX | VLESS | @prrofile_purple #2 [fast]", "server": "188.114.97.6", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "41750e18-7143-49a3-bdac-4edcb3c8b8f3", "network": "ws", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "h3hadzojqmjxwseayj0dwe4o0.ade-1018.workers.dev", "ws-opts": {"path": "", "headers": {"Host": "h3hadzojqmjxwseayj0dwe4o0.ade-1018.workers.dev"}}}
   - {"name": "🇽🇽 XX | VLESS | @prrofile_purple #3 [fast]", "server": "188.114.97.6", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "26168a04-a91c-48fc-b8d0-3ba5a4e719c4", "network": "ws", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "2yijonkovdic86iq5ebnd1moqqf.yyuz0mhr4awg8vw-wwycuu4.workers.dev", "ws-opts": {"path": "", "headers": {"Host": "2yijonkovdic86iq5ebnd1moqqf.yyuz0mhr4awg8vw-wwycuu4.workers.dev"}}}
@@ -129,7 +128,6 @@ proxy-groups:
   - name: "PROXY"
     type: select
     proxies:
-      - '🇽🇽 XX | VLESS | @outline_ir #1 [fast]'
       - '🇽🇽 XX | VLESS | @prrofile_purple #1 [fast]'
       - '🇽🇽 XX | VLESS | @prrofile_purple #2 [fast]'
       - '🇽🇽 XX | VLESS | @prrofile_purple #3 [fast]'
@@ -255,7 +253,6 @@ proxy-groups:
   - name: "Auto"
     type: url-test
     proxies:
-      - '🇽🇽 XX | VLESS | @outline_ir #1 [fast]'
       - '🇽🇽 XX | VLESS | @prrofile_purple #1 [fast]'
       - '🇽🇽 XX | VLESS | @prrofile_purple #2 [fast]'
       - '🇽🇽 XX | VLESS | @prrofile_purple #3 [fast]'

@@ -1,0 +1,19 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+  - {"name": "🇳🇴 NO | VLESS | @red2ray #1 [fast]", "server": "91.217.206.61", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "flow": "xtls-rprx-vision", "servername": "no2.starmy.store", "reality-opts": {"public-key": "dKvUWTu7FLs8g46_N_-FSMeGd9OWBFH3x9NrS71bNFM", "short-id": "e956f10dc81ca4e0"}}
+proxy-groups:
+  - name: "PROXY"
+    type: select
+    proxies:
+      - '🇳🇴 NO | VLESS | @red2ray #1 [fast]'
+      - DIRECT
+  - name: "Auto"
+    type: url-test
+    proxies:
+      - '🇳🇴 NO | VLESS | @red2ray #1 [fast]'
+rules:
+  - GEOIP,IR,DIRECT
+  - MATCH,PROXY

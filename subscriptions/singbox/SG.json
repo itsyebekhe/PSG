@@ -50,6 +50,7 @@
       "tag": "select",
       "outbounds": [
         "auto",
+        "🇸🇬 SG | HY2 | @outlinereleasedkey #1 [medium]",
         "🇸🇬 SG | VLESS | @netfreedom0 #1 [medium]",
         "direct"
       ],
@@ -59,12 +60,27 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
+        "🇸🇬 SG | HY2 | @outlinereleasedkey #1 [medium]",
         "🇸🇬 SG | VLESS | @netfreedom0 #1 [medium]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
       "tolerance": 50,
       "idle_timeout": "30m"
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇸🇬 SG | HY2 | @outlinereleasedkey #1 [medium]",
+      "server": "66.90.116.144",
+      "server_port": 443,
+      "password": "ff7af332-575f-4078-b4cc-0c6945a90fa6",
+      "tls": {
+        "enabled": true,
+        "server_name": "app.streamru30.net",
+        "alpn": [
+          "h3"
+        ]
+      }
     },
     {
       "type": "vless",
