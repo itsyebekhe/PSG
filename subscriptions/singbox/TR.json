@@ -50,7 +50,8 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇷 TR | VLESS | @free1_vpn #1 [slow]",
+        "🇹🇷 TR | VLESS | @orange_vpns #1 [fast]",
+        "🇹🇷 TR | VLESS | @red2ray #1 [fast]",
         "direct"
       ],
       "default": "auto"
@@ -59,7 +60,8 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇷 TR | VLESS | @free1_vpn #1 [slow]"
+        "🇹🇷 TR | VLESS | @orange_vpns #1 [fast]",
+        "🇹🇷 TR | VLESS | @red2ray #1 [fast]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -68,24 +70,32 @@
     },
     {
       "type": "vless",
-      "tag": "🇹🇷 TR | VLESS | @free1_vpn #1 [slow]",
-      "server": "tajomk.co.uk",
-      "server_port": 2083,
-      "uuid": "b56a7590-d6fc-461f-8bbf-bbaa02e33747",
-      "flow": "xtls-rprx-vision",
+      "tag": "🇹🇷 TR | VLESS | @orange_vpns #1 [fast]",
+      "server": "tr.subscriptionservice.ir",
+      "server_port": 8443,
+      "uuid": "c297349a-02e0-435e-99e9-d6364cba6afd",
       "network": "tcp",
+      "packet_encoding": "xudp"
+    },
+    {
+      "type": "vless",
+      "tag": "🇹🇷 TR | VLESS | @red2ray #1 [fast]",
+      "server": "trtn.fusetea.ir",
+      "server_port": 4545,
+      "uuid": "046b5562-bafd-47be-a9b6-61003b76f3d0",
+      "network": "xhttp",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
-        "server_name": "tajomk.co.uk",
+        "server_name": "www.aparat.com",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "5vA8j4TqM3oC_Y0ot3ZM5ZtvGAm2y6xWKtwgFi7fhXU",
-          "short_id": "8f1672adae6b9a11"
+          "public_key": "NzBAI3nli7Fb9FwociYTkMlpSF9uWaB2IbtI5glHMDM",
+          "short_id": "1d1307693a8f18f9"
         }
       }
     },

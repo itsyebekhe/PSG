@@ -3,17 +3,20 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-  - {"name": "🇹🇷 TR | VLESS | @free1_vpn #1 [slow]", "server": "tajomk.co.uk", "port": 2083, "type": "vless", "skip-cert-verify": true, "uuid": "b56a7590-d6fc-461f-8bbf-bbaa02e33747", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "flow": "xtls-rprx-vision", "servername": "tajomk.co.uk", "reality-opts": {"public-key": "5vA8j4TqM3oC_Y0ot3ZM5ZtvGAm2y6xWKtwgFi7fhXU", "short-id": "8f1672adae6b9a11"}}
+  - {"name": "🇹🇷 TR | VLESS | @orange_vpns #1 [fast]", "server": "tr.subscriptionservice.ir", "port": 8443, "type": "vless", "skip-cert-verify": true, "uuid": "c297349a-02e0-435e-99e9-d6364cba6afd", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
+  - {"name": "🇹🇷 TR | VLESS | @red2ray #1 [fast]", "server": "trtn.fusetea.ir", "port": 4545, "type": "vless", "skip-cert-verify": true, "uuid": "046b5562-bafd-47be-a9b6-61003b76f3d0", "network": "xhttp", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "www.aparat.com", "reality-opts": {"public-key": "NzBAI3nli7Fb9FwociYTkMlpSF9uWaB2IbtI5glHMDM", "short-id": "1d1307693a8f18f9"}}
 proxy-groups:
   - name: "PROXY"
     type: select
     proxies:
-      - '🇹🇷 TR | VLESS | @free1_vpn #1 [slow]'
+      - '🇹🇷 TR | VLESS | @orange_vpns #1 [fast]'
+      - '🇹🇷 TR | VLESS | @red2ray #1 [fast]'
       - DIRECT
   - name: "Auto"
     type: url-test
     proxies:
-      - '🇹🇷 TR | VLESS | @free1_vpn #1 [slow]'
+      - '🇹🇷 TR | VLESS | @orange_vpns #1 [fast]'
+      - '🇹🇷 TR | VLESS | @red2ray #1 [fast]'
 rules:
   - GEOIP,IR,DIRECT
   - MATCH,PROXY

@@ -50,7 +50,6 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇦🇪 AE | VLESS | @orange_vpns #1 [fast]",
         "🇦🇪 AE | VLESS | @kafing_2 #1 [fast]",
         "direct"
       ],
@@ -60,36 +59,12 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇦🇪 AE | VLESS | @orange_vpns #1 [fast]",
         "🇦🇪 AE | VLESS | @kafing_2 #1 [fast]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
       "tolerance": 50,
       "idle_timeout": "30m"
-    },
-    {
-      "type": "vless",
-      "tag": "🇦🇪 AE | VLESS | @orange_vpns #1 [fast]",
-      "server": "140.225.209.136",
-      "server_port": 24443,
-      "uuid": "0d9f2665-9672-40a0-9bf8-3c7e551ffe6b",
-      "flow": "xtls-rprx-vision",
-      "network": "tcp",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "cdn.onecloudstream.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "mdU4ieHxAbVj_4zHCvd6GmhC6hVC013GimCkODkY2DU",
-          "short_id": "630ef6ed156efe69"
-        }
-      }
     },
     {
       "type": "vless",
