@@ -50,7 +50,7 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇷 TR | VLESS | @orange_vpns #1 [fast]",
+        "🇹🇷 TR | SS | @flyv2ray #1 [fast]",
         "🇹🇷 TR | VLESS | @free1_vpn #1 [fast]",
         "🇹🇷 TR | VLESS | @NamiraConfigs #1 [fast]",
         "direct"
@@ -61,7 +61,7 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇷 TR | VLESS | @orange_vpns #1 [fast]",
+        "🇹🇷 TR | SS | @flyv2ray #1 [fast]",
         "🇹🇷 TR | VLESS | @free1_vpn #1 [fast]",
         "🇹🇷 TR | VLESS | @NamiraConfigs #1 [fast]"
       ],
@@ -71,13 +71,16 @@
       "idle_timeout": "30m"
     },
     {
-      "type": "vless",
-      "tag": "🇹🇷 TR | VLESS | @orange_vpns #1 [fast]",
-      "server": "tr.subscriptionservice.ir",
-      "server_port": 8443,
-      "uuid": "c297349a-02e0-435e-99e9-d6364cba6afd",
+      "type": "shadowsocks",
+      "tag": "🇹🇷 TR | SS | @flyv2ray #1 [fast]",
+      "server": "leviko-tr1857.shopingggg.ir",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "network": "tcp",
-      "packet_encoding": "xudp"
+      "tls": {
+        "enabled": true
+      }
     },
     {
       "type": "vless",

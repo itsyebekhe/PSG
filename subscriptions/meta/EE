@@ -3,19 +3,16 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-  - {"name": "🇪🇪 EE | VLESS | @orange_vpns #1 [fast]", "server": "158.173.197.7", "port": 52014, "type": "vless", "skip-cert-verify": true, "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "flow": "xtls-rprx-vision", "servername": "cloudflare.com", "reality-opts": {"public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s", "short-id": "d4b7e8c1a9f2b3e5"}}
   - {"name": "🇪🇪 EE | VLESS | @mehrosaboran #1 [fast]", "server": "141.0.187.4", "port": 11443, "type": "vless", "skip-cert-verify": true, "uuid": "6cf6d70c-c444-4f49-894e-9f33429238b6", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "flow": "xtls-rprx-vision", "servername": "141.0.187.4", "reality-opts": {"public-key": "GPz7dacpjZ5iHT5pbZfYap1vpyt85mNKV7BVW3R92hE", "short-id": "26ca0f0ba115925d"}}
 proxy-groups:
   - name: "PROXY"
     type: select
     proxies:
-      - '🇪🇪 EE | VLESS | @orange_vpns #1 [fast]'
       - '🇪🇪 EE | VLESS | @mehrosaboran #1 [fast]'
       - DIRECT
   - name: "Auto"
     type: url-test
     proxies:
-      - '🇪🇪 EE | VLESS | @orange_vpns #1 [fast]'
       - '🇪🇪 EE | VLESS | @mehrosaboran #1 [fast]'
 rules:
   - GEOIP,IR,DIRECT
