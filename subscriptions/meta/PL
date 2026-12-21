@@ -1,0 +1,19 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+  - {"name": "🇵🇱 PL | VLESS | @red2ray #1 [fast]", "server": "144.31.4.91", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "flow": "xtls-rprx-vision", "servername": "pl2.nfnpx.online", "reality-opts": {"public-key": "LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4", "short-id": "c47eebaddf019503"}}
+proxy-groups:
+  - name: "PROXY"
+    type: select
+    proxies:
+      - '🇵🇱 PL | VLESS | @red2ray #1 [fast]'
+      - DIRECT
+  - name: "Auto"
+    type: url-test
+    proxies:
+      - '🇵🇱 PL | VLESS | @red2ray #1 [fast]'
+rules:
+  - GEOIP,IR,DIRECT
+  - MATCH,PROXY
