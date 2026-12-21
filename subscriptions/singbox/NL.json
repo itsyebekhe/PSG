@@ -51,10 +51,13 @@
       "outbounds": [
         "auto",
         "🇳🇱 NL | SS | @outline_ir #1 [fast]",
+        "🇳🇱 NL | VLESS | @mehrosaboran #1 [fast]",
         "🇳🇱 NL | SS | @outlinereleasedkey #1 [fast]",
         "🇳🇱 NL | VLESS | @flyv2ray #1 [fast]",
+        "🇳🇱 NL | VLESS | @Proxymelimon #1 [fast]",
         "🇳🇱 NL | VMESS | @Proxymelimon #1 [fast]",
         "🇳🇱 NL | VLESS | @red2ray #1 [fast]",
+        "🇳🇱 NL | VLESS | @red2ray #2 [fast]",
         "🇳🇱 NL | VLESS | @qeshmserver #1 [fast]",
         "direct"
       ],
@@ -65,10 +68,13 @@
       "tag": "auto",
       "outbounds": [
         "🇳🇱 NL | SS | @outline_ir #1 [fast]",
+        "🇳🇱 NL | VLESS | @mehrosaboran #1 [fast]",
         "🇳🇱 NL | SS | @outlinereleasedkey #1 [fast]",
         "🇳🇱 NL | VLESS | @flyv2ray #1 [fast]",
+        "🇳🇱 NL | VLESS | @Proxymelimon #1 [fast]",
         "🇳🇱 NL | VMESS | @Proxymelimon #1 [fast]",
         "🇳🇱 NL | VLESS | @red2ray #1 [fast]",
+        "🇳🇱 NL | VLESS | @red2ray #2 [fast]",
         "🇳🇱 NL | VLESS | @qeshmserver #1 [fast]"
       ],
       "url": "https://www.gstatic.com/generate_204",
@@ -86,6 +92,26 @@
       "network": "tcp",
       "tls": {
         "enabled": true
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇳🇱 NL | VLESS | @mehrosaboran #1 [fast]",
+      "server": "sos.v4.rnpteam.com",
+      "server_port": 443,
+      "uuid": "d4d4e5b8-de0b-4453-a75e-46d7f331ba7d",
+      "network": "ws",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "force-xn.xelfona.ir"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "force-xn.xelfona.ir"
+        }
       }
     },
     {
@@ -124,6 +150,26 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇳🇱 NL | VLESS | @Proxymelimon #1 [fast]",
+      "server": "sos.v4.rnpteam.com",
+      "server_port": 443,
+      "uuid": "d4d4e5b8-de0b-4453-a75e-46d7f331ba7d",
+      "network": "ws",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "force-xn.xelfona.ir"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET",
+        "headers": {
+          "Host": "force-xn.xelfona.ir"
+        }
+      }
+    },
+    {
       "type": "vmess",
       "tag": "🇳🇱 NL | VMESS | @Proxymelimon #1 [fast]",
       "server": "95.155.131.114",
@@ -156,6 +202,25 @@
           "enabled": true,
           "public_key": "PDJpX4cEwDlPqw4IEyKT-bVs9AUniAI-HJMh-rmfKEw",
           "short_id": "58cac806d4753cb3"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇳🇱 NL | VLESS | @red2ray #2 [fast]",
+      "server": "216.57.105.110",
+      "server_port": 443,
+      "uuid": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11",
+      "flow": "xtls-rprx-vision",
+      "network": "tcp",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "nl2.nfnpx.online",
+        "reality": {
+          "enabled": true,
+          "public_key": "dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I",
+          "short_id": "76fcb5564b425e62"
         }
       }
     },
