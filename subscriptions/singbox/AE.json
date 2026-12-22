@@ -50,7 +50,7 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇦🇪 AE | VLESS | @orange_vpns #1 [fast]",
+        "🇦🇪 AE | VMESS | @beshkan #1 [medium]",
         "direct"
       ],
       "default": "auto"
@@ -59,7 +59,7 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇦🇪 AE | VLESS | @orange_vpns #1 [fast]"
+        "🇦🇪 AE | VMESS | @beshkan #1 [medium]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -67,26 +67,20 @@
       "idle_timeout": "30m"
     },
     {
-      "type": "vless",
-      "tag": "🇦🇪 AE | VLESS | @orange_vpns #1 [fast]",
-      "server": "140.225.209.136",
-      "server_port": 24443,
-      "uuid": "0d9f2665-9672-40a0-9bf8-3c7e551ffe6b",
-      "flow": "xtls-rprx-vision",
+      "type": "vmess",
+      "tag": "🇦🇪 AE | VMESS | @beshkan #1 [medium]",
+      "server": "151.247.88.89",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "global_padding": false,
+      "authenticated_length": true,
       "network": "tcp",
-      "packet_encoding": "xudp",
+      "packet_encoding": "",
       "tls": {
         "enabled": true,
-        "server_name": "cdn.onecloudstream.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "mdU4ieHxAbVj_4zHCvd6GmhC6hVC013GimCkODkY2DU",
-          "short_id": "630ef6ed156efe69"
-        }
+        "server_name": "xmfhlpy.com"
       }
     },
     {

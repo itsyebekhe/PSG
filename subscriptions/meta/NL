@@ -3,6 +3,8 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
+  - {"name": "🇳🇱 NL | VLESS | @outline_ir #1 [medium]", "server": "130.12.242.106", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "bc058e69-0444-4c7b-98da-bd67f0b143da", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "flow": "xtls-rprx-vision", "servername": "deepl.com", "reality-opts": {"public-key": "vnjp7zIK2H3CGdjSis_79KXqS6IG-opmpbETPUD-EC8", "short-id": "15affa0af66dfc79"}}
+  - {"name": "🇳🇱 NL | VLESS | @orange_vpns #1 [fast]", "server": "55661dt.nl26.hopnode.icu", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "1921f41b-3860-4a73-93c1-2d89e7b44b0b", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "reality-opts": {"public-key": "9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY", "short-id": "e1fe01eaac657173"}}
   - {"name": "🇳🇱 NL | VLESS | @mehrosaboran #1 [fast]", "server": "sos.v4.rnpteam.com", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "d4d4e5b8-de0b-4453-a75e-46d7f331ba7d", "network": "ws", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "force-xn.xelfona.ir", "ws-opts": {"path": "", "headers": {"Host": "force-xn.xelfona.ir"}}}
   - {"name": "🇳🇱 NL | VLESS | @flyv2ray #1 [fast]", "server": "185.62.58.37", "port": 8443, "type": "vless", "skip-cert-verify": true, "uuid": "2749132b-3eaf-4c64-8795-44596ce73782", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "firefox", "flow": "xtls-rprx-vision", "servername": "cdn.bobrui.ca", "reality-opts": {"public-key": "XwaezAKw_APVi8TnZZK5awWzIQolSuXU_lChaXdY1yQ", "short-id": "fa4d4384c8965775"}}
   - {"name": "🇳🇱 NL | VLESS | @free1_vpn #1 [fast]", "server": "sc-thenetherlands1.09vpn.com", "port": 80, "type": "vless", "skip-cert-verify": true, "uuid": "40cc9b52-25b8-4cd5-8b45-715ae26e6baf", "network": "ws", "tls": false, "udp": true, "client-fingerprint": "chrome", "ws-opts": {"path": "", "headers": {"Host": "sc-thenetherlands1.09vpn.com"}}}
@@ -15,6 +17,8 @@ proxy-groups:
   - name: "PROXY"
     type: select
     proxies:
+      - '🇳🇱 NL | VLESS | @outline_ir #1 [medium]'
+      - '🇳🇱 NL | VLESS | @orange_vpns #1 [fast]'
       - '🇳🇱 NL | VLESS | @mehrosaboran #1 [fast]'
       - '🇳🇱 NL | VLESS | @flyv2ray #1 [fast]'
       - '🇳🇱 NL | VLESS | @free1_vpn #1 [fast]'
@@ -27,6 +31,8 @@ proxy-groups:
   - name: "Auto"
     type: url-test
     proxies:
+      - '🇳🇱 NL | VLESS | @outline_ir #1 [medium]'
+      - '🇳🇱 NL | VLESS | @orange_vpns #1 [fast]'
       - '🇳🇱 NL | VLESS | @mehrosaboran #1 [fast]'
       - '🇳🇱 NL | VLESS | @flyv2ray #1 [fast]'
       - '🇳🇱 NL | VLESS | @free1_vpn #1 [fast]'

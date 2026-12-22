@@ -3,17 +3,17 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-  - {"name": "🇦🇪 AE | VLESS | @orange_vpns #1 [fast]", "server": "140.225.209.136", "port": 24443, "type": "vless", "skip-cert-verify": true, "uuid": "0d9f2665-9672-40a0-9bf8-3c7e551ffe6b", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "firefox", "flow": "xtls-rprx-vision", "servername": "cdn.onecloudstream.com", "reality-opts": {"public-key": "mdU4ieHxAbVj_4zHCvd6GmhC6hVC013GimCkODkY2DU", "short-id": "630ef6ed156efe69"}}
+  - {"name": "🇦🇪 AE | VMESS | @beshkan #1 [medium]", "server": "151.247.88.89", "port": 1270, "type": "vmess", "skip-cert-verify": true, "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735", "alterId": 0, "cipher": "auto", "network": "tcp", "tls": true}
 proxy-groups:
   - name: "PROXY"
     type: select
     proxies:
-      - '🇦🇪 AE | VLESS | @orange_vpns #1 [fast]'
+      - '🇦🇪 AE | VMESS | @beshkan #1 [medium]'
       - DIRECT
   - name: "Auto"
     type: url-test
     proxies:
-      - '🇦🇪 AE | VLESS | @orange_vpns #1 [fast]'
+      - '🇦🇪 AE | VMESS | @beshkan #1 [medium]'
 rules:
   - GEOIP,IR,DIRECT
   - MATCH,PROXY

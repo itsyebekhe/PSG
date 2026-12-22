@@ -50,9 +50,8 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇪🇸 ES | SS | @outline_ir #1 [fast]",
-        "🇪🇸 ES | VLESS | @orange_vpns #1 [fast]",
-        "🇪🇸 ES | VLESS | @NamiraConfigs #1 [fast]",
+        "🇪🇸 ES | VLESS | @orange_vpns #1 [medium]",
+        "🇪🇸 ES | VLESS | @NamiraConfigs #1 [medium]",
         "direct"
       ],
       "default": "auto"
@@ -61,9 +60,8 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇪🇸 ES | SS | @outline_ir #1 [fast]",
-        "🇪🇸 ES | VLESS | @orange_vpns #1 [fast]",
-        "🇪🇸 ES | VLESS | @NamiraConfigs #1 [fast]"
+        "🇪🇸 ES | VLESS | @orange_vpns #1 [medium]",
+        "🇪🇸 ES | VLESS | @NamiraConfigs #1 [medium]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -71,20 +69,8 @@
       "idle_timeout": "30m"
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇪🇸 ES | SS | @outline_ir #1 [fast]",
-      "server": "108.181.121.170",
-      "server_port": 443,
-      "method": "chacha20-ietf-poly1305",
-      "password": "qItG8SueYQcP",
-      "network": "tcp",
-      "tls": {
-        "enabled": true
-      }
-    },
-    {
       "type": "vless",
-      "tag": "🇪🇸 ES | VLESS | @orange_vpns #1 [fast]",
+      "tag": "🇪🇸 ES | VLESS | @orange_vpns #1 [medium]",
       "server": "80.174.120.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -103,7 +89,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇪🇸 ES | VLESS | @NamiraConfigs #1 [fast]",
+      "tag": "🇪🇸 ES | VLESS | @NamiraConfigs #1 [medium]",
       "server": "80.174.120.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
