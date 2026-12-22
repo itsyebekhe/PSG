@@ -63,13 +63,13 @@
         "🇩🇪 DE | VLESS | @Fr33C0nfig #1 [fast]",
         "🇭🇺 HU | VLESS | @Fr33C0nfig #1 [fast]",
         "🇸🇪 SE | VLESS | @Proxymelimon #1 [fast]",
+        "🇪🇸 ES | VLESS | @NamiraConfigs #1 [fast]",
         "🇳🇱 NL | VLESS | @red2ray #1 [fast]",
         "🇸🇬 SG | VLESS | @netfreedom0 #1 [medium]",
         "🇺🇸 US | VLESS | @proxygrizzly #1 [fast]",
         "🇳🇱 NL | VLESS | @qeshmserver #1 [fast]",
         "🇩🇪 DE | VLESS | @nepo_v2ray #1 [fast]",
         "🇩🇪 DE | VLESS | @mehrosaboran #1 [fast]",
-        "🇹🇷 TR | VLESS | @free1_vpn #1 [fast]",
         "direct"
       ],
       "default": "auto"
@@ -91,13 +91,13 @@
         "🇩🇪 DE | VLESS | @Fr33C0nfig #1 [fast]",
         "🇭🇺 HU | VLESS | @Fr33C0nfig #1 [fast]",
         "🇸🇪 SE | VLESS | @Proxymelimon #1 [fast]",
+        "🇪🇸 ES | VLESS | @NamiraConfigs #1 [fast]",
         "🇳🇱 NL | VLESS | @red2ray #1 [fast]",
         "🇸🇬 SG | VLESS | @netfreedom0 #1 [medium]",
         "🇺🇸 US | VLESS | @proxygrizzly #1 [fast]",
         "🇳🇱 NL | VLESS | @qeshmserver #1 [fast]",
         "🇩🇪 DE | VLESS | @nepo_v2ray #1 [fast]",
-        "🇩🇪 DE | VLESS | @mehrosaboran #1 [fast]",
-        "🇹🇷 TR | VLESS | @free1_vpn #1 [fast]"
+        "🇩🇪 DE | VLESS | @mehrosaboran #1 [fast]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -369,6 +369,25 @@
     },
     {
       "type": "vless",
+      "tag": "🇪🇸 ES | VLESS | @NamiraConfigs #1 [fast]",
+      "server": "80.174.120.16",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "network": "tcp",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
+      "type": "vless",
       "tag": "🇳🇱 NL | VLESS | @red2ray #1 [fast]",
       "server": "185.130.107.43",
       "server_port": 443,
@@ -502,29 +521,6 @@
           "enabled": true,
           "public_key": "yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38",
           "short_id": "8f3c6e2a1b5d4f09"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇹🇷 TR | VLESS | @free1_vpn #1 [fast]",
-      "server": "tajomk.co.uk",
-      "server_port": 2083,
-      "uuid": "b56a7590-d6fc-461f-8bbf-bbaa02e33747",
-      "flow": "xtls-rprx-vision",
-      "network": "tcp",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "tajomk.co.uk",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "5vA8j4TqM3oC_Y0ot3ZM5ZtvGAm2y6xWKtwgFi7fhXU",
-          "short_id": "8f1672adae6b9a11"
         }
       }
     },
