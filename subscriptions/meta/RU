@@ -1,0 +1,19 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+  - {"name": "🇷🇺 RU | VLESS | @flyv2ray #1 [fast]", "server": "94.141.162.76", "port": 4443, "type": "vless", "skip-cert-verify": true, "uuid": "8182a5f5-f32c-47de-ac38-010e8681d7cb", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "firefox", "flow": "xtls-rprx-vision", "servername": "api-maps.yandex.ru", "reality-opts": {"public-key": "uoFkJ8hQdQaFr2H2xyDhVwnQQrm5kEwcliY8J_IPiEE", "short-id": "3f645109a2aeec5c"}}
+proxy-groups:
+  - name: "PROXY"
+    type: select
+    proxies:
+      - '🇷🇺 RU | VLESS | @flyv2ray #1 [fast]'
+      - DIRECT
+  - name: "Auto"
+    type: url-test
+    proxies:
+      - '🇷🇺 RU | VLESS | @flyv2ray #1 [fast]'
+rules:
+  - GEOIP,IR,DIRECT
+  - MATCH,PROXY
