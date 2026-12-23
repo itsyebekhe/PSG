@@ -3,7 +3,6 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-  - {"name": "🇺🇸 US | VLESS | @prrofile_purple #1 [fast]", "server": "199.232.8.223", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "771e1d71-bd9f-45fb-af00-b72423f9cd51", "network": "ws", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "global.fastly.com", "ws-opts": {"path": "", "headers": {"Host": "sevenfeshab.global.ssl.fastly.net."}}}
   - {"name": "🇺🇸 US | VLESS | @ehsawn8 #1 [fast]", "server": "69.46.46.71", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "d4c7937b83242588878da7ab7eb1e9a8", "network": "ws", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "core-166442-d9f37e-production.up.railway.app", "ws-opts": {"path": "", "headers": {"Host": "core-166442-d9f37e-production.up.railway.app"}}}
   - {"name": "🇺🇸 US | VLESS | @kafing_2 #1 [fast]", "server": "8.35.211.138", "port": 2096, "type": "vless", "skip-cert-verify": true, "uuid": "ae0dd58e-e222-40bf-84ae-365a97532737", "network": "ws", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "pagescm.freen20.cc.cd", "ws-opts": {"path": "", "headers": {"Host": "8.35.211.138"}}}
   - {"name": "🇺🇸 US | VMESS | @freev2rays #1 [fast]", "server": "xcf037.facai2024.com", "port": 443, "type": "vmess", "skip-cert-verify": true, "uuid": "d9863037-0463-4615-e972-36ba9662d1e9", "alterId": 0, "cipher": "auto", "network": "ws", "tls": true, "ws-opts": {"path": "/d9863037", "headers": {"Host": "xcf037.facai2024.com"}}}
@@ -52,7 +51,6 @@ proxy-groups:
   - name: "PROXY"
     type: select
     proxies:
-      - '🇺🇸 US | VLESS | @prrofile_purple #1 [fast]'
       - '🇺🇸 US | VLESS | @ehsawn8 #1 [fast]'
       - '🇺🇸 US | VLESS | @kafing_2 #1 [fast]'
       - '🇺🇸 US | VMESS | @freev2rays #1 [fast]'
@@ -101,7 +99,6 @@ proxy-groups:
   - name: "Auto"
     type: url-test
     proxies:
-      - '🇺🇸 US | VLESS | @prrofile_purple #1 [fast]'
       - '🇺🇸 US | VLESS | @ehsawn8 #1 [fast]'
       - '🇺🇸 US | VLESS | @kafing_2 #1 [fast]'
       - '🇺🇸 US | VMESS | @freev2rays #1 [fast]'

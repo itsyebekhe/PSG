@@ -4,16 +4,19 @@ mode: rule
 log-level: info
 proxies:
   - {"name": "🇹🇷 TR | VLESS | @outline_ir #1 [fast]", "server": "168.222.66.16", "port": 52014, "type": "vless", "skip-cert-verify": true, "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "flow": "xtls-rprx-vision", "servername": "cloudflare.com", "reality-opts": {"public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s", "short-id": "d4b7e8c1a9f2b3e5"}}
+  - {"name": "🇹🇷 TR | VLESS | @NamiraConfigs #1 [fast]", "server": "tr.subscriptionservice.ir", "port": 8443, "type": "vless", "skip-cert-verify": true, "uuid": "1f34b473-d499-486b-ab48-a8eb31c9b03f", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
 proxy-groups:
   - name: "PROXY"
     type: select
     proxies:
       - '🇹🇷 TR | VLESS | @outline_ir #1 [fast]'
+      - '🇹🇷 TR | VLESS | @NamiraConfigs #1 [fast]'
       - DIRECT
   - name: "Auto"
     type: url-test
     proxies:
       - '🇹🇷 TR | VLESS | @outline_ir #1 [fast]'
+      - '🇹🇷 TR | VLESS | @NamiraConfigs #1 [fast]'
 rules:
   - GEOIP,IR,DIRECT
   - MATCH,PROXY

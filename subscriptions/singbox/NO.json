@@ -50,7 +50,7 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇳🇴 NO | VLESS | @outlinereleasedkey #1 [fast]",
+        "🇳🇴 NO | SS | @outlinereleasedkey #1 [fast]",
         "🇳🇴 NO | VLESS | @red2ray #1 [fast]",
         "direct"
       ],
@@ -60,7 +60,7 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇳🇴 NO | VLESS | @outlinereleasedkey #1 [fast]",
+        "🇳🇴 NO | SS | @outlinereleasedkey #1 [fast]",
         "🇳🇴 NO | VLESS | @red2ray #1 [fast]"
       ],
       "url": "https://www.gstatic.com/generate_204",
@@ -69,26 +69,15 @@
       "idle_timeout": "30m"
     },
     {
-      "type": "vless",
-      "tag": "🇳🇴 NO | VLESS | @outlinereleasedkey #1 [fast]",
-      "server": "82.40.51.16",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
+      "type": "shadowsocks",
+      "tag": "🇳🇴 NO | SS | @outlinereleasedkey #1 [fast]",
+      "server": "82.40.51.18",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "network": "tcp",
-      "packet_encoding": "xudp",
       "tls": {
-        "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
+        "enabled": true
       }
     },
     {
