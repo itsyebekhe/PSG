@@ -4,16 +4,19 @@ mode: rule
 log-level: info
 proxies:
   - {"name": "🇫🇮 FI | VLESS | @outline_ir #1 [fast]", "server": "static.237.152.62.46.clients.your-server.de", "port": 8009, "type": "vless", "skip-cert-verify": true, "uuid": "d5d738da-85e7-5ed0-fad0-491488c77ccf", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "edge", "servername": "hy.cksurge.ir"}
+  - {"name": "🇫🇮 FI | VLESS | @outlinereleasedkey #1 [fast]", "server": "31.76.30.253", "port": 8010, "type": "vless", "skip-cert-verify": true, "uuid": "43875cea-4940-4e9c-8362-b3858171968f", "network": "xhttp", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "fi2.detectivegame.world"}
 proxy-groups:
   - name: "PROXY"
     type: select
     proxies:
       - '🇫🇮 FI | VLESS | @outline_ir #1 [fast]'
+      - '🇫🇮 FI | VLESS | @outlinereleasedkey #1 [fast]'
       - DIRECT
   - name: "Auto"
     type: url-test
     proxies:
       - '🇫🇮 FI | VLESS | @outline_ir #1 [fast]'
+      - '🇫🇮 FI | VLESS | @outlinereleasedkey #1 [fast]'
 rules:
   - GEOIP,IR,DIRECT
   - MATCH,PROXY

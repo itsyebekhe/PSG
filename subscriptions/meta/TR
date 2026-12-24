@@ -3,17 +3,17 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-  - {"name": "🇹🇷 TR | VLESS | @NamiraConfigs #1 [fast]", "server": "tr.subscriptionservice.ir", "port": 8443, "type": "vless", "skip-cert-verify": true, "uuid": "1f34b473-d499-486b-ab48-a8eb31c9b03f", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
+  - {"name": "🇹🇷 TR | VLESS | @NamiraConfigs #1 [medium]", "server": "tr.subscriptionservice.ir", "port": 8443, "type": "vless", "skip-cert-verify": true, "uuid": "1f34b473-d499-486b-ab48-a8eb31c9b03f", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
 proxy-groups:
   - name: "PROXY"
     type: select
     proxies:
-      - '🇹🇷 TR | VLESS | @NamiraConfigs #1 [fast]'
+      - '🇹🇷 TR | VLESS | @NamiraConfigs #1 [medium]'
       - DIRECT
   - name: "Auto"
     type: url-test
     proxies:
-      - '🇹🇷 TR | VLESS | @NamiraConfigs #1 [fast]'
+      - '🇹🇷 TR | VLESS | @NamiraConfigs #1 [medium]'
 rules:
   - GEOIP,IR,DIRECT
   - MATCH,PROXY
