@@ -5,21 +5,21 @@ log-level: info
 proxies:
   - {"name": "🇸🇨 SC | VLESS | @kafing_2 #1 [fast]", "server": "45.130.125.76", "port": 8443, "type": "vless", "skip-cert-verify": true, "uuid": "b37be529-83c9-4851-a3cf-73d7d05bf308", "network": "ws", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "drrfddgbv.turbooserver.net.tr", "ws-opts": {"path": "", "headers": {"Host": "drrfddgbv.turbooserver.net.tr"}}}
   - {"name": "🇸🇨 SC | VLESS | @tanhanet #1 [fast]", "server": "45.130.125.160", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "406d8436-0eb9-4eb2-84fb-960e076ffba6", "network": "xhttp", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "de.lezzatzone.ir"}
-  - {"name": "🇸🇨 SC | VLESS | @beshkan #1 [medium]", "server": "196.196.148.85", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "firefox", "servername": "5d0319t.nl7.h1clayd.click", "reality-opts": {"public-key": "l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs", "short-id": "361d0dd59c70516f"}}
+  - {"name": "🇸🇨 SC | VLESS | @beshkan #1 [fast]", "server": "196.196.148.85", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "firefox", "servername": "5d0319t.nl7.h1clayd.click", "reality-opts": {"public-key": "l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs", "short-id": "361d0dd59c70516f"}}
 proxy-groups:
   - name: "PROXY"
     type: select
     proxies:
       - '🇸🇨 SC | VLESS | @kafing_2 #1 [fast]'
       - '🇸🇨 SC | VLESS | @tanhanet #1 [fast]'
-      - '🇸🇨 SC | VLESS | @beshkan #1 [medium]'
+      - '🇸🇨 SC | VLESS | @beshkan #1 [fast]'
       - DIRECT
   - name: "Auto"
     type: url-test
     proxies:
       - '🇸🇨 SC | VLESS | @kafing_2 #1 [fast]'
       - '🇸🇨 SC | VLESS | @tanhanet #1 [fast]'
-      - '🇸🇨 SC | VLESS | @beshkan #1 [medium]'
+      - '🇸🇨 SC | VLESS | @beshkan #1 [fast]'
 rules:
   - GEOIP,IR,DIRECT
   - MATCH,PROXY
