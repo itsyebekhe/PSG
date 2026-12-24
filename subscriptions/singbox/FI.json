@@ -51,7 +51,7 @@
       "outbounds": [
         "auto",
         "🇫🇮 FI | VLESS | @outline_ir #1 [fast]",
-        "🇫🇮 FI | VLESS | @outlinereleasedkey #1 [fast]",
+        "🇫🇮 FI | SS | @outlinereleasedkey #1 [fast]",
         "direct"
       ],
       "default": "auto"
@@ -61,7 +61,7 @@
       "tag": "auto",
       "outbounds": [
         "🇫🇮 FI | VLESS | @outline_ir #1 [fast]",
-        "🇫🇮 FI | VLESS | @outlinereleasedkey #1 [fast]"
+        "🇫🇮 FI | SS | @outlinereleasedkey #1 [fast]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -86,20 +86,15 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇫🇮 FI | VLESS | @outlinereleasedkey #1 [fast]",
-      "server": "31.76.30.253",
-      "server_port": 8010,
-      "uuid": "43875cea-4940-4e9c-8362-b3858171968f",
-      "network": "xhttp",
-      "packet_encoding": "xudp",
+      "type": "shadowsocks",
+      "tag": "🇫🇮 FI | SS | @outlinereleasedkey #1 [fast]",
+      "server": "107.149.35.18",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "network": "tcp",
       "tls": {
-        "enabled": true,
-        "server_name": "fi2.detectivegame.world",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
+        "enabled": true
       }
     },
     {

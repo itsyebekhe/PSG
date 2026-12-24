@@ -3,23 +3,23 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-  - {"name": "🇬🇧 GB | VLESS | @orange_vpns #1 [fast]", "server": "55661dt.nl26.hopnode.icu", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "1921f41b-3860-4a73-93c1-2d89e7b44b0b", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "reality-opts": {"public-key": "9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY", "short-id": "e1fe01eaac657173"}}
   - {"name": "🇬🇧 GB | VLESS | @ehsawn8 #1 [fast]", "server": "151.101.56.9", "port": 80, "type": "vless", "skip-cert-verify": true, "uuid": "d8b3f1c4-94c7-423e-a03a-bfa7f6af0ea1", "network": "ws", "tls": false, "udp": true, "client-fingerprint": "chrome", "ws-opts": {"path": "", "headers": {"Host": "freekabotar.global.ssl.fastly.net"}}}
-  - {"name": "🇬🇧 GB | VLESS | @privatevpns #1 [fast]", "server": "16.60.253.89", "port": 22222, "type": "vless", "skip-cert-verify": true, "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
+  - {"name": "🇬🇧 GB | VLESS | @privatevpns #1 [fast]", "server": "13.135.40.107", "port": 22222, "type": "vless", "skip-cert-verify": true, "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
+  - {"name": "🇬🇧 GB | VLESS | @privatevpns #2 [fast]", "server": "35.177.158.16", "port": 22222, "type": "vless", "skip-cert-verify": true, "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
 proxy-groups:
   - name: "PROXY"
     type: select
     proxies:
-      - '🇬🇧 GB | VLESS | @orange_vpns #1 [fast]'
       - '🇬🇧 GB | VLESS | @ehsawn8 #1 [fast]'
       - '🇬🇧 GB | VLESS | @privatevpns #1 [fast]'
+      - '🇬🇧 GB | VLESS | @privatevpns #2 [fast]'
       - DIRECT
   - name: "Auto"
     type: url-test
     proxies:
-      - '🇬🇧 GB | VLESS | @orange_vpns #1 [fast]'
       - '🇬🇧 GB | VLESS | @ehsawn8 #1 [fast]'
       - '🇬🇧 GB | VLESS | @privatevpns #1 [fast]'
+      - '🇬🇧 GB | VLESS | @privatevpns #2 [fast]'
 rules:
   - GEOIP,IR,DIRECT
   - MATCH,PROXY
