@@ -1,0 +1,19 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+  - {"name": "🇰🇼 KW | VLESS | @mehrosaboran #1 [fast]", "server": "kwkwkwkw.captain-na.com", "port": 29083, "type": "vless", "skip-cert-verify": true, "uuid": "4510982e-27aa-42ec-b7b8-22e6b7d345ca", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "www.google.com", "reality-opts": {"public-key": "TrnSMg47FIMQKQ7AVaOVePKY6ATRIpcwilqO91Z9kmU", "short-id": "e38d74e1"}}
+proxy-groups:
+  - name: "PROXY"
+    type: select
+    proxies:
+      - '🇰🇼 KW | VLESS | @mehrosaboran #1 [fast]'
+      - DIRECT
+  - name: "Auto"
+    type: url-test
+    proxies:
+      - '🇰🇼 KW | VLESS | @mehrosaboran #1 [fast]'
+rules:
+  - GEOIP,IR,DIRECT
+  - MATCH,PROXY

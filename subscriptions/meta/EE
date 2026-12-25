@@ -1,0 +1,22 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+  - {"name": "🇪🇪 EE | VLESS | @orange_vpns #1 [medium]", "server": "cdn-usa.peregrine-sub.net", "port": 25323, "type": "vless", "skip-cert-verify": true, "uuid": "53a44f0c-a480-4042-802c-92e796ed77c9", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "firefox", "flow": "xtls-rprx-vision", "servername": "cdn-usa.peregrine-sub.net", "reality-opts": {"public-key": "MV2M8Vs3Gkznnm9OZXaPzkqU04IgY6j-a6bJBTy6Hl4", "short-id": "9b4f3c3936a17085"}}
+  - {"name": "🇪🇪 EE | VLESS | @outlinereleasedkey #1 [fast]", "server": "79.182.72.98", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "63752397-93b6-4508-960e-d02af372e220", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "firefox", "servername": "4d4f0et.ee5.tidalnest.shop", "reality-opts": {"public-key": "ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI", "short-id": "e8295d03424ff37a"}}
+proxy-groups:
+  - name: "PROXY"
+    type: select
+    proxies:
+      - '🇪🇪 EE | VLESS | @orange_vpns #1 [medium]'
+      - '🇪🇪 EE | VLESS | @outlinereleasedkey #1 [fast]'
+      - DIRECT
+  - name: "Auto"
+    type: url-test
+    proxies:
+      - '🇪🇪 EE | VLESS | @orange_vpns #1 [medium]'
+      - '🇪🇪 EE | VLESS | @outlinereleasedkey #1 [fast]'
+rules:
+  - GEOIP,IR,DIRECT
+  - MATCH,PROXY

@@ -51,6 +51,7 @@
       "outbounds": [
         "auto",
         "🇬🇧 GB | SS | @orange_vpns #1 [fast]",
+        "🇬🇧 GB | VLESS | @orange_vpns #1 [fast]",
         "🇬🇧 GB | VLESS | @ehsawn8 #1 [fast]",
         "🇬🇧 GB | SS | @nofiltering2 #1 [fast]",
         "🇬🇧 GB | SS | @nofiltering2 #2 [fast]",
@@ -75,6 +76,7 @@
       "tag": "auto",
       "outbounds": [
         "🇬🇧 GB | SS | @orange_vpns #1 [fast]",
+        "🇬🇧 GB | VLESS | @orange_vpns #1 [fast]",
         "🇬🇧 GB | VLESS | @ehsawn8 #1 [fast]",
         "🇬🇧 GB | SS | @nofiltering2 #1 [fast]",
         "🇬🇧 GB | SS | @nofiltering2 #2 [fast]",
@@ -106,6 +108,30 @@
       "network": "tcp",
       "tls": {
         "enabled": true
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇬🇧 GB | VLESS | @orange_vpns #1 [fast]",
+      "server": "aws49-1d3e.ir-learn.com",
+      "server_port": 443,
+      "uuid": "576e7234-470e-4fef-b094-6d1ddad49d35",
+      "network": "ws",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "aws49-1d3e.ir-learn.com",
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/Cpanel/Api/Logs/key=a6v18wfw23q4e7e60juzjt2nhfqre1mh0ak05aw5egfkeezk1p598t4orqyylbyo"
       }
     },
     {
@@ -271,7 +297,7 @@
     {
       "type": "vless",
       "tag": "🇬🇧 GB | VLESS | @privatevpns #1 [fast]",
-      "server": "51.200.46.120",
+      "server": "18.132.111.158",
       "server_port": 22222,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e",
       "network": "tcp",
@@ -280,7 +306,7 @@
     {
       "type": "vless",
       "tag": "🇬🇧 GB | VLESS | @privatevpns #2 [fast]",
-      "server": "13.135.240.196",
+      "server": "18.132.236.232",
       "server_port": 22222,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e",
       "network": "tcp",
