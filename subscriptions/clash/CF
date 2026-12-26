@@ -3,18 +3,24 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
+  - {"name": "🇽🇽 XX | VMESS | @nofiltering2 #1 [fast]", "server": "172.67.156.121", "port": 443, "type": "vmess", "skip-cert-verify": true, "uuid": "e70a5b70-f63c-4450-af8b-94990cdf80c0", "alterId": 0, "cipher": "auto", "network": "ws", "tls": true, "ws-opts": {"path": "/truth", "headers": {"Host": "www.gptcloudai.com"}}}
+  - {"name": "🇽🇽 XX | VMESS | @nofiltering2 #2 [fast]", "server": "188.114.96.1", "port": 443, "type": "vmess", "skip-cert-verify": true, "uuid": "80be2deb-3b27-4775-9bd1-7f2a2b9c261b", "alterId": 0, "cipher": "auto", "network": "ws", "tls": true, "ws-opts": {"path": "/truth", "headers": {"Host": "www.windowsmsidownloads.com"}}}
   - {"name": "🇽🇽 XX | VMESS | @iranvpnet #1 [fast]", "server": "mute-math-d64e.0e503992ad7026.WOrKERs.deV", "port": 443, "type": "vmess", "skip-cert-verify": true, "uuid": "03fcc618-b93d-6796-6aed-8a38c975d581", "alterId": 0, "cipher": "auto", "network": "ws", "tls": true, "ws-opts": {"path": "/aveiror.com:443/linkvws", "headers": {"Host": "mute-math-d64e.0e503992ad7026.woRKERS.DeV"}}}
   - {"name": "🇽🇽 XX | VMESS | @proxy48 #1 [fast]", "server": "172.66.213.38", "port": 443, "type": "vmess", "skip-cert-verify": true, "uuid": "dfbbc8de-8a4f-407d-8069-6de38d83c4e1", "alterId": 0, "cipher": "chacha20-poly1305", "network": "grpc", "tls": true, "grpc-opts": {"grpc-service-name": "WgCmp8p80KDzo64uHE"}}
 proxy-groups:
   - name: "PROXY"
     type: select
     proxies:
+      - '🇽🇽 XX | VMESS | @nofiltering2 #1 [fast]'
+      - '🇽🇽 XX | VMESS | @nofiltering2 #2 [fast]'
       - '🇽🇽 XX | VMESS | @iranvpnet #1 [fast]'
       - '🇽🇽 XX | VMESS | @proxy48 #1 [fast]'
       - DIRECT
   - name: "Auto"
     type: url-test
     proxies:
+      - '🇽🇽 XX | VMESS | @nofiltering2 #1 [fast]'
+      - '🇽🇽 XX | VMESS | @nofiltering2 #2 [fast]'
       - '🇽🇽 XX | VMESS | @iranvpnet #1 [fast]'
       - '🇽🇽 XX | VMESS | @proxy48 #1 [fast]'
 rules:
