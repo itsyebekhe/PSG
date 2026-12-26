@@ -8,7 +8,7 @@ proxies:
   - {"name": "KingRezaPahlavi", "server": "127.0.0.1", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "00000000-0000-0000-0000-000000000000", "network": "ws", "tls": false, "udp": true, "client-fingerprint": "chrome", "ws-opts": {"path": "", "headers": {"Host": "127.0.0.1"}}}
   - {"name": "🇪🇪 EE | VLESS | @orange_vpns #1 [medium]", "server": "cdn-usa.peregrine-sub.net", "port": 25323, "type": "vless", "skip-cert-verify": true, "uuid": "53a44f0c-a480-4042-802c-92e796ed77c9", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "firefox", "flow": "xtls-rprx-vision", "servername": "cdn-usa.peregrine-sub.net", "reality-opts": {"public-key": "MV2M8Vs3Gkznnm9OZXaPzkqU04IgY6j-a6bJBTy6Hl4", "short-id": "9b4f3c3936a17085"}}
   - {"name": "🇩🇪 DE | VLESS | @mehrosaboran #1 [fast]", "server": "2ae917b933af21922ae917b933af21922ae917b933af2192.ssdhdd.org", "port": 8080, "type": "vless", "skip-cert-verify": true, "uuid": "f22caf15-29f0-48d6-8e2e-f46bec47f682", "network": "xhttp", "tls": true, "udp": true, "client-fingerprint": "edge", "servername": "telewebion.ir", "reality-opts": {"public-key": "ZrRUiPYpM3K35z4cTmMoDSBcQu_lk5k5NU4TrftiSEA", "short-id": "4cc7250e6e133f94"}}
-  - {"name": "🇧🇬 BG | VLESS | @bored_vpn #1 [fast]", "server": "p11real2.greewebservices.ir", "port": 1030, "type": "vless", "skip-cert-verify": true, "uuid": "8fa3d4cb-35eb-4cae-96f1-3180ee30c44f", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "play.googleapis.com", "reality-opts": {"public-key": "xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8", "short-id": "9b60d3"}}
+  - {"name": "🇮🇷 IR | VLESS | @bored_vpn #2 [medium]", "server": "apex.nexulio.ir", "port": 52366, "type": "vless", "skip-cert-verify": true, "uuid": "8f50a6b9-1123-4da9-8b34-fce0cb3af464", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "aparat.com", "reality-opts": {"public-key": "jCH8yA-BR2U2J00yJHsZ5M68rBhiBUfCF4Y3Ut-cV3s", "short-id": "1208b05f4390f91c"}}
 proxy-groups:
   - name: "PROXY"
     type: select
@@ -18,7 +18,7 @@ proxy-groups:
       - 'KingRezaPahlavi'
       - '🇪🇪 EE | VLESS | @orange_vpns #1 [medium]'
       - '🇩🇪 DE | VLESS | @mehrosaboran #1 [fast]'
-      - '🇧🇬 BG | VLESS | @bored_vpn #1 [fast]'
+      - '🇮🇷 IR | VLESS | @bored_vpn #2 [medium]'
       - DIRECT
   - name: "Auto"
     type: url-test
@@ -28,7 +28,7 @@ proxy-groups:
       - 'KingRezaPahlavi'
       - '🇪🇪 EE | VLESS | @orange_vpns #1 [medium]'
       - '🇩🇪 DE | VLESS | @mehrosaboran #1 [fast]'
-      - '🇧🇬 BG | VLESS | @bored_vpn #1 [fast]'
+      - '🇮🇷 IR | VLESS | @bored_vpn #2 [medium]'
 rules:
   - GEOIP,IR,DIRECT
   - MATCH,PROXY
