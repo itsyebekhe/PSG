@@ -17,7 +17,7 @@ proxies:
   - {"name": "🇺🇸 US | VLESS | @free4allvpn #1 [fast]", "server": "151.101.25.242", "port": 80, "type": "vless", "skip-cert-verify": true, "uuid": "02d87d00-c769-48d8-91cb-bd05e2f62790", "network": "xhttp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
   - {"name": "🇺🇸 US | VLESS | @proxygrizzly #1 [fast]", "server": "147.182.183.207", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "e7be1334-6a1d-47c0-8c9a-c7a5b8575499", "network": "xhttp", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "yahoo.com", "reality-opts": {"public-key": "z--KbBlQtkBgTcrtdBJeGeCymIrLdaUDwkb44pAp6nY", "short-id": "4c"}}
   - {"name": "🇺🇸 US | VLESS | @qeshmserver #1 [fast]", "server": "151.101.3.8", "port": 80, "type": "vless", "skip-cert-verify": true, "uuid": "qeshmserver", "network": "xhttp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
-  - {"name": "🇩🇪 DE | VLESS | @manstervpn #1 [fast]", "server": "91.99.221.2", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "00134d22-e7bc-4690-860a-05d2be0f6f06", "network": "xhttp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
+  - {"name": "🇩🇪 DE | VLESS | @manstervpn #1 [medium]", "server": "91.99.221.2", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "00134d22-e7bc-4690-860a-05d2be0f6f06", "network": "xhttp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
 proxy-groups:
   - name: "PROXY"
     type: select
@@ -36,7 +36,7 @@ proxy-groups:
       - '🇺🇸 US | VLESS | @free4allvpn #1 [fast]'
       - '🇺🇸 US | VLESS | @proxygrizzly #1 [fast]'
       - '🇺🇸 US | VLESS | @qeshmserver #1 [fast]'
-      - '🇩🇪 DE | VLESS | @manstervpn #1 [fast]'
+      - '🇩🇪 DE | VLESS | @manstervpn #1 [medium]'
       - DIRECT
   - name: "Auto"
     type: url-test
@@ -55,7 +55,7 @@ proxy-groups:
       - '🇺🇸 US | VLESS | @free4allvpn #1 [fast]'
       - '🇺🇸 US | VLESS | @proxygrizzly #1 [fast]'
       - '🇺🇸 US | VLESS | @qeshmserver #1 [fast]'
-      - '🇩🇪 DE | VLESS | @manstervpn #1 [fast]'
+      - '🇩🇪 DE | VLESS | @manstervpn #1 [medium]'
 rules:
   - GEOIP,IR,DIRECT
   - MATCH,PROXY

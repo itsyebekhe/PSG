@@ -4,11 +4,11 @@
 
 ### Premium Proxy Subscription Generator
 
-![Updated](https://img.shields.io/badge/Updated-2026-12-26-blue?style=flat-square)
+![Updated](https://img.shields.io/badge/Updated-2026-12-27-blue?style=flat-square)
 ![Configs](https://img.shields.io/badge/Configs-291-green?style=flat-square)
 ![Lite](https://img.shields.io/badge/Lite-147-cyan?style=flat-square)
 ![Channels](https://img.shields.io/badge/Channels-81-orange?style=flat-square)
-![Countries](https://img.shields.io/badge/Countries-38-purple?style=flat-square)
+![Countries](https://img.shields.io/badge/Countries-39-purple?style=flat-square)
 
 [**فارسی**](README.fa.md)
 
@@ -21,15 +21,15 @@
 | | |
 |:---|:---|
 | 🔢 **291** configs | 🪶 **147** lite |
-| 📡 **81** channels | 🌍 **38** countries |
-| ☁️ **213** Cloudflare | ⚡ **517** fast |
+| 📡 **81** channels | 🌍 **39** countries |
+| ☁️ **213** Cloudflare | ⚡ **474** fast |
 
 <details>
 <summary><b>⚡ Protocol Distribution</b></summary>
 
-> 🔒 **VLESS** `███████████████` 370 (127.1%)
-> 🔑 **SS** `██░░░░░░░░░░░░░` 67 (23.0%)
-> ⚡ **REALITY** `██░░░░░░░░░░░░░` 57 (19.6%)
+> 🔒 **VLESS** `███████████████` 367 (126.1%)
+> 🔑 **SS** `██░░░░░░░░░░░░░` 66 (22.7%)
+> ⚡ **REALITY** `██░░░░░░░░░░░░░` 60 (20.6%)
 > 🛡️ **VMESS** `█░░░░░░░░░░░░░░` 29 (10.0%)
 
 </details>
@@ -37,19 +37,19 @@
 <details>
 <summary><b>🌍 Country Distribution</b></summary>
 
-> 🇽🇽 **XX** `████████████` 206
-> 🇺🇸 **US** `██████░░░░░░` 114
-> 🇩🇪 **DE** `█░░░░░░░░░░░` 30
+> 🇽🇽 **XX** `████████████` 212
+> 🇺🇸 **US** `██████░░░░░░` 107
+> 🇩🇪 **DE** `█░░░░░░░░░░░` 31
 > 🇸🇪 **SE** `█░░░░░░░░░░░` 30
-> 🇬🇧 **GB** `█░░░░░░░░░░░` 25
+> 🇬🇧 **GB** `█░░░░░░░░░░░` 22
 > 🇮🇷 **IR** `█░░░░░░░░░░░` 21
-> 🇳🇱 **NL** `░░░░░░░░░░░░` 14
-> 🇫🇷 **FR** `░░░░░░░░░░░░` 12
+> 🇳🇱 **NL** `░░░░░░░░░░░░` 15
+> 🇫🇷 **FR** `░░░░░░░░░░░░` 14
 > 🇨🇭 **CH** `░░░░░░░░░░░░` 11
-> 🇮🇪 **IE** `░░░░░░░░░░░░` 6
-> 🇫🇮 **FI** `░░░░░░░░░░░░` 5
+> 🇫🇮 **FI** `░░░░░░░░░░░░` 6
+> 🇮🇪 **IE** `░░░░░░░░░░░░` 4
 > 🇦🇪 **AE** `░░░░░░░░░░░░` 4
-> 🇸🇨 **SC** `░░░░░░░░░░░░` 4
+> 🇹🇷 **TR** `░░░░░░░░░░░░` 3
 > 🇪🇪 **EE** `░░░░░░░░░░░░` 3
 > 🇧🇬 **BG** `░░░░░░░░░░░░` 3
 
@@ -58,9 +58,9 @@
 <details>
 <summary><b>🚀 Speed Distribution</b></summary>
 
-> ⚡ **Fast** — 517 configs (< 200ms)
-> 🟡 **Medium** — 3 configs (200-500ms)
-> 🐢 **Slow** — 3 configs (> 500ms)
+> ⚡ **Fast** — 474 configs (< 200ms)
+> 🟡 **Medium** — 48 configs (200-500ms)
+> 🐢 **Slow** — 0 configs (> 500ms)
 
 </details>
 
@@ -127,10 +127,10 @@
 
 ## 📡 Channels (81)
 
-1. **@prrofile_purple** — 100 configs — سرور - V2rayNG
+1. **@prrofile_purple** — 97 configs — سرور - V2rayNG
 2. **@kafing_2** — 33 configs — کافینگ رایگان
 3. **@outlinereleasedkey** — 31 configs — FreeYou - VPN Keys
-4. **@manstervpn** — 20 configs — KingVPN
+4. **@manstervpn** — 16 configs — KingVPN
 5. **@lockey_vpn** — 15 configs — LOCKEY_VPN
 6. **@nepo_v2ray** — 14 configs — Nepo_v2ray
 7. **@artemis_vpn_free** — 13 configs — Artemis VpnFree
@@ -138,25 +138,25 @@
 9. **@proxie** — 12 configs — V2ray Proxies
 10. **@customizev2ray** — 12 configs — CUSTOMIZE V2ray
 11. **@kurd_v2ray** — 12 configs — VPN فیلتر شکن
-12. **@outline_ir** — 11 configs — سرور اوتلاین ا سرور V2ray
-13. **@nofiltering2** — 11 configs — Nofiltering2 V2rayng رفع فیلتر
-14. **@novinology** — 9 configs — Novinology نوینولوژی
-15. **@minovpnch** — 9 configs — کانال MinoVpn
-16. **@orange_vpns** — 8 configs — V2ray سرور و کانفیگ رایگان
-17. **@mester_v2ray** — 8 configs — 𝐌𝐞𝐬𝐭𝐞𝐫.𝐯𝟐𝐫𝐚𝐲 نات پیکسل
-18. **@realvpnmaster** — 8 configs — Vpn master
-19. **@iranvipnet** — 7 configs — VIP_V2rayNG
-20. **@free_vip3** — 7 configs — Free Service
-21. **@mehrosaboran** — 6 configs — پروکسی و v2rayمهربانی
-22. **@father_vpn** — 6 configs — Father vpn Proxy V2rayNg
-23. **@red2ray** — 6 configs — Red2Ray V2rayNG کانفیگ رایگان
-24. **@new_proxy_channel** — 6 configs — New Proxy
-25. **@free1_vpn** — 5 configs — Free_VPN v2ray NapsternetV cus
+12. **@nofiltering2** — 11 configs — Nofiltering2 V2rayng رفع فیلتر
+13. **@outline_ir** — 10 configs — سرور اوتلاین ا سرور V2ray
+14. **@orange_vpns** — 9 configs — V2ray سرور و کانفیگ رایگان
+15. **@free1_vpn** — 9 configs — Free_VPN v2ray NapsternetV cus
+16. **@novinology** — 9 configs — Novinology نوینولوژی
+17. **@minovpnch** — 9 configs — کانال MinoVpn
+18. **@mehrosaboran** — 8 configs — پروکسی و v2rayمهربانی
+19. **@mester_v2ray** — 8 configs — 𝐌𝐞𝐬𝐭𝐞𝐫.𝐯𝟐𝐫𝐚𝐲 نات پیکسل
+20. **@realvpnmaster** — 8 configs — Vpn master
+21. **@red2ray** — 7 configs — Red2Ray V2rayNG کانفیگ رایگان
+22. **@iranvipnet** — 7 configs — VIP_V2rayNG
+23. **@free_vip3** — 7 configs — Free Service
+24. **@father_vpn** — 6 configs — Father vpn Proxy V2rayNg
+25. **@new_proxy_channel** — 6 configs — New Proxy
 26. **@tanhanet** — 5 configs — تنهانت خرید کانفیگ V2rayNG خری
-27. **@mtproxy22_v2ray** — 5 configs — پروکسی تلگرام انواع VPN
-28. **@jokerv2ray** — 5 configs — JOKER V2Ray کانفیگ اختصاصی
-29. **@netfreedom0** — 5 configs — NetFreedom
-30. **@proxy48** — 5 configs — فیلترشکنv2rayپروکسی proxy
+27. **@jokerv2ray** — 5 configs — JOKER V2Ray کانفیگ اختصاصی
+28. **@netfreedom0** — 5 configs — NetFreedom
+29. **@proxy48** — 5 configs — فیلترشکنv2rayپروکسی proxy
+30. **@serverv2ray00** — 5 configs — ایران پروکسی وکانفیکiran proxy
 
 ---
 
