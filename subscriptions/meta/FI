@@ -4,19 +4,19 @@ mode: rule
 log-level: info
 proxies:
   - {"name": "🇫🇮 FI | VLESS | @outline_ir #1 [fast]", "server": "p1real3.greewebservices.ir", "port": 1250, "type": "vless", "skip-cert-verify": true, "uuid": "aa835723-fd33-427d-9d44-50b12a17bfb1", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "play.googleapis.com", "reality-opts": {"public-key": "xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8", "short-id": "9b60d3"}}
-  - {"name": "🇫🇮 FI | VMESS | @outlinereleasedkey #1 [medium]", "server": "107.149.35.15", "port": 11371, "type": "vmess", "skip-cert-verify": true, "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735", "alterId": 0, "cipher": "auto", "network": "tcp", "tls": true}
+  - {"name": "🇫🇮 FI | VMESS | @outlinereleasedkey #1 [fast]", "server": "107.149.35.15", "port": 11371, "type": "vmess", "skip-cert-verify": true, "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735", "alterId": 0, "cipher": "auto", "network": "tcp", "tls": true}
 proxy-groups:
   - name: "PROXY"
     type: select
     proxies:
       - '🇫🇮 FI | VLESS | @outline_ir #1 [fast]'
-      - '🇫🇮 FI | VMESS | @outlinereleasedkey #1 [medium]'
+      - '🇫🇮 FI | VMESS | @outlinereleasedkey #1 [fast]'
       - DIRECT
   - name: "Auto"
     type: url-test
     proxies:
       - '🇫🇮 FI | VLESS | @outline_ir #1 [fast]'
-      - '🇫🇮 FI | VMESS | @outlinereleasedkey #1 [medium]'
+      - '🇫🇮 FI | VMESS | @outlinereleasedkey #1 [fast]'
 rules:
   - GEOIP,IR,DIRECT
   - MATCH,PROXY
