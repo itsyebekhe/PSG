@@ -3,16 +3,19 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
+  - {"name": "🇮🇷 IR | VMESS | @bored_vpn #1 [medium]", "server": "178.239.157.4", "port": 19946, "type": "vmess", "skip-cert-verify": true, "uuid": "c709949e-3e8e-45e8-8f21-b69579c22a63", "alterId": 0, "cipher": "auto", "network": "tcp", "tls": false}
   - {"name": "🇮🇷 IR | VMESS | @khoneproxy #1 [fast]", "server": "78.47.131.39", "port": 8443, "type": "vmess", "skip-cert-verify": true, "uuid": "4d598e48-234f-4c60-fdd3-fa90e084770d", "alterId": 0, "cipher": "auto", "network": "tcp", "tls": false}
 proxy-groups:
   - name: "PROXY"
     type: select
     proxies:
+      - '🇮🇷 IR | VMESS | @bored_vpn #1 [medium]'
       - '🇮🇷 IR | VMESS | @khoneproxy #1 [fast]'
       - DIRECT
   - name: "Auto"
     type: url-test
     proxies:
+      - '🇮🇷 IR | VMESS | @bored_vpn #1 [medium]'
       - '🇮🇷 IR | VMESS | @khoneproxy #1 [fast]'
 rules:
   - GEOIP,IR,DIRECT
