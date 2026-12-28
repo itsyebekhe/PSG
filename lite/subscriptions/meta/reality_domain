@@ -9,6 +9,7 @@ proxies:
   - {"name": "🇪🇪 EE | VLESS | @orange_vpns #1 [medium]", "server": "cdn-usa.peregrine-sub.net", "port": 25323, "type": "vless", "skip-cert-verify": true, "uuid": "53a44f0c-a480-4042-802c-92e796ed77c9", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "firefox", "flow": "xtls-rprx-vision", "servername": "cdn-usa.peregrine-sub.net", "reality-opts": {"public-key": "MV2M8Vs3Gkznnm9OZXaPzkqU04IgY6j-a6bJBTy6Hl4", "short-id": "9b4f3c3936a17085"}}
   - {"name": "🇩🇪 DE | VLESS | @mehrosaboran #1 [fast]", "server": "2ae917b933af21922ae917b933af21922ae917b933af2192.ssdhdd.org", "port": 8080, "type": "vless", "skip-cert-verify": true, "uuid": "f22caf15-29f0-48d6-8e2e-f46bec47f682", "network": "xhttp", "tls": true, "udp": true, "client-fingerprint": "edge", "servername": "telewebion.ir", "reality-opts": {"public-key": "ZrRUiPYpM3K35z4cTmMoDSBcQu_lk5k5NU4TrftiSEA", "short-id": "4cc7250e6e133f94"}}
   - {"name": "🇮🇷 IR | VLESS | @bored_vpn #1 [medium]", "server": "dl.tak2.uploadeliasiran03.ir", "port": 8443, "type": "vless", "skip-cert-verify": true, "uuid": "e0d32158-891e-41b0-9320-42ef9d51092d", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "play.google.com", "reality-opts": {"public-key": "9UpuSUEgust4Chto6fjXmOSdMDWf_adp3Ps3_deyHTQ", "short-id": "39b301abbc615e74"}}
+  - {"name": "🇳🇱 NL | VLESS | @mtproxy22_v2ray #1 [fast]", "server": "b555a3t.de17.dunmore.icu", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "891f0db1-7a8c-40b5-9c47-39f540e12c64", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "safari", "servername": "b555a3t.de17.dunmore.icu", "reality-opts": {"public-key": "IVZ-JmJkXnYqO7wRyaQC-fia2pP0Y9gwVbcuuEc7tnA", "short-id": "d27691e9594ce748"}}
 proxy-groups:
   - name: "PROXY"
     type: select
@@ -19,6 +20,7 @@ proxy-groups:
       - '🇪🇪 EE | VLESS | @orange_vpns #1 [medium]'
       - '🇩🇪 DE | VLESS | @mehrosaboran #1 [fast]'
       - '🇮🇷 IR | VLESS | @bored_vpn #1 [medium]'
+      - '🇳🇱 NL | VLESS | @mtproxy22_v2ray #1 [fast]'
       - DIRECT
   - name: "Auto"
     type: url-test
@@ -29,6 +31,7 @@ proxy-groups:
       - '🇪🇪 EE | VLESS | @orange_vpns #1 [medium]'
       - '🇩🇪 DE | VLESS | @mehrosaboran #1 [fast]'
       - '🇮🇷 IR | VLESS | @bored_vpn #1 [medium]'
+      - '🇳🇱 NL | VLESS | @mtproxy22_v2ray #1 [fast]'
 rules:
   - GEOIP,IR,DIRECT
   - MATCH,PROXY
