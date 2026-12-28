@@ -50,10 +50,11 @@
       "tag": "select",
       "outbounds": [
         "auto",
+        "🇨🇭 CH | SS | @outline_ir #1 [fast]",
         "🇨🇭 CH | SS | @outlinereleasedkey #1 [fast]",
         "🇨🇭 CH | VLESS | @flyv2ray #1 [medium]",
-        "🇨🇭 CH | SS | @free1_vpn #1 [fast]",
-        "🇨🇭 CH | SS | @free1_vpn #2 [fast]",
+        "🇨🇭 CH | SS | @free1_vpn #1 [medium]",
+        "🇨🇭 CH | SS | @free1_vpn #2 [medium]",
         "direct"
       ],
       "default": "auto"
@@ -62,15 +63,28 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
+        "🇨🇭 CH | SS | @outline_ir #1 [fast]",
         "🇨🇭 CH | SS | @outlinereleasedkey #1 [fast]",
         "🇨🇭 CH | VLESS | @flyv2ray #1 [medium]",
-        "🇨🇭 CH | SS | @free1_vpn #1 [fast]",
-        "🇨🇭 CH | SS | @free1_vpn #2 [fast]"
+        "🇨🇭 CH | SS | @free1_vpn #1 [medium]",
+        "🇨🇭 CH | SS | @free1_vpn #2 [medium]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
       "tolerance": 50,
       "idle_timeout": "30m"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇨🇭 CH | SS | @outline_ir #1 [fast]",
+      "server": "79.127.184.116",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "network": "tcp",
+      "tls": {
+        "enabled": true
+      }
     },
     {
       "type": "shadowsocks",
@@ -105,7 +119,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇨🇭 CH | SS | @free1_vpn #1 [fast]",
+      "tag": "🇨🇭 CH | SS | @free1_vpn #1 [medium]",
       "server": "149.50.214.4",
       "server_port": 19999,
       "method": "aes-256-gcm",
@@ -117,7 +131,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇨🇭 CH | SS | @free1_vpn #2 [fast]",
+      "tag": "🇨🇭 CH | SS | @free1_vpn #2 [medium]",
       "server": "149.50.214.2",
       "server_port": 19999,
       "method": "aes-256-gcm",
