@@ -50,8 +50,7 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇦🇹 AT | SS | @flyv2ray #1 [medium]",
-        "🇦🇹 AT | VLESS | @mtproxy22_v2ray #1 [fast]",
+        "🇦🇹 AT | SS | @flyv2ray #1 [fast]",
         "direct"
       ],
       "default": "auto"
@@ -60,8 +59,7 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇦🇹 AT | SS | @flyv2ray #1 [medium]",
-        "🇦🇹 AT | VLESS | @mtproxy22_v2ray #1 [fast]"
+        "🇦🇹 AT | SS | @flyv2ray #1 [fast]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -70,7 +68,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇦🇹 AT | SS | @flyv2ray #1 [medium]",
+      "tag": "🇦🇹 AT | SS | @flyv2ray #1 [fast]",
       "server": "154.47.19.45",
       "server_port": 19999,
       "method": "aes-256-gcm",
@@ -78,29 +76,6 @@
       "network": "tcp",
       "tls": {
         "enabled": true
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇦🇹 AT | VLESS | @mtproxy22_v2ray #1 [fast]",
-      "server": "de2.lalibobi.online",
-      "server_port": 443,
-      "uuid": "7e0bf8a1-f160-419a-bdb9-a6d3fd6431fa",
-      "flow": "xtls-rprx-vision",
-      "network": "tcp",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "rheinmode.rtxownerez.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "TTD2h-hUhD39pZfEOQtAjsTTR1LpN9034M2QjDSi8yE",
-          "short_id": "569eb4ca6edbd45f"
-        }
       }
     },
     {

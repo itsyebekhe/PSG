@@ -1,0 +1,19 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+  - {"name": "🇪🇪 EE | VLESS | @outlinereleasedkey #1 [fast]", "server": "79.182.72.77", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "63752397-93b6-4508-960e-d02af372e220", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "firefox", "servername": "4d4f0et.ee5.tidalnest.shop", "reality-opts": {"public-key": "ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI", "short-id": "e8295d03424ff37a"}}
+proxy-groups:
+  - name: "PROXY"
+    type: select
+    proxies:
+      - '🇪🇪 EE | VLESS | @outlinereleasedkey #1 [fast]'
+      - DIRECT
+  - name: "Auto"
+    type: url-test
+    proxies:
+      - '🇪🇪 EE | VLESS | @outlinereleasedkey #1 [fast]'
+rules:
+  - GEOIP,IR,DIRECT
+  - MATCH,PROXY
