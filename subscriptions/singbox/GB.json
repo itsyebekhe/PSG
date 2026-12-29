@@ -56,11 +56,10 @@
         "🇬🇧 GB | VMESS | @outlinereleasedkey #1 [fast]",
         "🇬🇧 GB | SS | @free1_vpn #1 [fast]",
         "🇬🇧 GB | SS | @free1_vpn #2 [fast]",
-        "🇬🇧 GB | SS | @free1_vpn #3 [fast]",
         "🇬🇧 GB | SS | @father_vpn #1 [fast]",
         "🇬🇧 GB | SS | @beshkan #1 [fast]",
+        "🇬🇧 GB | VLESS | @mtproxy22_v2ray #1 [fast]",
         "🇬🇧 GB | VLESS | @privatevpns #1 [fast]",
-        "🇬🇧 GB | VLESS | @privatevpns #2 [fast]",
         "direct"
       ],
       "default": "auto"
@@ -75,11 +74,10 @@
         "🇬🇧 GB | VMESS | @outlinereleasedkey #1 [fast]",
         "🇬🇧 GB | SS | @free1_vpn #1 [fast]",
         "🇬🇧 GB | SS | @free1_vpn #2 [fast]",
-        "🇬🇧 GB | SS | @free1_vpn #3 [fast]",
         "🇬🇧 GB | SS | @father_vpn #1 [fast]",
         "🇬🇧 GB | SS | @beshkan #1 [fast]",
-        "🇬🇧 GB | VLESS | @privatevpns #1 [fast]",
-        "🇬🇧 GB | VLESS | @privatevpns #2 [fast]"
+        "🇬🇧 GB | VLESS | @mtproxy22_v2ray #1 [fast]",
+        "🇬🇧 GB | VLESS | @privatevpns #1 [fast]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -146,18 +144,6 @@
     {
       "type": "shadowsocks",
       "tag": "🇬🇧 GB | SS | @free1_vpn #1 [fast]",
-      "server": "141.98.101.178",
-      "server_port": 443,
-      "method": "aes-128-gcm",
-      "password": "shadowsocks",
-      "network": "tcp",
-      "tls": {
-        "enabled": true
-      }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇬🇧 GB | SS | @free1_vpn #2 [fast]",
       "server": "82.38.31.220",
       "server_port": 8080,
       "method": "chacha20-ietf-poly1305",
@@ -169,7 +155,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇬🇧 GB | SS | @free1_vpn #3 [fast]",
+      "tag": "🇬🇧 GB | SS | @free1_vpn #2 [fast]",
       "server": "82.38.31.211",
       "server_port": 8080,
       "method": "chacha20-ietf-poly1305",
@@ -205,17 +191,31 @@
     },
     {
       "type": "vless",
-      "tag": "🇬🇧 GB | VLESS | @privatevpns #1 [fast]",
-      "server": "51.24.54.216",
-      "server_port": 22222,
-      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e",
+      "tag": "🇬🇧 GB | VLESS | @mtproxy22_v2ray #1 [fast]",
+      "server": "89.125.124.254",
+      "server_port": 443,
+      "uuid": "8e8aed49-cd8c-4673-9673-28f274a1f861",
+      "flow": "xtls-rprx-vision",
       "network": "tcp",
-      "packet_encoding": "xudp"
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "uk.vitform.com.ru",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "eDY1YyoxhNWwBG3upVuAGL0XbaJTrRId_ZVktZDDfT4",
+          "short_id": "a1b2c3d4e5f6"
+        }
+      }
     },
     {
       "type": "vless",
-      "tag": "🇬🇧 GB | VLESS | @privatevpns #2 [fast]",
-      "server": "18.171.50.92",
+      "tag": "🇬🇧 GB | VLESS | @privatevpns #1 [fast]",
+      "server": "51.24.216.242",
       "server_port": 22222,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e",
       "network": "tcp",

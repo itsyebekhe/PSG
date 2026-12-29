@@ -6,9 +6,8 @@ proxies:
   - {"name": "همکاری_ملی", "server": "127.0.0.1", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "00000000-0000-0000-0000-000000000000", "network": "ws", "tls": false, "udp": true, "client-fingerprint": "chrome", "ws-opts": {"path": "", "headers": {"Host": "127.0.0.1"}}}
   - {"name": "جاویدشاه", "server": "127.0.0.1", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "00000000-0000-0000-0000-000000000000", "network": "ws", "tls": false, "udp": true, "client-fingerprint": "chrome", "ws-opts": {"path": "", "headers": {"Host": "127.0.0.1"}}}
   - {"name": "KingRezaPahlavi", "server": "127.0.0.1", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "00000000-0000-0000-0000-000000000000", "network": "ws", "tls": false, "udp": true, "client-fingerprint": "chrome", "ws-opts": {"path": "", "headers": {"Host": "127.0.0.1"}}}
-  - {"name": "🇳🇱 NL | VLESS | @orange_vpns #2 [fast]", "server": "c739cet.pl6.hopnode.icu", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "55bd4521-3f45-4749-9855-6f37d0140984", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "flow": "xtls-rprx-vision", "servername": "c739cet.pl6.hopnode.icu", "reality-opts": {"public-key": "KacNsEOTNhsYhKkrscOSYyaMTpauvoIgUUx9KKDS-GI", "short-id": "4fe1be6dc5eb3a59"}}
+  - {"name": "🇳🇱 NL | VLESS | @orange_vpns #1 [fast]", "server": "c739cet.pl6.hopnode.icu", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "55bd4521-3f45-4749-9855-6f37d0140984", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "flow": "xtls-rprx-vision", "servername": "c739cet.pl6.hopnode.icu", "reality-opts": {"public-key": "KacNsEOTNhsYhKkrscOSYyaMTpauvoIgUUx9KKDS-GI", "short-id": "4fe1be6dc5eb3a59"}}
   - {"name": "🇩🇪 DE | VLESS | @nofiltering2 #1 [fast]", "server": "zibanabz.jonsonvip.ir", "port": 3939, "type": "vless", "skip-cert-verify": true, "uuid": "28148d85-ca5a-4068-b3f4-25300ef37f7a", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "firefox", "flow": "xtls-rprx-vision", "servername": "ai.android", "reality-opts": {"public-key": "dnnN66V_xqEbGoG5P8E_Zqk3TaZt2lM4SI9N7Ana7FA", "short-id": "d9a2600fdecd7be2"}}
-  - {"name": "🇳🇱 NL | VLESS | @mtproxy22_v2ray #1 [fast]", "server": "b555a3t.de17.dunmore.icu", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "891f0db1-7a8c-40b5-9c47-39f540e12c64", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "safari", "servername": "b555a3t.de17.dunmore.icu", "reality-opts": {"public-key": "IVZ-JmJkXnYqO7wRyaQC-fia2pP0Y9gwVbcuuEc7tnA", "short-id": "d27691e9594ce748"}}
 proxy-groups:
   - name: "PROXY"
     type: select
@@ -16,9 +15,8 @@ proxy-groups:
       - 'همکاری_ملی'
       - 'جاویدشاه'
       - 'KingRezaPahlavi'
-      - '🇳🇱 NL | VLESS | @orange_vpns #2 [fast]'
+      - '🇳🇱 NL | VLESS | @orange_vpns #1 [fast]'
       - '🇩🇪 DE | VLESS | @nofiltering2 #1 [fast]'
-      - '🇳🇱 NL | VLESS | @mtproxy22_v2ray #1 [fast]'
       - DIRECT
   - name: "Auto"
     type: url-test
@@ -26,9 +24,8 @@ proxy-groups:
       - 'همکاری_ملی'
       - 'جاویدشاه'
       - 'KingRezaPahlavi'
-      - '🇳🇱 NL | VLESS | @orange_vpns #2 [fast]'
+      - '🇳🇱 NL | VLESS | @orange_vpns #1 [fast]'
       - '🇩🇪 DE | VLESS | @nofiltering2 #1 [fast]'
-      - '🇳🇱 NL | VLESS | @mtproxy22_v2ray #1 [fast]'
 rules:
   - GEOIP,IR,DIRECT
   - MATCH,PROXY
