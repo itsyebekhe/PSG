@@ -51,6 +51,7 @@
       "outbounds": [
         "auto",
         "🇵🇱 PL | VLESS | @mehrosaboran #1 [fast]",
+        "🇵🇱 PL | VLESS | @mtproxy22_v2ray #1 [fast]",
         "🇵🇱 PL | VLESS | @red2ray #1 [fast]",
         "direct"
       ],
@@ -61,6 +62,7 @@
       "tag": "auto",
       "outbounds": [
         "🇵🇱 PL | VLESS | @mehrosaboran #1 [fast]",
+        "🇵🇱 PL | VLESS | @mtproxy22_v2ray #1 [fast]",
         "🇵🇱 PL | VLESS | @red2ray #1 [fast]"
       ],
       "url": "https://www.gstatic.com/generate_204",
@@ -90,6 +92,33 @@
       "transport": {
         "type": "ws",
         "path": "/api/v2/stream?ed#Telegram---mehrosaboran",
+        "headers": {
+          "Host": "pl01.importmsk.org"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇵🇱 PL | VLESS | @mtproxy22_v2ray #1 [fast]",
+      "server": "80.47.13.5",
+      "server_port": 8443,
+      "uuid": "bf52369e-108b-424a-b8fb-d6fd92bfd50f",
+      "network": "ws",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "pl01.importmsk.org",
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/api/v2/stream",
         "headers": {
           "Host": "pl01.importmsk.org"
         }

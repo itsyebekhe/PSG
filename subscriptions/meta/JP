@@ -1,0 +1,19 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+  - {"name": "🇯🇵 JP | VLESS | @jiedianf #1 [fast]", "server": "45.76.100.165", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "53427844-5ef5-4030-abbf-ec359c61e81d", "network": "ws", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "itunes.apple.com", "ws-opts": {"path": "", "headers": {"Host": "itunes.apple.com"}}, "reality-opts": {"public-key": "GUZMbNjLmGwdtMOqcPguwv5ccpd-dHnEcvGFCmxjP1A", "short-id": "9dde1fdb"}}
+proxy-groups:
+  - name: "PROXY"
+    type: select
+    proxies:
+      - '🇯🇵 JP | VLESS | @jiedianf #1 [fast]'
+      - DIRECT
+  - name: "Auto"
+    type: url-test
+    proxies:
+      - '🇯🇵 JP | VLESS | @jiedianf #1 [fast]'
+rules:
+  - GEOIP,IR,DIRECT
+  - MATCH,PROXY

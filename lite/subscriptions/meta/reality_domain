@@ -7,6 +7,8 @@ proxies:
   - {"name": "جاویدشاه", "server": "127.0.0.1", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "00000000-0000-0000-0000-000000000000", "network": "ws", "tls": false, "udp": true, "client-fingerprint": "chrome", "ws-opts": {"path": "", "headers": {"Host": "127.0.0.1"}}}
   - {"name": "KingRezaPahlavi", "server": "127.0.0.1", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "00000000-0000-0000-0000-000000000000", "network": "ws", "tls": false, "udp": true, "client-fingerprint": "chrome", "ws-opts": {"path": "", "headers": {"Host": "127.0.0.1"}}}
   - {"name": "🇳🇱 NL | VLESS | @orange_vpns #1 [fast]", "server": "c739cet.pl6.hopnode.icu", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "55bd4521-3f45-4749-9855-6f37d0140984", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "flow": "xtls-rprx-vision", "servername": "c739cet.pl6.hopnode.icu", "reality-opts": {"public-key": "KacNsEOTNhsYhKkrscOSYyaMTpauvoIgUUx9KKDS-GI", "short-id": "4fe1be6dc5eb3a59"}}
+  - {"name": "🇩🇪 DE | VLESS | @nofiltering2 #1 [fast]", "server": "zibanabz.jonsonvip.ir", "port": 3939, "type": "vless", "skip-cert-verify": true, "uuid": "28148d85-ca5a-4068-b3f4-25300ef37f7a", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "firefox", "flow": "xtls-rprx-vision", "servername": "ai.android", "reality-opts": {"public-key": "dnnN66V_xqEbGoG5P8E_Zqk3TaZt2lM4SI9N7Ana7FA", "short-id": "d9a2600fdecd7be2"}}
+  - {"name": "🇩🇪 DE | VLESS | @NamiraConfigs #1 [fast]", "server": "s.tu3pars.ir", "port": 42094, "type": "vless", "skip-cert-verify": true, "uuid": "83915f41-d3ae-4ce3-b6be-314e2929e551", "network": "xhttp", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "www.goo.gl", "reality-opts": {"public-key": "GqttiOGQoeAu67HpKMsQelc8lomE7YHJZN59rnUJIGM", "short-id": "41bbaf93a5e9ee"}}
 proxy-groups:
   - name: "PROXY"
     type: select
@@ -15,6 +17,8 @@ proxy-groups:
       - 'جاویدشاه'
       - 'KingRezaPahlavi'
       - '🇳🇱 NL | VLESS | @orange_vpns #1 [fast]'
+      - '🇩🇪 DE | VLESS | @nofiltering2 #1 [fast]'
+      - '🇩🇪 DE | VLESS | @NamiraConfigs #1 [fast]'
       - DIRECT
   - name: "Auto"
     type: url-test
@@ -23,6 +27,8 @@ proxy-groups:
       - 'جاویدشاه'
       - 'KingRezaPahlavi'
       - '🇳🇱 NL | VLESS | @orange_vpns #1 [fast]'
+      - '🇩🇪 DE | VLESS | @nofiltering2 #1 [fast]'
+      - '🇩🇪 DE | VLESS | @NamiraConfigs #1 [fast]'
 rules:
   - GEOIP,IR,DIRECT
   - MATCH,PROXY
