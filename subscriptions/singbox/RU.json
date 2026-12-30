@@ -50,8 +50,7 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇷🇺 RU | VLESS | @outline_ir #1 [medium]",
-        "🇷🇺 RU | SS | @filtershekan_channel #1 [fast]",
+        "🇷🇺 RU | VLESS | @mtproxy22_v2ray #1 [fast]",
         "direct"
       ],
       "default": "auto"
@@ -60,8 +59,7 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇷🇺 RU | VLESS | @outline_ir #1 [medium]",
-        "🇷🇺 RU | SS | @filtershekan_channel #1 [fast]"
+        "🇷🇺 RU | VLESS | @mtproxy22_v2ray #1 [fast]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -70,37 +68,25 @@
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 RU | VLESS | @outline_ir #1 [medium]",
-      "server": "45.92.161.22",
-      "server_port": 2053,
-      "uuid": "4b0f681b-16c7-449e-a9f3-e2fda6690633",
+      "tag": "🇷🇺 RU | VLESS | @mtproxy22_v2ray #1 [fast]",
+      "server": "de2.lalibobi.online",
+      "server_port": 443,
+      "uuid": "7e0bf8a1-f160-419a-bdb9-a6d3fd6431fa",
       "flow": "xtls-rprx-vision",
       "network": "tcp",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
-        "server_name": "addons.mozilla.org",
+        "server_name": "rheinmode.rtxownerez.com",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "ubx6jQMHBeLwEtWjyhliptI9tXMGppiYE2yKO0QqIwo",
-          "short_id": "4761ff99"
+          "public_key": "TTD2h-hUhD39pZfEOQtAjsTTR1LpN9034M2QjDSi8yE",
+          "short_id": "569eb4ca6edbd45f"
         }
-      }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇷🇺 RU | SS | @filtershekan_channel #1 [fast]",
-      "server": "185.184.128.1",
-      "server_port": 22,
-      "method": "chacha20-ietf-poly1305",
-      "password": "YxcLKKJQXxQYojaF",
-      "network": "tcp",
-      "tls": {
-        "enabled": true
       }
     },
     {

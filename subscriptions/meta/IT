@@ -1,0 +1,19 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+  - {"name": "🇮🇹 IT | VLESS | @flyv2ray #1 [fast]", "server": "bl2-mwscloud.msemse.ru", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "06285b43-b428-4512-9e49-715154406d4a", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "firefox", "flow": "xtls-rprx-vision", "servername": "bl2-mwscloud.msemse.ru", "reality-opts": {"public-key": "0HXcSRZOjOMH10dPQu6G3ur1BGE3eOrCBeldf3LIym4", "short-id": "165392389d994467"}}
+proxy-groups:
+  - name: "PROXY"
+    type: select
+    proxies:
+      - '🇮🇹 IT | VLESS | @flyv2ray #1 [fast]'
+      - DIRECT
+  - name: "Auto"
+    type: url-test
+    proxies:
+      - '🇮🇹 IT | VLESS | @flyv2ray #1 [fast]'
+rules:
+  - GEOIP,IR,DIRECT
+  - MATCH,PROXY

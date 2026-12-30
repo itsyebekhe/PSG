@@ -3,6 +3,7 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
+  - {"name": "🇬🇧 GB | VMESS | @outlinereleasedkey #1 [fast]", "server": "82.153.62.26", "port": 1270, "type": "vmess", "skip-cert-verify": true, "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735", "alterId": 0, "cipher": "auto", "network": "tcp", "tls": true}
   - {"name": "🇨🇴 CO | VMESS | @beshkan #1 [fast]", "server": "78.105.114.15", "port": 11371, "type": "vmess", "skip-cert-verify": true, "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735", "alterId": 0, "cipher": "auto", "network": "tcp", "tls": true}
   - {"name": "🇪🇸 ES | VMESS | @beshkan #1 [fast]", "server": "80.174.120.17", "port": 1270, "type": "vmess", "skip-cert-verify": true, "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735", "alterId": 0, "cipher": "auto", "network": "tcp", "tls": true}
   - {"name": "🇳🇱 NL | VMESS | @Proxymelimon #1 [fast]", "server": "95.155.131.114", "port": 11371, "type": "vmess", "skip-cert-verify": true, "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735", "alterId": 0, "cipher": "auto", "network": "tcp", "tls": true}
@@ -12,6 +13,7 @@ proxy-groups:
   - name: "PROXY"
     type: select
     proxies:
+      - '🇬🇧 GB | VMESS | @outlinereleasedkey #1 [fast]'
       - '🇨🇴 CO | VMESS | @beshkan #1 [fast]'
       - '🇪🇸 ES | VMESS | @beshkan #1 [fast]'
       - '🇳🇱 NL | VMESS | @Proxymelimon #1 [fast]'
@@ -21,6 +23,7 @@ proxy-groups:
   - name: "Auto"
     type: url-test
     proxies:
+      - '🇬🇧 GB | VMESS | @outlinereleasedkey #1 [fast]'
       - '🇨🇴 CO | VMESS | @beshkan #1 [fast]'
       - '🇪🇸 ES | VMESS | @beshkan #1 [fast]'
       - '🇳🇱 NL | VMESS | @Proxymelimon #1 [fast]'
