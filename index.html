@@ -770,7 +770,7 @@
                                     </div>
                                     <div class="flex flex-col text-right">
                                         <span class="text-[10px] text-slate-400 uppercase font-bold">Ping</span>
-                                        <span class="text-xs font-bold text-emerald-500">45ms</span>
+                                        <span class="text-xs font-bold text-emerald-500">زنده</span>
                                     </div>
                                 </div>
                             </div>
@@ -1653,10 +1653,10 @@
             if (!text.includes('://') && !text.includes(' ')) { try { text = atob(text); } catch (e) { } }
             const lines = text.split('\n').filter(l => l.trim().length > 10);
             metricsData.totalConfigs = lines.length;
-            const protocols = { 'xray': 0, 'singbox': 0, 'clash': 0 };
+            const protocols = {};
             lines.forEach(line => {
-                if (line.match(/^(vmess|vless|trojan|ss):/)) protocols['xray']++;
-                else if (line.match(/^(hysteria|tuic|warp):/)) protocols['singbox']++;
+                const m = line.match(/^(vmess|vless|trojan|ss|hysteria2|hy2|tuic|brook):\/\//i);
+                if (m) { const k = m[1].toLowerCase(); protocols[k] = (protocols[k] || 0) + 1; }
             });
             metricsData.protocolCounts = protocols;
         }
@@ -1669,7 +1669,7 @@
 
         function processTree(tree) {
             structuredData = { "Standard": {}, "Lite": {}, "Channels": {}, "Locations": {} };
-            metricsData.totalFiles = 0; metricsData.totalSize = 0; metricsData.allFiles = [];
+            metricsData.totalFiles = 0; metricsData.totalSize = 0; metricsData.allFiles = []; metricsData.categoryCounts = { "Standard": 0, "Lite": 0, "Channels": 0, "Locations": 0 };
 
             tree.forEach(item => {
                 if (item.type !== "blob") return;
@@ -1684,6 +1684,7 @@
                 const ext = cleanPath.split('.').pop();
                 if (["md", "php", "py", "html", "yml"].includes(ext)) return;
 
+                if (!item.size) return; // skip empty files
                 // Skip normal/ files (raw base64 only, not useful in UI)
                 if (cleanPath.includes("/normal/")) return;
 
@@ -1734,7 +1735,7 @@
                 const pCounts = metricsData.protocolCounts;
                 const totalP = metricsData.totalConfigs || 1;
                 let grad = []; let cur = 0;
-                const colors = [{ hex: '#3cbf6f', tw: 'bg-imperial-green-500' }, { hex: '#d97706', tw: 'bg-royal-gold-500' }, { hex: '#3b82f6', tw: 'bg-blue-500' }];
+                const colors = [{ hex: '#3cbf6f', tw: 'bg-imperial-green-500' }, { hex: '#d97706', tw: 'bg-royal-gold-500' }, { hex: '#3b82f6', tw: 'bg-blue-500' }, { hex: '#a855f7', tw: 'bg-purple-500' }, { hex: '#ec4899', tw: 'bg-pink-500' }, { hex: '#14b8a6', tw: 'bg-teal-500' }, { hex: '#f97316', tw: 'bg-orange-500' }];
 
                 ui.protoLegend.innerHTML = '';
                 Object.keys(pCounts).forEach((key, i) => {
@@ -2513,7 +2514,7 @@
 
                 <div class="mb-2 text-left dir-ltr">
                     <div class="font-mono text-xs font-black text-slate-700 dark:text-slate-200 tracking-tight truncate" title="${proxy.server}">${proxy.server}</div>
-                    <div class="text-[9px] text-slate-400 font-mono">: ${proxy.port}</div>
+                    <div class="text-[9px] text-slate-400 font-mono" dir="ltr">port ${proxy.port}</div>
                 </div>
 
                 <div class="grid grid-cols-3 gap-1.5">
