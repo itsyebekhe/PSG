@@ -1,9 +1,3 @@
-//profile-title: base64:UFNHIHwgU1M=
-//profile-update-interval: 1
-//subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
-//support-url: https://telegram.me/yebekhe
-//profile-web-page-url: https://github.com/itsyebekhe/PSG
-
 {
   "log": {
     "level": "info",
@@ -12,22 +6,16 @@
   "dns": {
     "servers": [
       {
+        "type": "tls",
         "tag": "google",
-        "address": "tls://8.8.8.8",
+        "server": "8.8.8.8",
         "detour": "select"
       },
       {
+        "type": "udp",
         "tag": "local",
-        "address": "223.5.5.5",
+        "server": "223.5.5.5",
         "detour": "direct"
-      }
-    ],
-    "rules": [
-      {
-        "outbound": [
-          "any"
-        ],
-        "server": "local"
       }
     ],
     "final": "google",
@@ -53,15 +41,14 @@
         "همکاری_ملی",
         "جاویدشاه",
         "KingRezaPahlavi",
-        "🇬🇧 GB | SS | @nofiltering2 #1 [fast]",
-        "🇬🇧 GB | SS | @nofiltering2 #2 [fast]",
         "🇬🇧 GB | SS | @outlinereleasedkey #1 [fast]",
-        "🇦🇹 AT | SS | @flyv2ray #1 [medium]",
+        "🇦🇹 AT | SS | @flyv2ray #1 [fast]",
         "🇬🇧 GB | SS | @father_vpn #1 [fast]",
+        "🇮🇷 IR | SS | @tanhanet #1 [medium]",
         "🇬🇧 GB | SS | @free1_vpn #1 [fast]",
-        "🇬🇧 GB | SS | @free1_vpn #2 [fast]",
-        "🇺🇸 US | SS | @netfreedom0 #1 [fast]",
+        "🇳🇱 NL | SS | @free1_vpn #1 [fast]",
         "🇫🇷 FR | SS | @netfreedom0 #1 [fast]",
+        "🇫🇷 FR | SS | @netfreedom0 #2 [fast]",
         "direct"
       ],
       "default": "auto"
@@ -73,15 +60,14 @@
         "همکاری_ملی",
         "جاویدشاه",
         "KingRezaPahlavi",
-        "🇬🇧 GB | SS | @nofiltering2 #1 [fast]",
-        "🇬🇧 GB | SS | @nofiltering2 #2 [fast]",
         "🇬🇧 GB | SS | @outlinereleasedkey #1 [fast]",
-        "🇦🇹 AT | SS | @flyv2ray #1 [medium]",
+        "🇦🇹 AT | SS | @flyv2ray #1 [fast]",
         "🇬🇧 GB | SS | @father_vpn #1 [fast]",
+        "🇮🇷 IR | SS | @tanhanet #1 [medium]",
         "🇬🇧 GB | SS | @free1_vpn #1 [fast]",
-        "🇬🇧 GB | SS | @free1_vpn #2 [fast]",
-        "🇺🇸 US | SS | @netfreedom0 #1 [fast]",
-        "🇫🇷 FR | SS | @netfreedom0 #1 [fast]"
+        "🇳🇱 NL | SS | @free1_vpn #1 [fast]",
+        "🇫🇷 FR | SS | @netfreedom0 #1 [fast]",
+        "🇫🇷 FR | SS | @netfreedom0 #2 [fast]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -129,51 +115,21 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇬🇧 GB | SS | @nofiltering2 #1 [fast]",
-      "server": "141.98.101.182",
-      "server_port": 443,
-      "method": "aes-128-gcm",
-      "password": "shadowsocks",
-      "network": "tcp",
-      "tls": {
-        "enabled": true
-      }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇬🇧 GB | SS | @nofiltering2 #2 [fast]",
-      "server": "82.38.31.186",
-      "server_port": 8080,
-      "method": "chacha20-ietf-poly1305",
-      "password": "k1dBOmOB4oqi7Ump37a1bQ",
-      "network": "tcp",
-      "tls": {
-        "enabled": true
-      }
-    },
-    {
-      "type": "shadowsocks",
       "tag": "🇬🇧 GB | SS | @outlinereleasedkey #1 [fast]",
-      "server": "82.153.233.45",
+      "server": "38.114.120.191",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-      "network": "tcp",
-      "tls": {
-        "enabled": true
-      }
+      "network": "tcp"
     },
     {
       "type": "shadowsocks",
-      "tag": "🇦🇹 AT | SS | @flyv2ray #1 [medium]",
+      "tag": "🇦🇹 AT | SS | @flyv2ray #1 [fast]",
       "server": "154.47.19.45",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-      "network": "tcp",
-      "tls": {
-        "enabled": true
-      }
+      "network": "tcp"
     },
     {
       "type": "shadowsocks",
@@ -182,46 +138,34 @@
       "server_port": 8080,
       "method": "chacha20-ietf-poly1305",
       "password": "k1dBOmOB4oqi7Ump37a1bQ",
-      "network": "tcp",
-      "tls": {
-        "enabled": true
-      }
+      "network": "tcp"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇮🇷 IR | SS | @tanhanet #1 [medium]",
+      "server": "109.122.251.86",
+      "server_port": 20700,
+      "method": "chacha20-ietf-poly1305",
+      "password": "pLGCPnj2WgzxX1IedW8yd7trwRlXqjLa",
+      "network": "tcp"
     },
     {
       "type": "shadowsocks",
       "tag": "🇬🇧 GB | SS | @free1_vpn #1 [fast]",
-      "server": "82.38.31.220",
-      "server_port": 8080,
-      "method": "chacha20-ietf-poly1305",
-      "password": "k1dBOmOB4oqi7Ump37a1bQ",
-      "network": "tcp",
-      "tls": {
-        "enabled": true
-      }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇬🇧 GB | SS | @free1_vpn #2 [fast]",
       "server": "82.38.31.211",
       "server_port": 8080,
       "method": "chacha20-ietf-poly1305",
       "password": "k1dBOmOB4oqi7Ump37a1bQ",
-      "network": "tcp",
-      "tls": {
-        "enabled": true
-      }
+      "network": "tcp"
     },
     {
       "type": "shadowsocks",
-      "tag": "🇺🇸 US | SS | @netfreedom0 #1 [fast]",
-      "server": "193.151.160.9",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-      "network": "tcp",
-      "tls": {
-        "enabled": true
-      }
+      "tag": "🇳🇱 NL | SS | @free1_vpn #1 [fast]",
+      "server": "193.29.139.168",
+      "server_port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "QCXDxuDlTTMD7jtgHUjIoj",
+      "network": "tcp"
     },
     {
       "type": "shadowsocks",
@@ -230,22 +174,20 @@
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-      "network": "tcp",
-      "tls": {
-        "enabled": true
-      }
+      "network": "tcp"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇫🇷 FR | SS | @netfreedom0 #2 [fast]",
+      "server": "167.17.64.27",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "network": "tcp"
     },
     {
       "type": "direct",
       "tag": "direct"
-    },
-    {
-      "type": "block",
-      "tag": "block"
-    },
-    {
-      "type": "dns",
-      "tag": "dns-out"
     }
   ],
   "route": {
@@ -264,7 +206,8 @@
       }
     ],
     "final": "select",
-    "auto_detect_interface": true
+    "auto_detect_interface": true,
+    "default_domain_resolver": "local"
   },
   "experimental": {
     "cache_file": {

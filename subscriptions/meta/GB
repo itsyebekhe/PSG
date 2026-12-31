@@ -4,17 +4,15 @@ mode: rule
 log-level: info
 proxies:
   - {"name": "🇬🇧 GB | VLESS | @mehrosaboran #1 [fast]", "server": "gdd-uk.ok-habits.xyz", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "f1dbff03-6b63-47aa-b7e9-9722beb5d9c6", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "hellofirefox_120", "servername": "1.1.1.1", "reality-opts": {"public-key": "fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI", "short-id": "db04ce8bdb8900f1"}}
-  - {"name": "🇬🇧 GB | VMESS | @outlinereleasedkey #1 [fast]", "server": "82.153.62.26", "port": 1270, "type": "vmess", "skip-cert-verify": true, "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735", "alterId": 0, "cipher": "auto", "network": "tcp", "tls": true}
   - {"name": "🇬🇧 GB | VLESS | @mtproxy22_v2ray #1 [fast]", "server": "194.164.31.175", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "3c82bbe9-ad4c-4c13-a0d7-da693881b02f", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "flow": "xtls-rprx-vision", "servername": "apple.com", "reality-opts": {"public-key": "Vihf0PrVFBwFQKhh5j25gjHFrU9OPjJAuvVcxPSmZ3E", "short-id": "a8f46df4"}}
-  - {"name": "🇬🇧 GB | VLESS | @privatevpns #1 [fast]", "server": "51.200.9.72", "port": 22222, "type": "vless", "skip-cert-verify": true, "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
-  - {"name": "🇬🇧 GB | VLESS | @privatevpns #2 [fast]", "server": "35.177.109.56", "port": 22222, "type": "vless", "skip-cert-verify": true, "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
+  - {"name": "🇬🇧 GB | VLESS | @privatevpns #1 [fast]", "server": "13.43.239.170", "port": 22222, "type": "vless", "skip-cert-verify": true, "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
+  - {"name": "🇬🇧 GB | VLESS | @privatevpns #2 [fast]", "server": "51.24.148.216", "port": 22222, "type": "vless", "skip-cert-verify": true, "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
   - {"name": "🇬🇧 GB | VLESS | @ehsawn8 #1 [fast]", "server": "151.101.56.9", "port": 80, "type": "vless", "skip-cert-verify": true, "uuid": "d8b3f1c4-94c7-423e-a03a-bfa7f6af0ea1", "network": "ws", "tls": false, "udp": true, "client-fingerprint": "chrome", "ws-opts": {"path": "", "headers": {"Host": "freekabotar.global.ssl.fastly.net"}}}
 proxy-groups:
   - name: "PROXY"
     type: select
     proxies:
       - '🇬🇧 GB | VLESS | @mehrosaboran #1 [fast]'
-      - '🇬🇧 GB | VMESS | @outlinereleasedkey #1 [fast]'
       - '🇬🇧 GB | VLESS | @mtproxy22_v2ray #1 [fast]'
       - '🇬🇧 GB | VLESS | @privatevpns #1 [fast]'
       - '🇬🇧 GB | VLESS | @privatevpns #2 [fast]'
@@ -24,7 +22,6 @@ proxy-groups:
     type: url-test
     proxies:
       - '🇬🇧 GB | VLESS | @mehrosaboran #1 [fast]'
-      - '🇬🇧 GB | VMESS | @outlinereleasedkey #1 [fast]'
       - '🇬🇧 GB | VLESS | @mtproxy22_v2ray #1 [fast]'
       - '🇬🇧 GB | VLESS | @privatevpns #1 [fast]'
       - '🇬🇧 GB | VLESS | @privatevpns #2 [fast]'

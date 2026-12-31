@@ -1,9 +1,3 @@
-//profile-title: base64:UFNHIHwgWEhUVFA=
-//profile-update-interval: 1
-//subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
-//support-url: https://telegram.me/yebekhe
-//profile-web-page-url: https://github.com/itsyebekhe/PSG
-
 {
   "log": {
     "level": "info",
@@ -12,22 +6,16 @@
   "dns": {
     "servers": [
       {
+        "type": "tls",
         "tag": "google",
-        "address": "tls://8.8.8.8",
+        "server": "8.8.8.8",
         "detour": "select"
       },
       {
+        "type": "udp",
         "tag": "local",
-        "address": "223.5.5.5",
+        "server": "223.5.5.5",
         "detour": "direct"
-      }
-    ],
-    "rules": [
-      {
-        "outbound": [
-          "any"
-        ],
-        "server": "local"
       }
     ],
     "final": "google",
@@ -58,9 +46,9 @@
         "🇺🇸 US | VLESS | @mehrosaboran #2 [fast]",
         "🇩🇪 DE | VLESS | @kafing_2 #1 [fast]",
         "🇺🇸 US | VLESS | @bored_vpn #1 [fast]",
-        "🇮🇷 IR | VLESS | @nofilter_v2rayng #1 [medium]",
+        "🇺🇸 US | VLESS | @bored_vpn #2 [fast]",
         "🇽🇽 XX | VLESS | @proxy_confiingir #2 [fast]",
-        "🇸🇨 SC | VLESS | @ai_duet #1 [fast]",
+        "🇸🇨 SC | VLESS | @tanhanet #1 [fast]",
         "🇺🇸 US | VLESS | @free4allvpn #1 [fast]",
         "🇽🇽 XX | VLESS | @proxie #1 [fast]",
         "🇽🇽 XX | VLESS | @proxie #2 [fast]",
@@ -71,7 +59,7 @@
         "🇺🇸 US | VLESS | @netmellianti #1 [fast]",
         "🇺🇸 US | VLESS | @proxygrizzly #1 [fast]",
         "🇺🇸 US | VLESS | @qeshmserver #1 [fast]",
-        "🇩🇪 DE | VLESS | @manstervpn #1 [medium]",
+        "🇩🇪 DE | VLESS | @manstervpn #1 [fast]",
         "direct"
       ],
       "default": "auto"
@@ -88,9 +76,9 @@
         "🇺🇸 US | VLESS | @mehrosaboran #2 [fast]",
         "🇩🇪 DE | VLESS | @kafing_2 #1 [fast]",
         "🇺🇸 US | VLESS | @bored_vpn #1 [fast]",
-        "🇮🇷 IR | VLESS | @nofilter_v2rayng #1 [medium]",
+        "🇺🇸 US | VLESS | @bored_vpn #2 [fast]",
         "🇽🇽 XX | VLESS | @proxy_confiingir #2 [fast]",
-        "🇸🇨 SC | VLESS | @ai_duet #1 [fast]",
+        "🇸🇨 SC | VLESS | @tanhanet #1 [fast]",
         "🇺🇸 US | VLESS | @free4allvpn #1 [fast]",
         "🇽🇽 XX | VLESS | @proxie #1 [fast]",
         "🇽🇽 XX | VLESS | @proxie #2 [fast]",
@@ -101,7 +89,7 @@
         "🇺🇸 US | VLESS | @netmellianti #1 [fast]",
         "🇺🇸 US | VLESS | @proxygrizzly #1 [fast]",
         "🇺🇸 US | VLESS | @qeshmserver #1 [fast]",
-        "🇩🇪 DE | VLESS | @manstervpn #1 [medium]"
+        "🇩🇪 DE | VLESS | @manstervpn #1 [fast]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -243,18 +231,17 @@
     },
     {
       "type": "vless",
-      "tag": "🇮🇷 IR | VLESS | @nofilter_v2rayng #1 [medium]",
-      "server": "op.morafest.com",
-      "server_port": 2087,
-      "uuid": "4f8a3ed8-7760-4d3c-82dd-861638783579",
+      "tag": "🇺🇸 US | VLESS | @bored_vpn #2 [fast]",
+      "server": "psf-2.weedly.top",
+      "server_port": 443,
+      "uuid": "f45a9021-3ce4-419b-9c43-c1f1703ee168",
       "network": "xhttp",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
-        "server_name": "op.morafest.com",
+        "server_name": "google.com",
         "alpn": [
-          "h2",
-          "http/1.1"
+          "h2"
         ],
         "utls": {
           "enabled": true,
@@ -285,7 +272,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇸🇨 SC | VLESS | @ai_duet #1 [fast]",
+      "tag": "🇸🇨 SC | VLESS | @tanhanet #1 [fast]",
       "server": "45.130.125.160",
       "server_port": 443,
       "uuid": "406d8436-0eb9-4eb2-84fb-960e076ffba6",
@@ -491,7 +478,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇩🇪 DE | VLESS | @manstervpn #1 [medium]",
+      "tag": "🇩🇪 DE | VLESS | @manstervpn #1 [fast]",
       "server": "91.99.221.2",
       "server_port": 443,
       "uuid": "00134d22-e7bc-4690-860a-05d2be0f6f06",
@@ -501,14 +488,6 @@
     {
       "type": "direct",
       "tag": "direct"
-    },
-    {
-      "type": "block",
-      "tag": "block"
-    },
-    {
-      "type": "dns",
-      "tag": "dns-out"
     }
   ],
   "route": {
@@ -527,7 +506,8 @@
       }
     ],
     "final": "select",
-    "auto_detect_interface": true
+    "auto_detect_interface": true,
+    "default_domain_resolver": "local"
   },
   "experimental": {
     "cache_file": {
