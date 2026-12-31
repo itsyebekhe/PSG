@@ -142,7 +142,7 @@ CONSTANTS = {
 }
 
 # Pre-compile Regex and Networks
-PROTOCOL_REGEX = re.compile(r'(?:vmess|vless|trojan|ss|tuic|hy2|hysteria2?):\/\/[^\s"\']+(?=\s|<|>|$)', re.IGNORECASE)
+PROTOCOL_REGEX = re.compile(r'(?:vmess|vless|trojan|ss|tuic|hy2|hysteria2?|brook):\/\/[^\s"\']+(?=\s|<|>|$)', re.IGNORECASE)
 TELEGRAM_MSG_REGEX = re.compile(r'<div class="tgme_widget_message_text[^"]*">(.*?)</div>', re.DOTALL)
 TELEGRAM_CHANNEL_REGEX = re.compile(r't\.me/s/([a-zA-Z0-9_]{5,})', re.IGNORECASE)
 CLOUDFLARE_NETWORKS = [ipaddress.ip_network(cidr) for cidr in CONSTANTS['CLOUDFLARE_CIDRS']]
@@ -261,6 +261,7 @@ class ConfigUtils:
         if lower.startswith('tuic://'): return 'tuic'
         if lower.startswith(('hy2://', 'hysteria2://')): return 'hy2'
         if lower.startswith('hysteria://'): return 'hysteria'
+        if lower.startswith('brook://'): return 'brook'
         return None
 
     @staticmethod
@@ -333,6 +334,8 @@ class ConfigParser:
                 return ConfigParser._parse_vmess(config_str)
             elif ctype == 'ss':
                 return ConfigParser._parse_ss(config_str)
+            elif ctype == 'brook':
+                return ConfigParser._parse_brook(config_str)
             else:
                 return ConfigParser._parse_generic(config_str, ctype)
         except Exception:
@@ -418,6 +421,34 @@ class ConfigParser:
         }
 
     @staticmethod
+    def _parse_brook(config_str: str) -> Optional[Dict]:
+        # Brook links look like:
+        #   brook://wssserver?wsserver=wss%3A%2F%2Fhost%3A443%2Fpath&password=...&name=...
+        #   brook://server?server=host%3Aport&password=...&name=...
+        # The real endpoint lives in the wsserver/server query parameter.
+        parsed = urlparse(config_str)
+        params = {k: v[0] for k, v in parse_qs(parsed.query).items() if v}
+        endpoint = params.get('wsserver') or params.get('server') or ''
+        host, port = '', ''
+        if endpoint:
+            ep = urlparse(endpoint if '://' in endpoint else f'//{endpoint}')
+            host = ep.hostname or ''
+            port = str(ep.port) if ep.port else ('443' if ep.scheme == 'wss' else '80' if ep.scheme == 'ws' else '')
+        if not host:
+            return None
+        return {
+            'type': 'brook',
+            'hash': params.get('name', '') or unquote(parsed.fragment),
+            'user': '',
+            'password': params.get('password', ''),
+            'host': host,
+            'port': port,
+            'params': params,
+            'path': parsed.path,
+            'brook_mode': parsed.hostname or parsed.path.strip('/'),
+        }
+
+    @staticmethod
     def _parse_generic(config_str: str, ctype: str) -> Dict:
         parsed = urlparse(config_str)
         params = parse_qs(parsed.query)
@@ -460,6 +491,14 @@ class ConfigParser:
             uri = f"ss://{b64_user}@{host}:{parsed.get('port', '')}"
             name = new_tag if new_tag else parsed.get('name', '')
             return f"{uri}#{quote(name)}"
+
+        elif ctype == 'brook':
+            params = parsed.get('params', {}).copy()
+            name = new_tag if new_tag else parsed.get('hash', '')
+            if name:
+                params['name'] = name
+            mode = parsed.get('brook_mode') or 'wssserver'
+            return f"brook://{mode}?" + urlencode(params, doseq=True, safe='/')
 
         else:
             user = parsed.get('user', '')
@@ -2028,15 +2067,11 @@ MATCH,PROXY
             return
 
         singbox_config = proxy2singbox.build_singbox_config(outbounds=outbounds)
-        b64_title = base64.b64encode(f"PSG | {filename.upper()}".encode()).decode()
-        header = (
-            f"//profile-title: base64:{b64_title}\n"
-            "//profile-update-interval: 1\n"
-            "//subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531\n"
-            "//support-url: https://telegram.me/yebekhe\n"
-            f"//profile-web-page-url: https://github.com/{CONSTANTS['GITHUB_USER']}/{CONSTANTS['GITHUB_REPO']}\n\n"
-        )
-        final_content = header + json.dumps(singbox_config, indent=2, ensure_ascii=False)
+        # NOTE (#7): sing-box/Karing subscriptions must be pure JSON.
+        # The previous "//profile-*" header lines made the file invalid JSON,
+        # so Karing showed "No server available". Keep headers only in the
+        # base64/xray subscription files, never in .json outputs.
+        final_content = json.dumps(singbox_config, indent=2, ensure_ascii=False)
 
         singbox_dir = os.path.join(output_root, 'singbox')
         os.makedirs(singbox_dir, exist_ok=True)
