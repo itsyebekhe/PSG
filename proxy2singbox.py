@@ -572,7 +572,7 @@ def build_outbound(node: ProxyNode) -> dict:
                 "short_id": node.tls_reality_short_id,
             }
 
-    if tls and node.type not in ("hysteria2", "hysteria", "tuic"):
+    if tls and node.type not in ("hysteria2", "hysteria", "tuic", "shadowsocks"):
         ob["tls"] = tls
     elif node.type in ("hysteria2", "hysteria", "tuic"):
         if tls:
@@ -622,11 +622,8 @@ def build_singbox_config(
         "log": {"level": "info", "timestamp": True},
         "dns": {
             "servers": [
-                {"tag": "google", "address": "tls://8.8.8.8", "detour": "select"},
-                {"tag": "local", "address": "223.5.5.5", "detour": "direct"},
-            ],
-            "rules": [
-                {"outbound": ["any"], "server": "local"},
+                {"type": "tls", "tag": "google", "server": "8.8.8.8", "detour": "select"},
+                {"type": "udp", "tag": "local", "server": "223.5.5.5", "detour": "direct"},
             ],
             "final": "google",
             "strategy": "prefer_ipv4",
@@ -651,8 +648,6 @@ def build_singbox_config(
             },
         ] + outbounds + [
             {"type": "direct", "tag": "direct"},
-            {"type": "block", "tag": "block"},
-            {"type": "dns", "tag": "dns-out"},
         ],
         "route": {
             "rules": [
@@ -662,6 +657,7 @@ def build_singbox_config(
             ],
             "final": "select",
             "auto_detect_interface": True,
+            "default_domain_resolver": "local",
         },
     }
 
