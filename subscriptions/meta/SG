@@ -1,0 +1,19 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+  - {"name": "🇸🇬 SG | VLESS | @orange_vpns #1 [medium]", "server": "46.250.231.137", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "34e9c1d1-46ff-4561-bb56-4eafa8d3f195", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "flow": "xtls-rprx-vision", "servername": "www.ubuntu.com", "reality-opts": {"public-key": "nR5wnQRneBv-NV-NlHhbpbHFdn6JMMQvRXHJLoHk0DE", "short-id": "d073dd2e8fded097"}}
+proxy-groups:
+  - name: "PROXY"
+    type: select
+    proxies:
+      - '🇸🇬 SG | VLESS | @orange_vpns #1 [medium]'
+      - DIRECT
+  - name: "Auto"
+    type: url-test
+    proxies:
+      - '🇸🇬 SG | VLESS | @orange_vpns #1 [medium]'
+rules:
+  - GEOIP,IR,DIRECT
+  - MATCH,PROXY

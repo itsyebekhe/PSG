@@ -46,7 +46,7 @@
         "🇺🇸 US | VLESS | @mehrosaboran #2 [fast]",
         "🇩🇪 DE | VLESS | @kafing_2 #1 [fast]",
         "🇺🇸 US | VLESS | @bored_vpn #1 [fast]",
-        "🇺🇸 US | VLESS | @bored_vpn #2 [fast]",
+        "🇮🇷 IR | VLESS | @nofilter_v2rayng #1 [medium]",
         "🇽🇽 XX | VLESS | @proxy_confiingir #2 [fast]",
         "🇸🇨 SC | VLESS | @tanhanet #1 [fast]",
         "🇺🇸 US | VLESS | @free4allvpn #1 [fast]",
@@ -60,7 +60,7 @@
         "🇺🇸 US | VLESS | @netmellianti #1 [fast]",
         "🇺🇸 US | VLESS | @proxygrizzly #1 [fast]",
         "🇺🇸 US | VLESS | @qeshmserver #1 [fast]",
-        "🇩🇪 DE | VLESS | @manstervpn #1 [medium]",
+        "🇩🇪 DE | VLESS | @manstervpn #1 [fast]",
         "direct"
       ],
       "default": "auto"
@@ -77,7 +77,7 @@
         "🇺🇸 US | VLESS | @mehrosaboran #2 [fast]",
         "🇩🇪 DE | VLESS | @kafing_2 #1 [fast]",
         "🇺🇸 US | VLESS | @bored_vpn #1 [fast]",
-        "🇺🇸 US | VLESS | @bored_vpn #2 [fast]",
+        "🇮🇷 IR | VLESS | @nofilter_v2rayng #1 [medium]",
         "🇽🇽 XX | VLESS | @proxy_confiingir #2 [fast]",
         "🇸🇨 SC | VLESS | @tanhanet #1 [fast]",
         "🇺🇸 US | VLESS | @free4allvpn #1 [fast]",
@@ -91,7 +91,7 @@
         "🇺🇸 US | VLESS | @netmellianti #1 [fast]",
         "🇺🇸 US | VLESS | @proxygrizzly #1 [fast]",
         "🇺🇸 US | VLESS | @qeshmserver #1 [fast]",
-        "🇩🇪 DE | VLESS | @manstervpn #1 [medium]"
+        "🇩🇪 DE | VLESS | @manstervpn #1 [fast]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -233,21 +233,22 @@
     },
     {
       "type": "vless",
-      "tag": "🇺🇸 US | VLESS | @bored_vpn #2 [fast]",
-      "server": "ipv44.zedmodeonfu.cyou",
-      "server_port": 443,
-      "uuid": "4abc0bd1-3eac-4715-b248-c77418a0c8a1",
+      "tag": "🇮🇷 IR | VLESS | @nofilter_v2rayng #1 [medium]",
+      "server": "op.morafest.com",
+      "server_port": 2087,
+      "uuid": "4f8a3ed8-7760-4d3c-82dd-861638783579",
       "network": "xhttp",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
-        "server_name": "api.starlink.com",
+        "server_name": "op.morafest.com",
         "alpn": [
-          "h2"
+          "h2",
+          "http/1.1"
         ],
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         }
       }
     },
@@ -502,7 +503,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇩🇪 DE | VLESS | @manstervpn #1 [medium]",
+      "tag": "🇩🇪 DE | VLESS | @manstervpn #1 [fast]",
       "server": "91.99.221.2",
       "server_port": 443,
       "uuid": "00134d22-e7bc-4690-860a-05d2be0f6f06",

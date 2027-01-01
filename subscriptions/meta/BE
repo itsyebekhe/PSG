@@ -1,0 +1,19 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+  - {"name": "🇧🇪 BE | VLESS | @mtproxy22_v2ray #1 [fast]", "server": "94.126.225.119", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "3e5a3850-35d1-4e6d-9028-33a65af4903b", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "flow": "xtls-rprx-vision", "servername": "www.ubuntu.com", "reality-opts": {"public-key": "0UU8Ko7mNFGspv-PWgpn5I4NUmKP81TJLJJDcUn_iCY", "short-id": "0158b5b2be800c56"}}
+proxy-groups:
+  - name: "PROXY"
+    type: select
+    proxies:
+      - '🇧🇪 BE | VLESS | @mtproxy22_v2ray #1 [fast]'
+      - DIRECT
+  - name: "Auto"
+    type: url-test
+    proxies:
+      - '🇧🇪 BE | VLESS | @mtproxy22_v2ray #1 [fast]'
+rules:
+  - GEOIP,IR,DIRECT
+  - MATCH,PROXY
