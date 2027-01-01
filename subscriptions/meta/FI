@@ -4,16 +4,19 @@ mode: rule
 log-level: info
 proxies:
   - {"name": "🇫🇮 FI | VLESS | @outline_ir #1 [fast]", "server": "p1real3.greewebservices.ir", "port": 1250, "type": "vless", "skip-cert-verify": true, "uuid": "aa835723-fd33-427d-9d44-50b12a17bfb1", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "play.googleapis.com", "reality-opts": {"public-key": "xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8", "short-id": "9b60d3"}}
+  - {"name": "🇫🇮 FI | VLESS | @outlinereleasedkey #1 [medium]", "server": "107.149.35.7", "port": 52014, "type": "vless", "skip-cert-verify": true, "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "firefox", "flow": "xtls-rprx-vision", "servername": "cloudflare.com", "reality-opts": {"public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s", "short-id": "d4b7e8c1a9f2b3e5"}}
 proxy-groups:
   - name: "PROXY"
     type: select
     proxies:
       - '🇫🇮 FI | VLESS | @outline_ir #1 [fast]'
+      - '🇫🇮 FI | VLESS | @outlinereleasedkey #1 [medium]'
       - DIRECT
   - name: "Auto"
     type: url-test
     proxies:
       - '🇫🇮 FI | VLESS | @outline_ir #1 [fast]'
+      - '🇫🇮 FI | VLESS | @outlinereleasedkey #1 [medium]'
 rules:
   - GEOIP,IR,DIRECT
   - MATCH,PROXY

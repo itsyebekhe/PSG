@@ -4,25 +4,31 @@ mode: rule
 log-level: info
 proxies:
   - {"name": "🇳🇱 NL | VLESS | @bored_vpn #1 [fast]", "server": "sos.v4.rnpteam.com", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "df825836-3711-4b7c-b5db-73409cb2acd1", "network": "ws", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "force-xn.daralion.ir", "ws-opts": {"path": "", "headers": {"Host": "force-xn.daralion.ir"}}}
-  - {"name": "🇳🇱 NL | VLESS | @red2ray #1 [fast]", "server": "216.57.105.110", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "flow": "xtls-rprx-vision", "servername": "nl2.nfnpx.online", "reality-opts": {"public-key": "dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I", "short-id": "76fcb5564b425e62"}}
+  - {"name": "🇳🇱 NL | VLESS | @bored_vpn #2 [fast]", "server": "sos.v4.rnpteam.com", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "b1aaefa5-006b-4439-a75b-5fc8bb9a3732", "network": "ws", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "force4-xn.daralion.ir", "ws-opts": {"path": "", "headers": {"Host": "force4-xn.daralion.ir"}}}
+  - {"name": "🇳🇱 NL | VLESS | @Proxymelimon #1 [fast]", "server": "45.131.5.94", "port": 2096, "type": "vless", "skip-cert-verify": true, "uuid": "50414e45-4c5f-5a45-5553-156d9f54d4d5", "network": "ws", "tls": true, "udp": true, "client-fingerprint": "unsafe", "servername": "4azw0leguu5s.kmzbmoe2u3as.workers.dev", "ws-opts": {"path": "", "headers": {"Host": "4azw0leguu5s.kmzbmoe2u3as.workers.dev"}}}
+  - {"name": "🇳🇱 NL | VLESS | @red2ray #1 [medium]", "server": "216.57.105.110", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "flow": "xtls-rprx-vision", "servername": "nl2.nfnpx.online", "reality-opts": {"public-key": "dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I", "short-id": "76fcb5564b425e62"}}
   - {"name": "🇳🇱 NL | VLESS | @NamiraConfigs #1 [fast]", "server": "82.24.154.83", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "8bb9eb74-b75c-42a5-8679-eec47e8169ec", "network": "xhttp", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "19636dx.pl15.hollins.pics", "reality-opts": {"public-key": "ildGPZpxpu1jNk2WeZS5_pOU_z5UkiaxIXEO7GdpazM", "short-id": "466cbc3ae8aac71c"}}
-  - {"name": "🇳🇱 NL | VLESS | @qeshmserver #1 [fast]", "server": "95.179.138.190", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "telegram-id-qeshmserver", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "zula.ir", "reality-opts": {"public-key": "ipM5-HQ6sNBZhPGNLNpq8voqMvgxBeL9LDZY4sQ5Yyk", "short-id": "d2bab77a"}}
+  - {"name": "🇳🇱 NL | VLESS | @qeshmserver #1 [medium]", "server": "95.179.138.190", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "telegram-id-qeshmserver", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "zula.ir", "reality-opts": {"public-key": "ipM5-HQ6sNBZhPGNLNpq8voqMvgxBeL9LDZY4sQ5Yyk", "short-id": "d2bab77a"}}
 proxy-groups:
   - name: "PROXY"
     type: select
     proxies:
       - '🇳🇱 NL | VLESS | @bored_vpn #1 [fast]'
-      - '🇳🇱 NL | VLESS | @red2ray #1 [fast]'
+      - '🇳🇱 NL | VLESS | @bored_vpn #2 [fast]'
+      - '🇳🇱 NL | VLESS | @Proxymelimon #1 [fast]'
+      - '🇳🇱 NL | VLESS | @red2ray #1 [medium]'
       - '🇳🇱 NL | VLESS | @NamiraConfigs #1 [fast]'
-      - '🇳🇱 NL | VLESS | @qeshmserver #1 [fast]'
+      - '🇳🇱 NL | VLESS | @qeshmserver #1 [medium]'
       - DIRECT
   - name: "Auto"
     type: url-test
     proxies:
       - '🇳🇱 NL | VLESS | @bored_vpn #1 [fast]'
-      - '🇳🇱 NL | VLESS | @red2ray #1 [fast]'
+      - '🇳🇱 NL | VLESS | @bored_vpn #2 [fast]'
+      - '🇳🇱 NL | VLESS | @Proxymelimon #1 [fast]'
+      - '🇳🇱 NL | VLESS | @red2ray #1 [medium]'
       - '🇳🇱 NL | VLESS | @NamiraConfigs #1 [fast]'
-      - '🇳🇱 NL | VLESS | @qeshmserver #1 [fast]'
+      - '🇳🇱 NL | VLESS | @qeshmserver #1 [medium]'
 rules:
   - GEOIP,IR,DIRECT
   - MATCH,PROXY

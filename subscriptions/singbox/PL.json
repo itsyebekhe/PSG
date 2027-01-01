@@ -38,10 +38,8 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇵🇱 PL | VLESS | @mehrosaboran #1 [medium]",
-        "🇵🇱 PL | VLESS | @mehrosaboran #2 [fast]",
-        "🇵🇱 PL | VLESS | @mtproxy22_v2ray #1 [medium]",
-        "🇵🇱 PL | VLESS | @red2ray #1 [fast]",
+        "🇵🇱 PL | VLESS | @mehrosaboran #1 [fast]",
+        "🇵🇱 PL | VLESS | @red2ray #1 [medium]",
         "direct"
       ],
       "default": "auto"
@@ -50,10 +48,8 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇵🇱 PL | VLESS | @mehrosaboran #1 [medium]",
-        "🇵🇱 PL | VLESS | @mehrosaboran #2 [fast]",
-        "🇵🇱 PL | VLESS | @mtproxy22_v2ray #1 [medium]",
-        "🇵🇱 PL | VLESS | @red2ray #1 [fast]"
+        "🇵🇱 PL | VLESS | @mehrosaboran #1 [fast]",
+        "🇵🇱 PL | VLESS | @red2ray #1 [medium]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -62,34 +58,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇵🇱 PL | VLESS | @mehrosaboran #1 [medium]",
-      "server": "80.47.13.5",
-      "server_port": 8443,
-      "uuid": "bf52369e-108b-424a-b8fb-d6fd92bfd50f",
-      "network": "ws",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "pl01.importmsk.org",
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/api/v2/stream?ed#Telegram---mehrosaboran",
-        "headers": {
-          "Host": "pl01.importmsk.org"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇵🇱 PL | VLESS | @mehrosaboran #2 [fast]",
+      "tag": "🇵🇱 PL | VLESS | @mehrosaboran #1 [fast]",
       "server": "plcdn-a2.msemse.ru",
       "server_port": 443,
       "uuid": "06285b43-b428-4512-9e49-715154406d4a",
@@ -112,34 +81,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇵🇱 PL | VLESS | @mtproxy22_v2ray #1 [medium]",
-      "server": "80.47.13.5",
-      "server_port": 8443,
-      "uuid": "bf52369e-108b-424a-b8fb-d6fd92bfd50f",
-      "network": "ws",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "pl01.importmsk.org",
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/api/v2/stream",
-        "headers": {
-          "Host": "pl01.importmsk.org"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇵🇱 PL | VLESS | @red2ray #1 [fast]",
+      "tag": "🇵🇱 PL | VLESS | @red2ray #1 [medium]",
       "server": "144.31.4.91",
       "server_port": 443,
       "uuid": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11",

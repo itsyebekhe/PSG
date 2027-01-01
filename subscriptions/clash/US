@@ -4,7 +4,6 @@ mode: rule
 log-level: info
 proxies:
   - {"name": "🇺🇸 US | VMESS | @nofiltering2 #1 [fast]", "server": "38.91.107.49", "port": 18000, "type": "vmess", "skip-cert-verify": true, "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe", "alterId": 0, "cipher": "auto", "network": "tcp", "tls": false}
-  - {"name": "🇺🇸 US | VMESS | @nofiltering2 #2 [fast]", "server": "84.17.41.2", "port": 18000, "type": "vmess", "skip-cert-verify": true, "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe", "alterId": 0, "cipher": "auto", "network": "tcp", "tls": false}
   - {"name": "🇺🇸 US | VMESS | @Proxymelimon #1 [fast]", "server": "169.197.141.95", "port": 1270, "type": "vmess", "skip-cert-verify": true, "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735", "alterId": 0, "cipher": "auto", "network": "tcp", "tls": true}
   - {"name": "🇺🇸 US | VMESS | @Proxymelimon #2 [fast]", "server": "216.106.176.103", "port": 1270, "type": "vmess", "skip-cert-verify": true, "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735", "alterId": 0, "cipher": "auto", "network": "tcp", "tls": true}
   - {"name": "🇺🇸 US | VMESS | @mi_pn_official #1 [fast]", "server": "auth.speedtest.net", "port": 443, "type": "vmess", "skip-cert-verify": true, "uuid": "03fcc618-b93d-6796-6aed-8a38c975d581", "alterId": 0, "cipher": "auto", "network": "ws", "tls": true, "ws-opts": {"path": "/linkvws", "headers": {"Host": "nelly.homes"}}}
@@ -16,7 +15,6 @@ proxy-groups:
     type: select
     proxies:
       - '🇺🇸 US | VMESS | @nofiltering2 #1 [fast]'
-      - '🇺🇸 US | VMESS | @nofiltering2 #2 [fast]'
       - '🇺🇸 US | VMESS | @Proxymelimon #1 [fast]'
       - '🇺🇸 US | VMESS | @Proxymelimon #2 [fast]'
       - '🇺🇸 US | VMESS | @mi_pn_official #1 [fast]'
@@ -28,7 +26,6 @@ proxy-groups:
     type: url-test
     proxies:
       - '🇺🇸 US | VMESS | @nofiltering2 #1 [fast]'
-      - '🇺🇸 US | VMESS | @nofiltering2 #2 [fast]'
       - '🇺🇸 US | VMESS | @Proxymelimon #1 [fast]'
       - '🇺🇸 US | VMESS | @Proxymelimon #2 [fast]'
       - '🇺🇸 US | VMESS | @mi_pn_official #1 [fast]'

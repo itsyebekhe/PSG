@@ -38,6 +38,7 @@
       "tag": "select",
       "outbounds": [
         "auto",
+        "🇸🇪 SE | VLESS | @NamiraConfigs #1 [fast]",
         "🇸🇪 SE | VLESS | @mtproxy22_v2ray #1 [medium]",
         "🇸🇪 SE | VLESS | @minovpnch #1 [fast]",
         "🇸🇪 SE | VLESS | @deli_servers #1 [fast]",
@@ -64,6 +65,7 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
+        "🇸🇪 SE | VLESS | @NamiraConfigs #1 [fast]",
         "🇸🇪 SE | VLESS | @mtproxy22_v2ray #1 [medium]",
         "🇸🇪 SE | VLESS | @minovpnch #1 [fast]",
         "🇸🇪 SE | VLESS | @deli_servers #1 [fast]",
@@ -87,6 +89,28 @@
       "interval": "3m",
       "tolerance": 50,
       "idle_timeout": "30m"
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇪 SE | VLESS | @NamiraConfigs #1 [fast]",
+      "server": "node1.piproot.gv.uy",
+      "server_port": 49283,
+      "uuid": "a1d2538b-b771-5cb4-645c-2d4b09e397ab",
+      "network": "xhttp",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "O1AbomeUWSqQAAcCdlQ9Sx6eAcE9m7JzW7yaSwy2Ig8",
+          "short_id": "2e33fbe98f9bf19d"
+        }
+      }
     },
     {
       "type": "vless",

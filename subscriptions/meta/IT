@@ -3,20 +3,20 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-  - {"name": "🇮🇹 IT | VLESS | @orange_vpns #1 [fast]", "server": "45.137.201.245", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "06285b43-b428-4512-9e49-715154406d4a", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "firefox", "flow": "xtls-rprx-vision", "servername": "bl3-mwscloud.msemse.ru", "reality-opts": {"public-key": "yZuRk-wlaVq72CKdr_z9L33HUE2zNYJxjX0GfvwlJwM", "short-id": "bf1e9d96359b4450"}}
-  - {"name": "🇮🇹 IT | VLESS | @flyv2ray #1 [fast]", "server": "bl2-mwscloud.msemse.ru", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "06285b43-b428-4512-9e49-715154406d4a", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "firefox", "flow": "xtls-rprx-vision", "servername": "bl2-mwscloud.msemse.ru", "reality-opts": {"public-key": "0HXcSRZOjOMH10dPQu6G3ur1BGE3eOrCBeldf3LIym4", "short-id": "165392389d994467"}}
+  - {"name": "🇮🇹 IT | VLESS | @orange_vpns #1 [medium]", "server": "45.137.201.245", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "06285b43-b428-4512-9e49-715154406d4a", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "firefox", "flow": "xtls-rprx-vision", "servername": "bl3-mwscloud.msemse.ru", "reality-opts": {"public-key": "yZuRk-wlaVq72CKdr_z9L33HUE2zNYJxjX0GfvwlJwM", "short-id": "bf1e9d96359b4450"}}
+  - {"name": "🇮🇹 IT | VLESS | @flyv2ray #1 [medium]", "server": "bl2-mwscloud.msemse.ru", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "06285b43-b428-4512-9e49-715154406d4a", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "firefox", "flow": "xtls-rprx-vision", "servername": "bl2-mwscloud.msemse.ru", "reality-opts": {"public-key": "0HXcSRZOjOMH10dPQu6G3ur1BGE3eOrCBeldf3LIym4", "short-id": "165392389d994467"}}
 proxy-groups:
   - name: "PROXY"
     type: select
     proxies:
-      - '🇮🇹 IT | VLESS | @orange_vpns #1 [fast]'
-      - '🇮🇹 IT | VLESS | @flyv2ray #1 [fast]'
+      - '🇮🇹 IT | VLESS | @orange_vpns #1 [medium]'
+      - '🇮🇹 IT | VLESS | @flyv2ray #1 [medium]'
       - DIRECT
   - name: "Auto"
     type: url-test
     proxies:
-      - '🇮🇹 IT | VLESS | @orange_vpns #1 [fast]'
-      - '🇮🇹 IT | VLESS | @flyv2ray #1 [fast]'
+      - '🇮🇹 IT | VLESS | @orange_vpns #1 [medium]'
+      - '🇮🇹 IT | VLESS | @flyv2ray #1 [medium]'
 rules:
   - GEOIP,IR,DIRECT
   - MATCH,PROXY
