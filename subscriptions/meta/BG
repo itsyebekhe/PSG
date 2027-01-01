@@ -1,0 +1,22 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+  - {"name": "🇧🇬 BG | VLESS | @prrofile_purple #1 [fast]", "server": "p1real4.greewebservices.ir", "port": 1260, "type": "vless", "skip-cert-verify": true, "uuid": "56795a1d-0ffd-464f-86fb-c5eddd3ecce0", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "ios", "servername": "play.googleapis.com", "reality-opts": {"public-key": "xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8", "short-id": "9b60d3"}}
+  - {"name": "🇧🇬 BG | VLESS | @prrofile_purple #2 [fast]", "server": "p11real1.greewebservices.ir", "port": 1020, "type": "vless", "skip-cert-verify": true, "uuid": "56795a1d-0ffd-464f-86fb-c5eddd3ecce0", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "ios", "servername": "play.googleapis.com", "reality-opts": {"public-key": "GzjL8Jq6iNwatTxuqL9gXElWIUgtOfbbCDaZ_wHG5SY", "short-id": "9b60d3"}}
+proxy-groups:
+  - name: "PROXY"
+    type: select
+    proxies:
+      - '🇧🇬 BG | VLESS | @prrofile_purple #1 [fast]'
+      - '🇧🇬 BG | VLESS | @prrofile_purple #2 [fast]'
+      - DIRECT
+  - name: "Auto"
+    type: url-test
+    proxies:
+      - '🇧🇬 BG | VLESS | @prrofile_purple #1 [fast]'
+      - '🇧🇬 BG | VLESS | @prrofile_purple #2 [fast]'
+rules:
+  - GEOIP,IR,DIRECT
+  - MATCH,PROXY
