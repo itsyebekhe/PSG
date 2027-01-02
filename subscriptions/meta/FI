@@ -4,16 +4,19 @@ mode: rule
 log-level: info
 proxies:
   - {"name": "🇫🇮 FI | VLESS | @outline_ir #1 [fast]", "server": "qmumw6.gomqiro.ir", "port": 4002, "type": "vless", "skip-cert-verify": true, "uuid": "852686a8-a1f5-4f1e-a384-b103fd76da03", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "tgju.org", "reality-opts": {"public-key": "gNJZix6GHGuB246_yD6n0EQQY-6Vb1zXg3ipjnubawE", "short-id": "fae8dd164ab0abab"}}
+  - {"name": "🇫🇮 FI | VMESS | @outlinereleasedkey #1 [medium]", "server": "107.149.35.6", "port": 11371, "type": "vmess", "skip-cert-verify": true, "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735", "alterId": 0, "cipher": "auto", "network": "tcp", "tls": true}
 proxy-groups:
   - name: "PROXY"
     type: select
     proxies:
       - '🇫🇮 FI | VLESS | @outline_ir #1 [fast]'
+      - '🇫🇮 FI | VMESS | @outlinereleasedkey #1 [medium]'
       - DIRECT
   - name: "Auto"
     type: url-test
     proxies:
       - '🇫🇮 FI | VLESS | @outline_ir #1 [fast]'
+      - '🇫🇮 FI | VMESS | @outlinereleasedkey #1 [medium]'
 rules:
   - GEOIP,IR,DIRECT
   - MATCH,PROXY

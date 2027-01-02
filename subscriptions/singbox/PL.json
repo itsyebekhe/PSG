@@ -38,9 +38,9 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇵🇱 PL | VLESS | @mehrosaboran #1 [fast]",
-        "🇵🇱 PL | VLESS | @jiedianf #1 [fast]",
         "🇵🇱 PL | VLESS | @orange_vpns #1 [fast]",
+        "🇵🇱 PL | VLESS | @jiedianf #1 [medium]",
+        "🇵🇱 PL | VLESS | @mehrosaboran #1 [fast]",
         "direct"
       ],
       "default": "auto"
@@ -49,9 +49,9 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇵🇱 PL | VLESS | @mehrosaboran #1 [fast]",
-        "🇵🇱 PL | VLESS | @jiedianf #1 [fast]",
-        "🇵🇱 PL | VLESS | @orange_vpns #1 [fast]"
+        "🇵🇱 PL | VLESS | @orange_vpns #1 [fast]",
+        "🇵🇱 PL | VLESS | @jiedianf #1 [medium]",
+        "🇵🇱 PL | VLESS | @mehrosaboran #1 [fast]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -60,30 +60,26 @@
     },
     {
       "type": "vless",
-      "tag": "🇵🇱 PL | VLESS | @mehrosaboran #1 [fast]",
-      "server": "plcdn-a2.msemse.ru",
-      "server_port": 443,
-      "uuid": "06285b43-b428-4512-9e49-715154406d4a",
+      "tag": "🇵🇱 PL | VLESS | @orange_vpns #1 [fast]",
+      "server": "151.115.96.109",
+      "server_port": 7890,
+      "uuid": "859b7d71-a9fc-4234-8e03-42eb876a170a",
       "flow": "xtls-rprx-vision",
       "network": "tcp",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
-        "server_name": "usher.ttvnw.net",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
+        "server_name": "autha.com",
         "reality": {
           "enabled": true,
-          "public_key": "HceWPISvmIXkrF7LdkHgBvnTP2wScV7veWbEpODRTQM",
-          "short_id": "db6c5ea1b87e1f59"
+          "public_key": "jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM",
+          "short_id": "8c01e365"
         }
       }
     },
     {
       "type": "vless",
-      "tag": "🇵🇱 PL | VLESS | @jiedianf #1 [fast]",
+      "tag": "🇵🇱 PL | VLESS | @jiedianf #1 [medium]",
       "server": "177.202.71.170",
       "server_port": 443,
       "uuid": "06285b43-b428-4512-9e49-715154406d4a",
@@ -106,20 +102,24 @@
     },
     {
       "type": "vless",
-      "tag": "🇵🇱 PL | VLESS | @orange_vpns #1 [fast]",
-      "server": "151.115.96.109",
-      "server_port": 7890,
-      "uuid": "859b7d71-a9fc-4234-8e03-42eb876a170a",
+      "tag": "🇵🇱 PL | VLESS | @mehrosaboran #1 [fast]",
+      "server": "plcdn-a2.msemse.ru",
+      "server_port": 443,
+      "uuid": "06285b43-b428-4512-9e49-715154406d4a",
       "flow": "xtls-rprx-vision",
       "network": "tcp",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
-        "server_name": "autha.com",
+        "server_name": "usher.ttvnw.net",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
         "reality": {
           "enabled": true,
-          "public_key": "jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM",
-          "short_id": "8c01e365"
+          "public_key": "HceWPISvmIXkrF7LdkHgBvnTP2wScV7veWbEpODRTQM",
+          "short_id": "db6c5ea1b87e1f59"
         }
       }
     },

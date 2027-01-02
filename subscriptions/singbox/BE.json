@@ -38,6 +38,7 @@
       "tag": "select",
       "outbounds": [
         "auto",
+        "🇧🇪 BE | SS | @outlinereleasedkey #1 [fast]",
         "🇧🇪 BE | VLESS | @mtproxy22_v2ray #1 [fast]",
         "direct"
       ],
@@ -47,12 +48,22 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
+        "🇧🇪 BE | SS | @outlinereleasedkey #1 [fast]",
         "🇧🇪 BE | VLESS | @mtproxy22_v2ray #1 [fast]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
       "tolerance": 50,
       "idle_timeout": "30m"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇧🇪 BE | SS | @outlinereleasedkey #1 [fast]",
+      "server": "82.152.192.87",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "network": "tcp"
     },
     {
       "type": "vless",

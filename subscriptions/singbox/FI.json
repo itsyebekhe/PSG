@@ -38,8 +38,9 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇫🇮 FI | SS | @outline_ir #1 [fast]",
+        "🇫🇮 FI | SS | @outline_ir #1 [medium]",
         "🇫🇮 FI | VLESS | @outline_ir #1 [fast]",
+        "🇫🇮 FI | VMESS | @outlinereleasedkey #1 [medium]",
         "direct"
       ],
       "default": "auto"
@@ -48,8 +49,9 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇫🇮 FI | SS | @outline_ir #1 [fast]",
-        "🇫🇮 FI | VLESS | @outline_ir #1 [fast]"
+        "🇫🇮 FI | SS | @outline_ir #1 [medium]",
+        "🇫🇮 FI | VLESS | @outline_ir #1 [fast]",
+        "🇫🇮 FI | VMESS | @outlinereleasedkey #1 [medium]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -58,7 +60,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇫🇮 FI | SS | @outline_ir #1 [fast]",
+      "tag": "🇫🇮 FI | SS | @outline_ir #1 [medium]",
       "server": "2.29.15.198",
       "server_port": 53135,
       "method": "2022-blake3-aes-256-gcm",
@@ -85,6 +87,23 @@
           "public_key": "gNJZix6GHGuB246_yD6n0EQQY-6Vb1zXg3ipjnubawE",
           "short_id": "fae8dd164ab0abab"
         }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇫🇮 FI | VMESS | @outlinereleasedkey #1 [medium]",
+      "server": "107.149.35.6",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "global_padding": false,
+      "authenticated_length": true,
+      "network": "tcp",
+      "packet_encoding": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com"
       }
     },
     {
