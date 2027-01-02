@@ -38,8 +38,8 @@
       "tag": "select",
       "outbounds": [
         "auto",
+        "🇫🇮 FI | SS | @outline_ir #1 [fast]",
         "🇫🇮 FI | VLESS | @outline_ir #1 [fast]",
-        "🇫🇮 FI | VLESS | @outlinereleasedkey #1 [medium]",
         "direct"
       ],
       "default": "auto"
@@ -48,8 +48,8 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇫🇮 FI | VLESS | @outline_ir #1 [fast]",
-        "🇫🇮 FI | VLESS | @outlinereleasedkey #1 [medium]"
+        "🇫🇮 FI | SS | @outline_ir #1 [fast]",
+        "🇫🇮 FI | VLESS | @outline_ir #1 [fast]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -57,47 +57,33 @@
       "idle_timeout": "30m"
     },
     {
+      "type": "shadowsocks",
+      "tag": "🇫🇮 FI | SS | @outline_ir #1 [fast]",
+      "server": "2.29.15.198",
+      "server_port": 53135,
+      "method": "2022-blake3-aes-256-gcm",
+      "password": "B3rIJVpVzq3857H4AzFt10GVOx2O3GPx5iv8dIQfQ1s=",
+      "network": "tcp"
+    },
+    {
       "type": "vless",
       "tag": "🇫🇮 FI | VLESS | @outline_ir #1 [fast]",
-      "server": "p1real3.greewebservices.ir",
-      "server_port": 1250,
-      "uuid": "aa835723-fd33-427d-9d44-50b12a17bfb1",
+      "server": "qmumw6.gomqiro.ir",
+      "server_port": 4002,
+      "uuid": "852686a8-a1f5-4f1e-a384-b103fd76da03",
       "network": "tcp",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
-        "server_name": "play.googleapis.com",
+        "server_name": "tgju.org",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8",
-          "short_id": "9b60d3"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇫🇮 FI | VLESS | @outlinereleasedkey #1 [medium]",
-      "server": "107.149.35.7",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
-      "network": "tcp",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
+          "public_key": "gNJZix6GHGuB246_yD6n0EQQY-6Vb1zXg3ipjnubawE",
+          "short_id": "fae8dd164ab0abab"
         }
       }
     },

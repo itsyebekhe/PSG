@@ -38,8 +38,8 @@
       "tag": "select",
       "outbounds": [
         "auto",
+        "🇸🇪 SE | VLESS | @mtproxy22_v2ray #1 [fast]",
         "🇸🇪 SE | VLESS | @NamiraConfigs #1 [fast]",
-        "🇸🇪 SE | VLESS | @mtproxy22_v2ray #1 [medium]",
         "🇸🇪 SE | VLESS | @minovpnch #1 [fast]",
         "🇸🇪 SE | VLESS | @deli_servers #1 [fast]",
         "🇸🇪 SE | VLESS | @kurd_v2ray #1 [fast]",
@@ -57,6 +57,7 @@
         "🇸🇪 SE | VLESS | @realvpnmaster #3 [fast]",
         "🇸🇪 SE | VLESS | @realvpnmaster #4 [fast]",
         "🇸🇪 SE | VLESS | @realvpnmaster #5 [fast]",
+        "🇸🇪 SE | VLESS | @realvpnmaster #6 [fast]",
         "direct"
       ],
       "default": "auto"
@@ -65,8 +66,8 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
+        "🇸🇪 SE | VLESS | @mtproxy22_v2ray #1 [fast]",
         "🇸🇪 SE | VLESS | @NamiraConfigs #1 [fast]",
-        "🇸🇪 SE | VLESS | @mtproxy22_v2ray #1 [medium]",
         "🇸🇪 SE | VLESS | @minovpnch #1 [fast]",
         "🇸🇪 SE | VLESS | @deli_servers #1 [fast]",
         "🇸🇪 SE | VLESS | @kurd_v2ray #1 [fast]",
@@ -83,12 +84,31 @@
         "🇸🇪 SE | VLESS | @realvpnmaster #2 [fast]",
         "🇸🇪 SE | VLESS | @realvpnmaster #3 [fast]",
         "🇸🇪 SE | VLESS | @realvpnmaster #4 [fast]",
-        "🇸🇪 SE | VLESS | @realvpnmaster #5 [fast]"
+        "🇸🇪 SE | VLESS | @realvpnmaster #5 [fast]",
+        "🇸🇪 SE | VLESS | @realvpnmaster #6 [fast]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
       "tolerance": 50,
       "idle_timeout": "30m"
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇪 SE | VLESS | @mtproxy22_v2ray #1 [fast]",
+      "server": "144.31.235.60",
+      "server_port": 8443,
+      "uuid": "f4826dca-0f6a-4441-9a04-ec25b016eab5",
+      "flow": "xtls-rprx-vision",
+      "network": "tcp",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "sw3.abyssguard.online",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "qq"
+        }
+      }
     },
     {
       "type": "vless",
@@ -109,24 +129,6 @@
           "enabled": true,
           "public_key": "O1AbomeUWSqQAAcCdlQ9Sx6eAcE9m7JzW7yaSwy2Ig8",
           "short_id": "2e33fbe98f9bf19d"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇸🇪 SE | VLESS | @mtproxy22_v2ray #1 [medium]",
-      "server": "144.31.235.60",
-      "server_port": 8443,
-      "uuid": "f4826dca-0f6a-4441-9a04-ec25b016eab5",
-      "flow": "xtls-rprx-vision",
-      "network": "tcp",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "sw3.abyssguard.online",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "qq"
         }
       }
     },
@@ -402,6 +404,22 @@
         "path": "/",
         "headers": {
           "Host": "V2ray-_-_-_-_-_-ShhProxy.TelegramChannelJoinBede.com."
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇪 SE | VLESS | @realvpnmaster #6 [fast]",
+      "server": "185.146.173.58",
+      "server_port": 80,
+      "uuid": "737f891d-b01b-4628-9171-3340aa26ee01",
+      "network": "ws",
+      "packet_encoding": "xudp",
+      "transport": {
+        "type": "ws",
+        "path": "/Telegram-free_v2rayyy-Telegram-free_v2rayyy-Telegram-free_v2rayyy-Telegram-free_v2rayyy?ed=2048",
+        "headers": {
+          "Host": "501.ftp.debian.org.www.speedtest.net.免费上网66.Site."
         }
       }
     },

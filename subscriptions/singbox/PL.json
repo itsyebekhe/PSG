@@ -39,7 +39,8 @@
       "outbounds": [
         "auto",
         "🇵🇱 PL | VLESS | @mehrosaboran #1 [fast]",
-        "🇵🇱 PL | VLESS | @red2ray #1 [medium]",
+        "🇵🇱 PL | VLESS | @jiedianf #1 [fast]",
+        "🇵🇱 PL | VLESS | @orange_vpns #1 [fast]",
         "direct"
       ],
       "default": "auto"
@@ -49,7 +50,8 @@
       "tag": "auto",
       "outbounds": [
         "🇵🇱 PL | VLESS | @mehrosaboran #1 [fast]",
-        "🇵🇱 PL | VLESS | @red2ray #1 [medium]"
+        "🇵🇱 PL | VLESS | @jiedianf #1 [fast]",
+        "🇵🇱 PL | VLESS | @orange_vpns #1 [fast]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -81,20 +83,43 @@
     },
     {
       "type": "vless",
-      "tag": "🇵🇱 PL | VLESS | @red2ray #1 [medium]",
-      "server": "144.31.4.91",
+      "tag": "🇵🇱 PL | VLESS | @jiedianf #1 [fast]",
+      "server": "177.202.71.170",
       "server_port": 443,
-      "uuid": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11",
+      "uuid": "06285b43-b428-4512-9e49-715154406d4a",
       "flow": "xtls-rprx-vision",
       "network": "tcp",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
-        "server_name": "pl2.nfnpx.online",
+        "server_name": "plcdn-a1.msemse.ru",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
         "reality": {
           "enabled": true,
-          "public_key": "LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4",
-          "short_id": "c47eebaddf019503"
+          "public_key": "0pHfu_qLUW9ZwWoc-XD86zA3eunem5_xCptVmBs3lTA",
+          "short_id": "58b281371fb21d07"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇵🇱 PL | VLESS | @orange_vpns #1 [fast]",
+      "server": "151.115.96.109",
+      "server_port": 7890,
+      "uuid": "859b7d71-a9fc-4234-8e03-42eb876a170a",
+      "flow": "xtls-rprx-vision",
+      "network": "tcp",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "autha.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM",
+          "short_id": "8c01e365"
         }
       }
     },

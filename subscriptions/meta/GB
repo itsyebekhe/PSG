@@ -5,30 +5,30 @@ log-level: info
 proxies:
   - {"name": "🇬🇧 GB | VLESS | @mehrosaboran #1 [fast]", "server": "gdd-uk.ok-habits.xyz", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "f1dbff03-6b63-47aa-b7e9-9722beb5d9c6", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "hellofirefox_120", "servername": "1.1.1.1", "reality-opts": {"public-key": "fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI", "short-id": "db04ce8bdb8900f1"}}
   - {"name": "🇬🇧 GB | VLESS | @ehsawn8 #1 [fast]", "server": "151.101.56.9", "port": 80, "type": "vless", "skip-cert-verify": true, "uuid": "d8b3f1c4-94c7-423e-a03a-bfa7f6af0ea1", "network": "ws", "tls": false, "udp": true, "client-fingerprint": "chrome", "ws-opts": {"path": "", "headers": {"Host": "freekabotar.global.ssl.fastly.net"}}}
+  - {"name": "🇬🇧 GB | VLESS | @mtproxy22_v2ray #1 [fast]", "server": "89.125.124.52", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "755fc463-e20f-0004-88c6-2783f85da778", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "firefox", "flow": "xtls-rprx-vision", "servername": "uk.bunakov-dev.ru", "reality-opts": {"public-key": "eDY1YyoxhNWwBG3upVuAGL0XbaJTrRId_ZVktZDDfT4", "short-id": "a1b2c3d4e5f6"}}
   - {"name": "🇬🇧 GB | VLESS | @privatevpns #1 [fast]", "server": "16.60.2.144", "port": 22222, "type": "vless", "skip-cert-verify": true, "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
   - {"name": "🇬🇧 GB | VLESS | @privatevpns #2 [fast]", "server": "13.134.135.225", "port": 22222, "type": "vless", "skip-cert-verify": true, "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
-  - {"name": "🇬🇧 GB | VLESS | @NamiraConfigs #1 [medium]", "server": "149.7.16.145", "port": 52014, "type": "vless", "skip-cert-verify": true, "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "flow": "xtls-rprx-vision", "servername": "cloudflare.com", "reality-opts": {"public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s", "short-id": "d4b7e8c1a9f2b3e5"}}
-  - {"name": "🇬🇧 GB | VLESS | @mtproxy22_v2ray #1 [fast]", "server": "89.125.124.52", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "755fc463-e20f-0004-88c6-2783f85da778", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "firefox", "flow": "xtls-rprx-vision", "servername": "uk.bunakov-dev.ru", "reality-opts": {"public-key": "eDY1YyoxhNWwBG3upVuAGL0XbaJTrRId_ZVktZDDfT4", "short-id": "a1b2c3d4e5f6"}}
+  - {"name": "🇬🇧 GB | VLESS | @NamiraConfigs #1 [fast]", "server": "149.7.16.145", "port": 52014, "type": "vless", "skip-cert-verify": true, "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "flow": "xtls-rprx-vision", "servername": "cloudflare.com", "reality-opts": {"public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s", "short-id": "d4b7e8c1a9f2b3e5"}}
 proxy-groups:
   - name: "PROXY"
     type: select
     proxies:
       - '🇬🇧 GB | VLESS | @mehrosaboran #1 [fast]'
       - '🇬🇧 GB | VLESS | @ehsawn8 #1 [fast]'
+      - '🇬🇧 GB | VLESS | @mtproxy22_v2ray #1 [fast]'
       - '🇬🇧 GB | VLESS | @privatevpns #1 [fast]'
       - '🇬🇧 GB | VLESS | @privatevpns #2 [fast]'
-      - '🇬🇧 GB | VLESS | @NamiraConfigs #1 [medium]'
-      - '🇬🇧 GB | VLESS | @mtproxy22_v2ray #1 [fast]'
+      - '🇬🇧 GB | VLESS | @NamiraConfigs #1 [fast]'
       - DIRECT
   - name: "Auto"
     type: url-test
     proxies:
       - '🇬🇧 GB | VLESS | @mehrosaboran #1 [fast]'
       - '🇬🇧 GB | VLESS | @ehsawn8 #1 [fast]'
+      - '🇬🇧 GB | VLESS | @mtproxy22_v2ray #1 [fast]'
       - '🇬🇧 GB | VLESS | @privatevpns #1 [fast]'
       - '🇬🇧 GB | VLESS | @privatevpns #2 [fast]'
-      - '🇬🇧 GB | VLESS | @NamiraConfigs #1 [medium]'
-      - '🇬🇧 GB | VLESS | @mtproxy22_v2ray #1 [fast]'
+      - '🇬🇧 GB | VLESS | @NamiraConfigs #1 [fast]'
 rules:
   - GEOIP,IR,DIRECT
   - MATCH,PROXY
